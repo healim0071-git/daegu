@@ -1,4 +1,4 @@
-﻿---
+---
 title: "대구 수성구 달서구 공황장애 치료 병원 ㅣ 해아림한의원"
 seo_title: "대구 수성구 달서구 공황장애 치료 병원 ㅣ 해아림한의원"
 description: "수성구 달서구 공황장애 치료 병원·한의원을 찾으신다면, 16여 년 임상 경험과 『걱정마 공황장애』 저자 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 갑작스러운 호흡곤란, 심장 두근거림, 광장공포증, 불안장애까지 뇌 편도체의 가짜 경보를 끄고 자율신경계 자생력을 깨워 회복후 안정적인 상태가 유지되게 돕습니다."
@@ -10,6 +10,11 @@ keywords: ["대구수성구공황장애", "대구달서구공황장애", "수성
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="suseong-dalseo" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">대구 수성구(범어·만촌·황금·신매)와 달서구(상인·월성·성서) 생활권은 대구 도시철도 2호선 범어역 1·4번 출구 도보 3분 거리에 위치해 평일 월·화·수·금 20시 야간진료와 주 1~2회 집중 침구·추나·두뇌훈련 병행이 가장 원활한 핵심 진료권입니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

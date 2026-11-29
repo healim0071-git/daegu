@@ -1,4 +1,4 @@
-﻿---
+---
 title: "문경 상주 틱장애 치료 병원 ㅣ 해아림한의원"
 seo_title: "문경 상주 틱장애 치료 병원 ㅣ 해아림한의원"
 description: "문경 상주 틱장애 치료 병원·한의원을 찾으신다면, 16여 년 임상 노하우와 『토닥토닥 틱장애』 저자 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 소아 틱부터 성인 틱, 음성틱, 뚜렛증후군까지 뇌 신경계의 자생력을 깨워 회복후 안정적인 상태가 유지되게 돕습니다."
@@ -7,9 +7,17 @@ url: "/tic-disorder/mungyeong-sangju/"
 disease_slug: "tic-disorder"
 category: "틱장애"
 keywords: ["문경틱장애", "상주틱장애", "문경 틱장애", "상주 틱장애", "문경 틱장애 병원", "상주 틱장애 병원", "문경 틱장애 한의원", "상주 틱장애 한의원"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/tic-disorder/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="mungyeong-sangju" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 문경·상주 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">중부내륙고속도로와 경부고속도로를 이용해 1시간대 이동이 가능한 문경·상주 권역 환자분들을 위해, 초진 시 정밀 검사(뇌파·HRV·심리척도)를 한 번에 완료하고 2~4주 주기 맞춤 한약 처방으로 통원 부담을 낮춘 원거리 집중 진료 체계를 운영합니다.</p>
+<p style="margin: 0;">문경 점촌·모전 및 상주 시내권에서 주말(토요일 11:00~16:00)이나 평일 야간(월·화·수·금 20시) 예약 진료를 선호하시는 분들께 맞추어 100% 사전 예약제로 대기 시간을 최소화해 드립니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

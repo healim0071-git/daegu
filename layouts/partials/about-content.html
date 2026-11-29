@@ -16,16 +16,16 @@
     {{ if .Params.h1_title }}
       <h1 style="position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;">{{ .Params.h1_title }}</h1>
       <div class="hero-card-title" role="heading" aria-level="1" style="margin-bottom: 12px;">
-        {{ if .Params.hero_title }}{{ .Params.hero_title | safeHTML }}{{ else }}해아림한의원 소개{{ end }}
+        {{ if .Params.hero_title }}{{ .Params.hero_title | safeHTML }}{{ else }}해아림한의원 대구본점 소개{{ end }}
       </div>
     {{ else }}
       <h1 class="hero-card-title" style="margin-bottom: 12px;">
-        {{ if .Params.hero_title }}{{ .Params.hero_title | safeHTML }}{{ else }}해아림한의원 소개{{ end }}
+        {{ if .Params.hero_title }}{{ .Params.hero_title | safeHTML }}{{ else }}해아림한의원 대구본점 소개{{ end }}
       </h1>
     {{ end }}
 
     <p class="hero-card-desc" style="max-width: 780px; margin: 0 auto 20px;">
-      신체의 건강뿐 아니라, 마음의 건강까지 헤아리는 해아림한의원입니다.<br class="pc-only">
+      신체의 건강뿐 아니라, 마음의 건강까지 헤아리는 해아림한의원 대구본점입니다.<br class="pc-only">
       진료철학부터 왜 해아림인가, 대표원장 소개, 오시는 길까지 한눈에 확인하실 수 있습니다.
     </p>
 
@@ -38,7 +38,7 @@
     <!-- 진료시간 안내 카드 (위치 A) -->
     <div class="cond-card cond-card--blue" style="margin-top: 24px; padding: 22px 24px; text-align: left; max-width: 960px; margin-left: auto; margin-right: auto; box-shadow: 0 4px 16px rgba(0,0,0,0.03);">
       <h3 style="font-size: 1.25rem; font-weight: 800; color: #0C4349; margin: 0 0 14px; display: flex; align-items: center; gap: 8px;">
-        ⏰ 진료시간 안내 (평일 매일 20시까지 야간진료)
+        ⏰ 진료시간 안내 (월·화·수·금 20시 야간진료 · 목·일·공휴일 휴진)
       </h3>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-bottom: 12px;">
         <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">
@@ -46,7 +46,7 @@
             <span style="color: #047857; font-weight: 800; font-size: 13px;">평일 (월·화·수·금)</span>
             <strong style="font-size: 1.15rem; color: #0C4349;">12:00 ~ 20:00</strong>
           </div>
-          <span style="font-size: 11.5px; color: #64748B; display: block;">점심시간 없이 연속 진료 / <strong>매일 야간진료</strong></span>
+          <span style="font-size: 11.5px; color: #64748B; display: block;">점심시간 없이 연속 진료 / <strong>월·화·수·금 야간진료</strong></span>
         </div>
         <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">
           <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 2px;">
@@ -58,13 +58,13 @@
         <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">
           <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 2px;">
             <span style="color: #DC2626; font-weight: 800; font-size: 13px;">정기 휴진</span>
-            <strong style="font-size: 1.15rem; color: #DC2626;">매주 목요일 · 일요일</strong>
+            <strong style="font-size: 1.15rem; color: #DC2626;">매주 목·일 · 공휴일</strong>
           </div>
-          <span style="font-size: 11.5px; color: #64748B; display: block;">목요일 및 일요일은 휴진입니다</span>
+          <span style="font-size: 11.5px; color: #64748B; display: block;">목요일·일요일·공휴일 휴진 (공휴일 방문 전 전화 확인 권장)</span>
         </div>
       </div>
       <p style="font-size: 13px; color: #64748B; margin: 0; line-height: 1.6;">
-        💡 <strong>배려 진료</strong>: 직장인 퇴근 후 진료 및 학생 방과 후 진료를 위해 평일(월·화·수·금) 매일 20시까지 야간진료를 시행하고 있습니다. (100% 사전 예약제)
+        💡 <strong>배려 진료</strong>: 직장인 퇴근 후 진료 및 학생 방과 후 진료를 위해 평일(월·화·수·금) 20시까지 야간진료를 시행하고 있습니다. (100% 사전 예약제)
       </p>
     </div>
 
@@ -117,7 +117,7 @@
 
     <!-- 4대 핵심 진료철학 카드 그리드 -->
     <h3 style="font-size: 1.25rem; font-weight: 800; color: #0C4349; margin: 30px 0 16px;">
-      🌱 해아림한의원 4대 핵심 진료철학
+      🌱 해아림한의원 대구본점 4대 핵심 진료철학
     </h3>
 
     <div class="philosophy-grid">
@@ -577,7 +577,7 @@
     <div class="about-sec-header">
       <div class="about-sec-badge">DIRECTOR 03</div>
       <h2 class="about-sec-title">대표원장 소개</h2>
-      <p class="about-sec-subtitle">"신체의 건강뿐 아니라, 마음의 건강까지 헤아리는 해아림한의원이 되겠습니다."</p>
+      <p class="about-sec-subtitle">"신체의 건강뿐 아니라, 마음의 건강까지 헤아리는 해아림한의원 대구본점이 되겠습니다."</p>
     </div>
 
     <!-- 대표원장 프로필 & 인사말 카드 -->
@@ -612,7 +612,7 @@
           진료를 하다 보면, 증상이 조금씩 나아지면서 <em>"원장님, 덕분에 이제 정말 살 것 같습니다"</em>라는 말을 들을 때, 이 길을 묵묵히 걸어가는 것에 대해 큰 보람을 느낍니다.
         </p>
         <p style="margin: 0; font-weight: 700; color: #0C4349;">
-          앞으로도 신체의 건강뿐 아니라, 마음의 건강까지 헤아리는 해아림한의원이 되도록 최선을 다하겠습니다.
+          앞으로도 신체의 건강뿐 아니라, 마음의 건강까지 헤아리는 해아림한의원 대구본점이 되도록 최선을 다하겠습니다.
         </p>
       </div>
     </div>
@@ -710,7 +710,7 @@
       <span class="lh-sep" aria-hidden="true"></span>
       <div class="lh-col">
         <span class="lh-badge lh-badge-holiday">정기 휴진</span>
-        <strong class="lh-time lh-time-holiday">매주 목요일 · 일요일</strong>
+        <strong class="lh-time lh-time-holiday">매주 목·일 · 공휴일</strong>
       </div>
     </div>
 

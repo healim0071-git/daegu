@@ -10,6 +10,11 @@ keywords: ["대구 공황장애", "대구공황장애", "대구 공황장애 병
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="daegu" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">대구 전 지역(수성구·달서구·중구·동구·북구·남구·서구·달성군)의 중심인 범어네거리 두산위브 상가 3층 본점에서 한방신경정신과 박사 김대억 대표원장이 정밀 검사부터 맞춤 처방까지 1:1로 전담 진료합니다.</p>
+</div>
+
 
 <!-- 상단 종합 요약 배너 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

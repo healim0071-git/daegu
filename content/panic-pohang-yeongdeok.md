@@ -1,4 +1,4 @@
-﻿---
+---
 title: "포항 영덕 공황장애 치료 병원 ㅣ 해아림한의원"
 seo_title: "포항 영덕 공황장애 치료 병원 ㅣ 해아림한의원"
 description: "포항 영덕 공황장애 치료 병원·한의원을 찾으신다면, 16여 년 임상 경험과 『걱정마 공황장애』 저자 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 갑작스러운 호흡곤란, 심장 두근거림, 광장공포증, 불안장애까지 뇌 편도체의 가짜 경보를 끄고 자율신경계 자생력을 깨워 회복후 안정적인 상태가 유지되게 돕습니다."
@@ -10,6 +10,11 @@ keywords: ["포항공황장애", "영덕공황장애", "포항 공황장애", "�
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="pohang-yeongdeok" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">포항(양덕·두호·이동·효자·오천) 및 영덕 동해안권 환자분들은 KTX(포항역~동대구역 35분)와 대구포항고속도로를 통해 내원하시며, 원거리 통원 효율을 높이는 당일 원스톱 검사·해석 및 2~4주 주기 집중 관리 프로토콜을 적용합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

@@ -7,9 +7,17 @@ url: "/hyperhidrosis/chilgok/"
 disease_slug: "hyperhidrosis"
 category: "다한증"
 keywords: ["칠곡다한증", "칠곡 다한증", "칠곡 다한증 병원", "칠곡 다한증 치료", "칠곡 다한증 한의원", "왜관 다한증", "칠곡석적 다한증", "칠곡 수족다한증", "칠곡 손발땀"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/hyperhidrosis/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="chilgok" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 칠곡 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">왜관·석적·북삼 등 칠곡군 권역은 대구 서북부와 바로 맞닿아 있어 경부선(왜관역~동대구역)이나 국도·고속도로로 범어역 본점까지 빠르게 내원하실 수 있으며, 소아·청소년 방과 후 및 직장인 퇴근 후 1:1 심층 진료 접근성이 높습니다.</p>
+<p style="margin: 0;">칠곡 지역에서 내원하시는 환자분들은 초기 집중 치료기에는 주 1회 내원으로 자율신경·경추 이완 치료를 병행하고, 안정기에는 2~3주 단위 유지 관리로 전환하는 단계별 로드맵을 적용합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

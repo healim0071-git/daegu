@@ -38,3 +38,30 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   } catch(e) {}
 });
+
+// Instant Navigation Link Prefetcher (호버/터치 시 내부 페이지 사전 프리페치로 즉시 열림 구현)
+(function() {
+  const prefetched = new Set();
+  function prefetchUrl(url) {
+    if (!url || prefetched.has(url)) return;
+    if (!url.startsWith('/') || url.startsWith('//') || url.includes('#')) return;
+    if (url === window.location.pathname) return;
+    prefetched.add(url);
+    const link = document.createElement('link');
+    link.rel = 'prefetch';
+    link.href = url;
+    link.as = 'document';
+    document.head.appendChild(link);
+  }
+
+  document.addEventListener('mouseover', (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href^="/"]') : null;
+    if (a) prefetchUrl(a.getAttribute('href'));
+  }, { passive: true });
+
+  document.addEventListener('touchstart', (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href^="/"]') : null;
+    if (a) prefetchUrl(a.getAttribute('href'));
+  }, { passive: true });
+})();
+

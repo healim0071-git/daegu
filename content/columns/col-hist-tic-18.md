@@ -1,0 +1,46 @@
+---
+title: "[성주 틱장애] 소아 틱장애 치료 후 재발을 줄이는 계절별 맞춤 보약과 체질 개선법"
+description: "[성주 틱장애] 계절 변화와 면역력 저하 시기마다 흔들리는 아이의 뇌신경 건강을 뿌리부터 단단하게 다지는 체질 처방입니다."
+date: 2022-11-24T10:00:00+09:00
+lastmod: 2022-11-24T10:00:00+09:00
+category: "틱장애"
+author: "김대억 한방신경정신과 박사"
+type: "columns"
+layout: "single"
+slug: "col-hist-tic-18"
+disease_link: "/tic-disorder/"
+---
+
+<div class="column-single-wrapper">
+  <div class="column-single-summary">
+    <h2 class="col-sec-h2 col-summary-h2">칼럼 핵심 요약</h2>
+    <p>[성주 틱장애] 계절 변화와 면역력 저하 시기마다 흔들리는 아이의 뇌신경 건강을 뿌리부터 단단하게 다지는 체질 처방입니다.</p>
+  </div>
+
+  <div class="column-single-body">
+<p>기저핵의 선천적 취약성을 타고난 아이는 몸이 허약해지거나 감기에 걸렸을 때 틱 증상이 일시적으로 재발하기 쉽습니다.</p>
+<p>증상 치료 이후에는 기혈을 보하고 오장의 균형을 맞춰주는 체질 맞춤 보약으로 뇌신경 저항력을 키워야 합니다.</p>
+<p>녹용, 백출, 황기 등의 보익제를 적절히 가미하여 성장 발달과 신경계 안정을 동시에 이끌어냅니다.</p>
+<p>충분한 야외 활동과 햇볕 쬐기가 뇌 비타민 합성을 촉진합니다.</p>
+  </div>
+
+  <!-- 저자 소개 및 전문성 안내 (E-E-A-T 강화) -->
+  <div class="column-author-card">
+    <div class="author-badge">대표원장 감수 · 집필</div>
+    <h3>김대억 대표원장 (한방신경정신과 박사)</h3>
+    <p class="author-desc">
+      해아림한의원 대구본점 대표원장 · 『토닥토닥 틱장애』, 『걱정마 공황장애』 저자.<br>
+      대구시 및 경남 교육청 교직원·학부모 초청 뇌신경계 의학 강연 출강. 16년 임상 경험을 바탕으로 뇌신경계 질환의 근본 회복을 돕고 있습니다.
+    </p>
+  </div>
+
+  <!-- 진료 및 예약 안내 -->
+  <div class="column-cta-box">
+    <p class="cta-heading">증상이 의심되거나 조기 진료 상담이 필요하신가요?</p>
+    <p class="cta-sub">해아림한의원 대구본점은 깊이 있는 1:1 심층 상담을 위해 <strong>100% 사전 전화예약제</strong>로 운영됩니다.</p>
+    <div class="cta-actions">
+      <a href="tel:053-751-0071" class="btn-primary">📞 전화 상담 예약 (053-751-0071)</a>
+      <a href="/tic-disorder/" class="btn-secondary">틱장애 정밀클리닉 알아보기 →</a>
+    </div>
+  </div>
+</div>

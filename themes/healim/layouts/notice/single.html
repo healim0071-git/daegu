@@ -1,0 +1,44 @@
+{{ define "main" }}
+<div class="container notice-single-container" style="max-width: 860px; margin: 40px auto 80px; padding: 0 20px;">
+  <nav class="breadcrumb-nav" aria-label="breadcrumb" style="margin-bottom: 22px; font-size: 14px; color: #64748B;">
+    <a href="/" style="color: #008194; text-decoration: none;">홈</a> &gt;
+    <a href="/notice/" style="color: #008194; text-decoration: none;">공지사항</a> &gt;
+    <span style="color: #1E293B;">{{ .Title }}</span>
+  </nav>
+
+  <article style="background: #FFFFFF; border-radius: 16px; border: 1px solid #E2E8F0; padding: 34px 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.04);">
+    <header style="margin-bottom: 26px; border-bottom: 1px solid #E2E8F0; padding-bottom: 18px;">
+      <span style="display: inline-block; padding: 4px 12px; background: {{ if eq (.Params.category | default "공지사항") "공지사항" }}#E6F6F8{{ else }}#FEF3C7{{ end }}; color: {{ if eq (.Params.category | default "공지사항") "공지사항" }}#008194{{ else }}#B45309{{ end }}; font-weight: 700; font-size: 13px; border-radius: 20px; margin-bottom: 12px;">{{ .Params.category | default "공지사항" }}</span>
+      <h1 style="font-size: 25px; font-weight: 800; color: #0F172A; line-height: 1.4; margin: 0 0 14px; word-break: keep-all;">{{ .Title }}</h1>
+      <div style="font-size: 14px; color: #64748B; display: flex; gap: 16px; flex-wrap: wrap;">
+        <span>✍️ 해아림한의원 대구본점</span>
+        <span>📅 작성일: <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time></span>
+        <span>📞 예약문의 053-751-0071</span>
+      </div>
+    </header>
+
+    <div class="notice-body" style="font-size: 15.5px; line-height: 1.85; color: #334155; word-break: keep-all;">
+      {{ .Content }}
+    </div>
+
+    {{ with .Params.source_url }}
+    <div style="margin-top: 28px; padding: 16px 20px; background: #F8FAFB; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+      <span style="font-size: 13.5px; color: #475569;">해아림한의원 전국 네트워크 공식 게시판 원문 안내</span>
+      <a href="{{ . }}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: #0C4349; color: #FFFFFF; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none;">
+        본원 원문 자세히 보기 ↗
+      </a>
+    </div>
+    {{ end }}
+
+    <footer style="margin-top: 32px; padding-top: 20px; border-top: 1px solid #E2E8F0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+      <a href="/notice/" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 22px; background: #F1F5F9; color: #334155; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 14px;">
+        ← 공지사항 목록으로
+      </a>
+      <a href="tel:053-751-0071" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 22px; background: #008194; color: #FFFFFF; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 14px;">
+        📞 대구본점 예약·문의 (053-751-0071)
+      </a>
+    </footer>
+  </article>
+</div>
+{{ end }}
+

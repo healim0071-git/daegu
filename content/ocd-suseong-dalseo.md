@@ -10,6 +10,11 @@ keywords: ["대구수성구강박증", "대구달서구강박증", "대구 강�
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="suseong-dalseo" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">대구 수성구(범어·만촌·황금·신매)와 달서구(상인·월성·성서) 생활권은 대구 도시철도 2호선 범어역 1·4번 출구 도보 3분 거리에 위치해 평일 월·화·수·금 20시 야간진료와 주 1~2회 집중 침구·추나·두뇌훈련 병행이 가장 원활한 핵심 진료권입니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

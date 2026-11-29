@@ -51,9 +51,14 @@
   </div>
 </div>
 
-<!-- 5개 탭 내비게이션 바: 각 독립 URL 연결 -->
+<!-- 6개 탭 내비게이션 바: 각 독립 URL 연결 -->
 <div class="community-tabs-wrapper">
   <ul class="community-tabs-list">
+    <li class="comm-tab-item">
+      <a href="/notice/" class="comm-tab-btn {{ if eq $activeTab "notice" }}active is-active{{ end }}">
+        공지사항
+      </a>
+    </li>
     <li class="comm-tab-item">
       <a href="/columns/" class="comm-tab-btn {{ if eq $activeTab "columns" }}active is-active{{ end }}">
         치료칼럼

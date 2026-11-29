@@ -88,7 +88,7 @@
       <div class="insight-card">
         <div class="insight-thumb-wrap">
           <img src="/images/disease-insights/{{ $diseaseKey }}_1.svg" alt="{{ .Title }} 자주 묻는 질문"
-            class="insight-thumb-img">
+            class="insight-thumb-img" loading="lazy" decoding="async" width="400" height="220">
           <span class="insight-badge">자주 묻는 질문</span>
         </div>
         <div class="insight-body">
@@ -104,7 +104,7 @@
       <div class="insight-card">
         <div class="insight-thumb-wrap">
           <img src="/images/disease-insights/{{ $diseaseKey }}_2.svg" alt="{{ .Title }} 진행 및 경과"
-            class="insight-thumb-img">
+            class="insight-thumb-img" loading="lazy" decoding="async" width="400" height="220">
           <span class="insight-badge">진행 및 경과</span>
         </div>
         <div class="insight-body">
@@ -120,7 +120,7 @@
       <div class="insight-card">
         <div class="insight-thumb-wrap">
           <img src="/images/disease-insights/{{ $diseaseKey }}_3.svg" alt="{{ .Title }} 치료 골든타임"
-            class="insight-thumb-img">
+            class="insight-thumb-img" loading="lazy" decoding="async" width="400" height="220">
           <span class="insight-badge">치료 골든타임</span>
         </div>
         <div class="insight-body">
@@ -184,17 +184,14 @@
         <div
           style="position: relative; width: 100%; aspect-ratio: 16/9; background: #0F172A; overflow: hidden; display: flex; align-items: center; justify-content: center;">
           {{ if eq .type "shorts" }}
-          <img src="{{ .thumbnail }}" alt=""
-            style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(16px); opacity: 0.35; transform: scale(1.2);"
-            loading="lazy" />
-          <img src="{{ .thumbnail }}" alt=""
+          <img src="{{ .thumbnail }}" alt="{{ .title }}"
             style="height: 100%; width: auto; max-width: 100%; object-fit: contain; position: relative; z-index: 1;"
-            loading="lazy" />
+            loading="lazy" decoding="async" />
           <span
             style="position: absolute; top: 8px; left: 8px; background: #DC2626; color: #FFF; font-size: 10.5px; font-weight: 800; padding: 2px 6px; border-radius: 4px; z-index: 2;">⚡
             Shorts</span>
           {{ else }}
-          <img src="{{ .thumbnail }}" alt="" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
+          <img src="{{ .thumbnail }}" alt="{{ .title }}" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" decoding="async" />
           <span
             style="position: absolute; top: 8px; left: 8px; background: #008194; color: #FFF; font-size: 10.5px; font-weight: 800; padding: 2px 6px; border-radius: 4px; z-index: 2;">일반영상</span>
           {{ end }}

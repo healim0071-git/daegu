@@ -10,6 +10,11 @@ keywords: ["경주정신과", "경주 정신과 치료", "경주 한방신경정
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="gyeongju" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">경주(황성·용강·동천·안강·외동) 권역 환자분들은 KTX(경주역~동대구역) 및 경부고속도로 직결 노선으로 40~50분대 내원이 가능하며, 초진 당일 종합 검사 후 2주 단위 경과 점검과 맞춤 한약 중심 치료를 선호하십니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

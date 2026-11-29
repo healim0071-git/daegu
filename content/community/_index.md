@@ -17,7 +17,9 @@ layout: single
 
   var targetUrl = '/columns/';
   if (hash === '#columns' || board === 'columns') {
-    targetUrl = id ? ('/columns/?id=' + encodeURIComponent(id)) : '/columns/';
+    targetUrl = id ? ('/columns/' + encodeURIComponent(id) + '/') : '/columns/';
+  } else if (hash === '#notice' || board === 'notice') {
+    targetUrl = '/notice/';
   } else if (hash === '#faq' || board === 'faq') {
     targetUrl = id ? ('/faq/?id=' + encodeURIComponent(id)) : '/faq/';
   } else if (hash === '#reviews' || board === 'reviews') {

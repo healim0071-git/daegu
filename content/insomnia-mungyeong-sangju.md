@@ -7,9 +7,17 @@ url: "/insomnia/mungyeong-sangju/"
 disease_slug: "insomnia"
 category: "불면증"
 keywords: ["문경불면증", "상주불면증", "문경 불면증 병원", "상주 불면증 병원", "문경 불면증 한의원", "상주 불면증 한의원", "문경 수면장애", "상주 수면클리닉"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/insomnia/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="mungyeong-sangju" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 문경·상주 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">중부내륙고속도로와 경부고속도로를 이용해 1시간대 이동이 가능한 문경·상주 권역 환자분들을 위해, 초진 시 정밀 검사(뇌파·HRV·심리척도)를 한 번에 완료하고 2~4주 주기 맞춤 한약 처방으로 통원 부담을 낮춘 원거리 집중 진료 체계를 운영합니다.</p>
+<p style="margin: 0;">문경 점촌·모전 및 상주 시내권에서 주말(토요일 11:00~16:00)이나 평일 야간(월·화·수·금 20시) 예약 진료를 선호하시는 분들께 맞추어 100% 사전 예약제로 대기 시간을 최소화해 드립니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

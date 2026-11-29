@@ -104,9 +104,10 @@
   <title>{{ if .Params.seo_title }}{{ .Params.seo_title }}{{ else if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
   {{ with .Params.keywords }}<meta name="keywords" content="{{ if (reflect.IsSlice .) }}{{ delimit . ", " }}{{ else }}{{ . }}{{ end }}">
   {{ else }}{{ with .Site.Params.keywords }}<meta name="keywords" content="{{ . }}">
-  {{ end }}{{ end }}<meta name="robots" content="index, follow">
+  {{ end }}{{ end }}
+  <meta name="robots" content="{{ .Params.robots_meta | default "index, follow" }}">
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="canonical" href="{{ .Params.canonical_url | default .Permalink }}">
 
   <!-- Naver Site Verification -->
   <meta name="naver-site-verification" content="54bdb91194fe192a07777afff7babb5894b57c4f" />
@@ -114,28 +115,51 @@
   <meta name="google-site-verification" content="jezJlLZCsNloa04nfC1qISjJK45zVviWzr--kmXZjgk" />
 
   <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{{ if .Params.seo_title }}{{ .Params.seo_title }}{{ else if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  {{- $ogTitle := "" -}}
+  {{- if .IsHome -}}
+    {{- $ogTitle = .Site.Params.ogTitle | default .Site.Title -}}
+  {{- else if .Params.seo_title -}}
+    {{- $ogTitle = .Params.seo_title -}}
+  {{- else -}}
+    {{- $ogTitle = printf "%s | 해아림한의원 대구본점" .Title -}}
+  {{- end -}}
+  {{- $ogDesc := "" -}}
+  {{- if .IsHome -}}
+    {{- $ogDesc = .Site.Params.ogDescription | default .Site.Params.description -}}
+  {{- else if .Description -}}
+    {{- $ogDesc = .Description -}}
+  {{- else -}}
+    {{- $ogDesc = .Site.Params.description -}}
+  {{- end -}}
+  {{- $ogImg := .Params.og_image | default .Site.Params.ogImage | default "https://healim-daegu.com/og.jpg" -}}
+  <meta property="og:type" content="{{ if and (or (eq .Section "columns") (eq .Section "notice")) .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="{{ $ogTitle }}">
+  <meta property="og:description" content="{{ $ogDesc }}">
+  <meta property="og:image" content="{{ $ogImg }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:site_name" content="해아림한의원 대구본점">
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{{ if .Params.seo_title }}{{ .Params.seo_title }}{{ else if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-  <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $ogTitle }}">
+  <meta name="twitter:description" content="{{ $ogDesc }}">
+  <meta name="twitter:image" content="{{ $ogImg }}">
 
   <!-- Font & CSS (healimsc.com 동일: 고운바탕 + Noto Serif KR + 프리텐다드 가변웹폰트) -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://i.ytimg.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@300;600;700;900&display=swap" media="print" onload="this.media='all'">
   <noscript>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@300;600;700;900&display=swap">
   </noscript>
-  <link rel="stylesheet" href="/css/style.css?v=20261113_opt1">
+  <link rel="stylesheet" href="/css/style.css?v=20261114_opt2">
 
   <!-- Favicon (해아림 공식 로고) -->
   <link rel="icon" type="image/png" href="/images/favicon.png">

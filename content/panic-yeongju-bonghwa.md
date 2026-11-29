@@ -1,4 +1,4 @@
-﻿---
+---
 title: "영주 봉화 공황장애 치료 병원 ㅣ 해아림한의원"
 seo_title: "영주 봉화 공황장애 치료 병원 ㅣ 해아림한의원"
 description: "영주 봉화 공황장애 치료 병원·한의원을 찾으신다면, 16여 년 임상 경험과 『걱정마 공황장애』 저자 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 갑작스러운 호흡곤란, 심장 두근거림, 광장공포증, 불안장애까지 뇌 편도체의 가짜 경보를 끄고 자율신경계 자생력을 깨워 회복후 안정적인 상태가 유지되게 돕습니다."
@@ -7,9 +7,17 @@ url: "/panic-disorder/yeongju-bonghwa/"
 disease_slug: "panic-disorder"
 category: "공황장애"
 keywords: ["영주공황장애", "봉화공황장애", "영주 공황장애", "봉화 공황장애", "영주 공황장애 병원", "봉화 공황장애 병원", "영주 공황장애 한의원", "봉화 공황장애 한의원"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/panic-disorder/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="yeongju-bonghwa" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 영주·봉화 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">중앙고속도로 및 KTX-이음(영주역~동대구역) 연계로 내원하시는 영주·봉화 권역 환자분들은 잦은 통원이 어렵기 때문에, 첫 내원 당일 종합 뇌신경 기능 평가와 체질 변증을 마치고 가정 내 생활관리 프로토콜을 함께 설계합니다.</p>
+<p style="margin: 0;">영주 가흥·휴천·풍기 및 봉화 지역에서 장거리 내원 시 동대구역에서 범어역까지 지하철·택시 10분 거리로 접근성이 뛰어나며, 2~4주 간격 경과 점검과 비대면 경과 상담을 병행합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

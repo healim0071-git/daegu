@@ -7,9 +7,17 @@ url: "/adhd/seongju-goryeong/"
 disease_slug: "adhd"
 category: "ADHD"
 keywords: ["성주ADHD", "성주 ADHD", "성주 ADHD 치료", "성주 ADHD 병원", "성주 ADHD 한의원", "고령ADHD", "고령 ADHD", "고령 ADHD 치료", "고령 ADHD 병원", "고령 ADHD 한의원", "성주 고령 ADHD"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/adhd/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="seongju-goryeong" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 성주·고령 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">성주·고령 서부 생활권에서 대구 수성구 범어역으로 이동하시는 환자분들을 위해, 달구벌대로 직결 노선 및 무료 지하주차 편의와 더불어 초진 당일 검사·결과 해석·맞춤 처방까지 한 번에 진행하는 효율적 진료 동선을 제공합니다.</p>
+<p style="margin: 0;">성주읍·선남 및 고령 대가야·다산 지역 환자분들은 토요일 점심시간 없는 연속 진료(11:00~16:00)를 활용해 가족 동반 내원도 부담 없이 진행하실 수 있습니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

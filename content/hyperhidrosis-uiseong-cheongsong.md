@@ -7,9 +7,17 @@ url: "/hyperhidrosis/uiseong-cheongsong/"
 disease_slug: "hyperhidrosis"
 category: "다한증"
 keywords: ["의성다한증", "청송다한증", "의성 다한증", "청송 다한증", "의성 다한증 병원", "청송 다한증 병원", "의성 다한증 치료", "청송 다한증 치료", "의성 다한증 한의원", "청송 다한증 한의원"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/hyperhidrosis/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="uiseong-cheongsong" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 의성·청송 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">중앙고속도로·상주영천고속도로를 이용해 내원하시는 의성·청송 권역 환자분들은 내원 횟수를 무리하게 늘리지 않고도 객관적 뇌파·HRV 수치 변화에 근거한 체계적 원거리 한방 치료를 받으실 수 있습니다.</p>
+<p style="margin: 0;">의성읍·안계 및 청송 지역 환자분들을 위해 초진 시 1시간 내외 심층 문진과 정밀 검사를 진행하고, 이후 2~4주 단위 경과 체크로 재발 방지까지 관리합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

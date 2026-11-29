@@ -1,4 +1,4 @@
-﻿---
+---
 title: "구미 자율신경실조증 치료 병원 ㅣ 해아림한의원"
 seo_title: "구미 자율신경실조증 치료 병원 ㅣ 해아림한의원"
 description: "구미 자율신경실조증 치료 병원·한의원을 찾으신다면, 16여 년 임상 노하우를 지닌 한방신경정신과 박사 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 두근거림, 어지럼증, 만성 소화불량, 불면, 식은땀, 호흡곤란 등 검사상 정상인 전신 신체화 증상을 교감·부교감신경 균형 복원으로 체계적으로 치료합니다."
@@ -10,6 +10,11 @@ keywords: ["구미자율신경실조증", "구미 자율신경실조증", "구�
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="gumi" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">구미(송정·형곡·옥계·인동·산동) 국가산업단지 및 주거권 환자분들은 KTX·광역철도(대경선) 및 경부고속도로로 대구 접근이 매우 편리하며, 교대근무·장시간 업무 피로에 특화된 야간진료 및 토요일 연속진료 프로그램을 많이 이용하십니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "김천 공황장애 치료 병원 ㅣ 해아림한의원"
 seo_title: "김천 공황장애 치료 병원 ㅣ 해아림한의원"
 description: "김천 공황장애 치료 병원·한의원을 찾으신다면, 16여 년 임상 경험과 『걱정마 공황장애』 저자 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 갑작스러운 호흡곤란, 심장 두근거림, 광장공포증, 불안장애까지 뇌 편도체의 가짜 경보를 끄고 자율신경계 자생력을 깨워 회복후 안정적인 상태가 유지되게 돕습니다."
@@ -10,6 +10,11 @@ keywords: ["김천공황장애", "김천 공황장애", "김천 공황장애 병
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="gimcheon" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">김천(혁신도시·율곡동·부곡동·평화동) 권역에서는 KTX(김천구미역~동대구역 20분대) 및 경부선·고속도로를 통해 범어역 본점까지 빠르게 내원하실 수 있어, 공공기관 직장인 및 가족 단위 2~3주 간격 집중 관리 비율이 높습니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

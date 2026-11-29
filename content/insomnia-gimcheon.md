@@ -10,6 +10,11 @@ keywords: ["김천불면증", "김천 불면증", "김천 불면증 병원", "�
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="gimcheon" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">김천(혁신도시·율곡동·부곡동·평화동) 권역에서는 KTX(김천구미역~동대구역 20분대) 및 경부선·고속도로를 통해 범어역 본점까지 빠르게 내원하실 수 있어, 공공기관 직장인 및 가족 단위 2~3주 간격 집중 관리 비율이 높습니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

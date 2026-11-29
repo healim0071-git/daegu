@@ -1,0 +1,43 @@
+---
+title: "[갱년기 역류성 식도염과 소화불량] 명치 끝이 답답하고 속이 쓰릴 때 미주신경과 위장 자율신경 조절"
+description: "에스트로겐 저하로 위장관 평활근 운동성이 저하되고 미주신경 긴장이 초래되는 원인 분석입니다."
+date: 2024-11-09T10:00:00+09:00
+lastmod: 2024-11-09T10:00:00+09:00
+category: "갱년기"
+author: "김대억 한방신경정신과 박사"
+type: "columns"
+layout: "single"
+slug: "col-auto-clim-10"
+disease_link: "/climacteric/"
+---
+
+<div class="column-single-wrapper">
+  <div class="column-single-summary">
+    <h2 class="col-sec-h2 col-summary-h2">칼럼 핵심 요약</h2>
+    <p>에스트로겐 저하로 위장관 평활근 운동성이 저하되고 미주신경 긴장이 초래되는 원인 분석입니다.</p>
+  </div>
+
+  <div class="column-single-body">
+<p>갱년기에는 위장 운동을 조절하는 자율신경 균형이 흔들려 위산 역류, 잦은 체기, 복부 팽만감이 동반됩니다. 비위(脾胃)의 담음을 삭히는 온담탕 가감 처방으로 속을 편안하게 다스려 영양 흡수력을 높입니다.</p>
+  </div>
+
+  <!-- 저자 소개 및 전문성 안내 (E-E-A-T 강화) -->
+  <div class="column-author-card">
+    <div class="author-badge">대표원장 감수 · 집필</div>
+    <h3>김대억 대표원장 (한방신경정신과 박사)</h3>
+    <p class="author-desc">
+      해아림한의원 대구본점 대표원장 · 『토닥토닥 틱장애』, 『걱정마 공황장애』 저자.<br>
+      대구시 및 경남 교육청 교직원·학부모 초청 뇌신경계 의학 강연 출강. 16년 임상 경험을 바탕으로 뇌신경계 질환의 근본 회복을 돕고 있습니다.
+    </p>
+  </div>
+
+  <!-- 진료 및 예약 안내 -->
+  <div class="column-cta-box">
+    <p class="cta-heading">증상이 의심되거나 조기 진료 상담이 필요하신가요?</p>
+    <p class="cta-sub">해아림한의원 대구본점은 깊이 있는 1:1 심층 상담을 위해 <strong>100% 사전 전화예약제</strong>로 운영됩니다.</p>
+    <div class="cta-actions">
+      <a href="tel:053-751-0071" class="btn-primary">📞 전화 상담 예약 (053-751-0071)</a>
+      <a href="/climacteric/" class="btn-secondary">갱년기 증후군 클리닉 알아보기 →</a>
+    </div>
+  </div>
+</div>

@@ -7,9 +7,17 @@ layout: "local"
 url: "/about/yeongju-bonghwa/"
 category: "한의원소개"
 keywords: ["영주정신과", "봉화정신과", "영주 정신과 치료", "봉화 정신과 치료", "영주 한방신경정신과", "봉화 한방신경정신과", "영주 소아정신과"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/about/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="yeongju-bonghwa" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 영주·봉화 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">중앙고속도로 및 KTX-이음(영주역~동대구역) 연계로 내원하시는 영주·봉화 권역 환자분들은 잦은 통원이 어렵기 때문에, 첫 내원 당일 종합 뇌신경 기능 평가와 체질 변증을 마치고 가정 내 생활관리 프로토콜을 함께 설계합니다.</p>
+<p style="margin: 0;">영주 가흥·휴천·풍기 및 봉화 지역에서 장거리 내원 시 동대구역에서 범어역까지 지하철·택시 10분 거리로 접근성이 뛰어나며, 2~4주 간격 경과 점검과 비대면 경과 상담을 병행합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

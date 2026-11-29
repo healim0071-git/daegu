@@ -119,94 +119,26 @@
         </details>
         {{ end }}
       {{ else }}
-                <!-- 메인 페이지 및 일반 페이지 기본 FAQ 5개 렌더링 -->
-        <!-- 커뮤니티 카테고리 최신순 FAQ 5개 완벽 동기화 정적 렌더링 -->
-      <details class="faq-item">
-        <summary>
-          <span class="faq-summary-left">
-            <span class="faq-q-badge">Q.</span>
-            <span class="faq-tag-badge">틱장애</span>
-            <span class="faq-q-text">초등학생 자녀의 틱 증상이 비염이나 알레르기 결막염과 겹칠 때는 어떻게 구분하나요?</span>
-          </span>
-        </summary>
-        <div class="faq-answer">
-          <div class="faq-content-body">
-            학령기 아동에서 틱 증상과 알레르기 질환은 겉으로 보기에 유사하지만 신경학적 발생 기전에는 명확한 차이가 있습니다. 비염이나 결막염 환아는 코점막의 충혈이나 안구 결막의 소양감, 통증 등 국소 부위의 물리적 불편함을 직접 호소하며, 항히스타민제나 안약 등 알레르기 약물을 투여하면 가려움과 함께 깜빡임이 즉각 완화됩니다.<br><br>
-            반면 틱 증상은 물리적 가려움보다는 눈이나 목 안쪽이 답답하고 찝찝하여 움직이지 않고는 견디기 힘든 불수의적 신경 충동(전조 감각 충동, Premonitory Urge)에 의해 무의식적으로 행해집니다. 또한 학습 스트레스, 피로, 긴장 상황이나 반대로 긴장이 풀리는 저녁 시간대에 증상 빈도가 급증하는 신경학적 변동성을 보입니다.<br><br>
-            해아림한의원 대구본점에서는 풍담(風痰)이 뇌신경계로 상충하여 기저핵-시상 회로의 운동 여과 기능이 저하된 것으로 변증하며, 신경 과각성을 가라앉히는 소아 맞춤 한약과 두경부 근막 이완 치료를 적용합니다.<br><br>
-            <a href="/tic-disorder/"><span>틱장애 정밀클리닉 알아보기</span> <span>&gt;</span></a>
+        <!-- 메인 페이지 및 일반 페이지 기본 FAQ 5개 (data/home_faqs.json 단일 소스 동기화) -->
+        {{ range site.Data.home_faqs }}
+        <details class="faq-item">
+          <summary>
+            <span class="faq-summary-left">
+              <span class="faq-q-badge">Q.</span>
+              <span class="faq-tag-badge">{{ .tag }}</span>
+              <span class="faq-q-text">{{ .q }}</span>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <div class="faq-content-body">
+              {{ .a | safeHTML }}<br><br>
+              {{ if .link }}
+              <a href="{{ .link }}"><span>{{ .linkText }}</span> <span>&gt;</span></a>
+              {{ end }}
+            </div>
           </div>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>
-          <span class="faq-summary-left">
-            <span class="faq-q-badge">Q.</span>
-            <span class="faq-tag-badge">공황장애</span>
-            <span class="faq-q-text">공황장애 발작 시 응급실에 가지 않고 스스로 진정시키는 가장 빠른 방법은 무엇인가요?</span>
-          </span>
-        </summary>
-        <div class="faq-answer">
-          <div class="faq-content-body">
-            공황발작이 시작될 때 공포감에 사로잡혀 가슴으로 얕고 빠른 과호흡을 지속하면 체내 이산화탄소가 과도하게 배출되어 어지럼증과 사지 저림이 심해집니다. 이때 가장 유효한 응급 대처법은 코로 4초간 천천히 숨을 들이쉬고, 7초간 호흡을 멈춘 뒤, 8초에 걸쳐 입으로 가늘고 길게 내쉬는 '4-7-8 복식 호흡'입니다.<br><br>
-            날숨을 들숨보다 2배 이상 길게 유지하면 뇌간의 미주신경(부교감신경)이 자극되어 치솟았던 심박수와 혈압이 수 분 내로 하향 안정됩니다. 뇌의 일시적인 편도체 경보 오작동일 뿐 심장마비로 이어지지 않는다는 의학적 사실을 상기하는 인지적 재평가가 필수적입니다.<br><br>
-            해아림한의원 대구본점에서는 뇌파(QEEG) 및 HRV 자율신경 검사로 신경계 불균형을 정밀 진단하고 맞춤 한약과 두개천골요법(CST)으로 편도체 과열을 정상화합니다.<br><br>
-            <a href="/panic-disorder/"><span>공황장애 정밀클리닉 알아보기</span> <span>&gt;</span></a>
-          </div>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>
-          <span class="faq-summary-left">
-            <span class="faq-q-badge">Q.</span>
-            <span class="faq-tag-badge">불면증</span>
-            <span class="faq-q-text">수면제를 6개월 이상 장기 복용 중인데, 한방 치료로 점진적 단약이 가능한가요?</span>
-          </span>
-        </summary>
-        <div class="faq-answer">
-          <div class="faq-content-body">
-            수면제나 수면유도제는 뇌 중추를 인위적으로 마비시키는 방식으로, 장기 복용 시 약물 내성과 낮 시간대 몽롱함, 의존성이 발생하기 쉽습니다. 갑작스러운 투약 중단은 반동성 불면을 유발하므로 기존 약물을 유지하며 한방 치료를 병행해야 합니다.<br><br>
-            한의학에서는 뇌의 상열감과 심장의 화를 식히고 뇌 자생력을 회복시키는 수승화강 맞춤 한약(산조인탕, 귀비탕 등)으로 뇌 스스로 수면 델타파를 형성하도록 유도한 후 단계적으로 약물을 감량(테이퍼링)해 나갑니다.<br><br>
-            <a href="/insomnia/"><span>수면장애·불면증 클리닉 알아보기</span> <span>&gt;</span></a>
-          </div>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>
-          <span class="faq-summary-left">
-            <span class="faq-q-badge">Q.</span>
-            <span class="faq-tag-badge">자율신경실조증</span>
-            <span class="faq-q-text">내과나 신경과 검사에서 모든 수치가 정상인데도 가슴 두근거림과 어지럼증이 지속되는 이유는 무엇인가요?</span>
-          </span>
-        </summary>
-        <div class="faq-answer">
-          <div class="faq-content-body">
-            CT, MRI, 혈액 검사상 정상 소견이 나오는 이유는 장기 조직의 기질적 파괴가 아니라 장기의 기능을 조율하는 자율신경계(교감-부교감신경) 조절 회로의 기능적 불균형이기 때문입니다.<br><br>
-            교감신경이 지속적으로 과항진되면 심박수 급증, 혈관 수축, 호흡 가쁨, 만성 소화불량이 발생합니다. 해아림한의원 대구본점에서는 HRV 정밀 검사와 경추-두개골 이완, 뇌신경계 순환 한약으로 무너진 자율신경 리듬을 회복시킵니다.<br><br>
-            <a href="/dysautonomia/"><span>자율신경실조증 클리닉 알아보기</span> <span>&gt;</span></a>
-          </div>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>
-          <span class="faq-summary-left">
-            <span class="faq-q-badge">Q.</span>
-            <span class="faq-tag-badge">어지럼증</span>
-            <span class="faq-q-text">이석증 치료 후에도 머리가 멍하고 구름 위를 걷는 듯한 느낌이 남아있는 이유는 무엇인가요?</span>
-          </span>
-        </summary>
-        <div class="faq-answer">
-          <div class="faq-content-body">
-            이석 정복술 후에도 지속되는 멍함과 흔들림은 급성 전정 충격으로 인해 뇌의 공간 지각 신경망이 과민해진 지속성 체위-지각 어지럼증(PPPD) 혹은 전정 기능 보상 부전 때문입니다.<br><br>
-            귀 자체의 문제가 해결되었더라도 뇌에서 시각-전정 감각의 불일치가 지속되면 불안과 만성 어지럼이 남게 됩니다. 해아림한의원에서는 평간잠양 한약과 전정 감각 재훈련, 상부 경추 교정을 통해 뇌의 평형 감각을 정상화합니다.<br><br>
-            <a href="/dizziness/"><span>어지럼증·이명 클리닉 알아보기</span> <span>&gt;</span></a>
-          </div>
-        </div>
-      </details>
+        </details>
+        {{ end }}
       {{ end }}
     </div>
 
@@ -462,28 +394,28 @@
       {{ if $diseaseColumns }}
         {{/* 10개 질환 상세페이지: 해당 질환에 맞는 치료 칼럼 3개 표시 */}}
         {{ range $diseaseColumns }}
-        <li class="bottom-item-card bottom-column-card" onclick="openCommonBottomDetail('columns', '{{ .id }}')">
+        <li class="bottom-item-card bottom-column-card" onclick="window.location.href='/columns/{{ .id }}/'">
           <div class="bottom-column-body">
             <div class="bottom-column-top-meta">
               <span class="bottom-card-category">{{ .category }}</span>
               <span class="bottom-column-date">{{ .date }}</span>
             </div>
-            <h3 class="bottom-card-title">{{ .title }}</h3>
+            <h3 class="bottom-card-title"><a href="/columns/{{ .id }}/" style="color:inherit;text-decoration:none;">{{ .title }}</a></h3>
             <p class="bottom-card-desc">{{ .desc }}</p>
             <div class="bottom-card-footer">
               <span>{{ .author | default "해아림한의원" }}</span>
-              <span class="bottom-column-read-btn">칼럼 읽기 &gt;</span>
+              <a href="/columns/{{ .id }}/" class="bottom-column-read-btn" style="text-decoration:none;">칼럼 읽기 &gt;</a>
             </div>
           </div>
           <div class="bottom-card-media bottom-column-media">
-            <img src="{{ .img }}" alt="{{ .imgAlt }}" onerror="this.onerror=null; this.src='/images/books/book_tic.png';">
+            <img src="{{ .img }}" alt="{{ .imgAlt }}" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_tic.png';">
           </div>
         </li>
 {{ end }}
       {{ else }}
                 <!-- 메인 페이지 및 기타 페이지: 커뮤니티 카테고리 최신순 칼럼 3개 완벽 동기화 정적 렌더링 -->
       <!-- 칼럼 1 (#218) -->
-      <li class="bottom-item-card bottom-column-card" onclick="openCommonBottomDetail('columns', 'col-auto-clim-218')">
+      <li class="bottom-item-card bottom-column-card" onclick="window.location.href='/columns/col-auto-clim-218/'">
         <div class="bottom-column-body">
           <div class="bottom-column-top-meta">
             <span class="bottom-card-category">갱년기</span>
@@ -497,17 +429,17 @@
           </div>
         </div>
         <div class="bottom-card-media bottom-column-media">
-          <img src="/images/columns/column_16_hormone.svg" alt="[포항 영덕 갱년기] 갱년기 자율신경 실조 진단과 뇌신경 활력 회복법" onerror="this.onerror=null; this.src='/images/books/book_panic.png';">
+          <img src="/images/columns/column_16_hormone.svg" alt="[포항 영덕 갱년기] 갱년기 자율신경 실조 진단과 뇌신경 활력 회복법" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_panic.png';">
         </div>
       </li>
 <!-- 칼럼 2 (#217) -->
-      <li class="bottom-item-card bottom-column-card" onclick="openCommonBottomDetail('columns', 'col-auto-insomnia-217')">
+      <li class="bottom-item-card bottom-column-card" onclick="window.location.href='/columns/col-auto-insomnia-217/'">
         <div class="bottom-column-body">
           <div class="bottom-column-top-meta">
             <span class="bottom-card-category">불면증</span>
             <span class="bottom-column-date">2026.11.03</span>
           </div>
-          <h3 class="bottom-card-title">[대구 불면증] 자도 개운하지가 않고 새벽 3시마다 깨는 40대 직장인 만성 불면증 치료사례</h3>
+          <h3 class="bottom-card-title">새벽 3시마다 깨는 불면증, 왜 그럴까요? 직장인 야간 코르티솔 각성과 수면유지장애 치료 사례</h3>
           <p class="bottom-card-desc">[대구 불면증] 대구 수성구 범어동과 만촌동 지역 환자분들을 위한 불면증 치료사례 분석 및 원인 치료 가이드입니다.</p>
           <div class="bottom-card-footer">
             <span>해아림한의원</span>
@@ -515,17 +447,17 @@
           </div>
         </div>
         <div class="bottom-card-media bottom-column-media">
-          <img src="/images/columns/column_15_neurotransmitter.svg" alt="[대구 불면증] 40대 직장인 만성 불면증 치료사례" onerror="this.onerror=null; this.src='/images/books/book_tic.png';">
+          <img src="/images/columns/column_15_neurotransmitter.svg" alt="[대구 불면증] 40대 직장인 만성 불면증 치료사례" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_tic.png';">
         </div>
       </li>
 <!-- 칼럼 3 (#216) -->
-      <li class="bottom-item-card bottom-column-card" onclick="openCommonBottomDetail('columns', 'col-auto-panic-216')">
+      <li class="bottom-item-card bottom-column-card" onclick="window.location.href='/columns/col-auto-panic-216/'">
         <div class="bottom-column-body">
           <div class="bottom-column-top-meta">
             <span class="bottom-card-category">공황장애</span>
             <span class="bottom-column-date">2026.11.03</span>
           </div>
-          <h3 class="bottom-card-title">[구미 공황장애] 과호흡과 가슴 답답함으로 응급실을 수차례 찾았던 40대 가장의 공황발작 치료 사례</h3>
+          <h3 class="bottom-card-title">갑자기 숨이 안 쉬어지고 심장이 터질 듯 뛸 때, 공황발작일까 심장질환일까? 40대 직장인 과호흡 회복 가이드</h3>
           <p class="bottom-card-desc">[구미 공황장애] 구미 송정동과 형곡동 지역 환자분들을 위한 공황장애 치료사례 분석 및 원인 치료 가이드입니다.</p>
           <div class="bottom-card-footer">
             <span>해아림한의원</span>
@@ -533,7 +465,7 @@
           </div>
         </div>
         <div class="bottom-card-media bottom-column-media">
-          <img src="/images/columns/column_1_palpitation.svg" alt="[구미 공황장애] 40대 가장의 공황발작 치료 사례" onerror="this.onerror=null; this.src='/images/books/book_panic.png';">
+          <img src="/images/columns/column_1_palpitation.svg" alt="[구미 공황장애] 40대 가장의 공황발작 치료 사례" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_panic.png';">
         </div>
       </li>
 {{ end }}
@@ -636,8 +568,8 @@
     <div class="guide-box">
       <h3 style="font-size: 1.3rem; font-weight: 800; color: #0C4349; margin-bottom: 14px;">🏥 해아림한의원 대구본점 진료 예약 및 내원 안내</h3>
       <div class="clinic-summary">
-        <p style="margin-bottom: 8px; font-size: 0.96rem; line-height: 1.65;"><strong>진료시간:</strong> 평일(월·화·수·금) 12:00 ~ 20:00 (매일 야간진료) | 토요일 11:00 ~ 16:00 (점심시간 없음)</p>
-        <p style="margin-bottom: 8px; font-size: 0.96rem; line-height: 1.65;"><strong>휴진일:</strong> 매주 목요일, 일요일 정기 휴진</p>
+        <p style="margin-bottom: 8px; font-size: 0.96rem; line-height: 1.65;"><strong>진료시간:</strong> 평일(월·화·수·금) 12:00 ~ 20:00 (야간진료) | 토요일 11:00 ~ 16:00 (점심시간 없음)</p>
+        <p style="margin-bottom: 8px; font-size: 0.96rem; line-height: 1.65;"><strong>휴진일:</strong> 매주 목요일·일요일·공휴일 휴진 (방문 전 전화 확인 권장)</p>
         <p style="margin-bottom: 8px; font-size: 0.96rem; line-height: 1.65;"><strong>위치:</strong> 대구 수성구 달구벌대로 2435, 두산위브 상가 3층 (지하철 2호선 범어역 도보 이동 / 두산위브 상가 무료 주차 전액 지원)</p>
         <p style="margin-bottom: 8px; font-size: 0.96rem; line-height: 1.65;"><strong>100% 전화상담 예약제:</strong> 📞 <a href="tel:053-751-0071">053-751-0071</a></p>
       </div>
@@ -667,23 +599,23 @@
 
 
 <!-- ── 공통 바텀 상세 모달 플레이어 (FAQ/후기/칼럼/유튜브 반응형 팝업) ── -->
-<div class="healim-modal-backdrop" id="commonBottomDetailModalBackdrop" onclick="if(event.target === this) closeCommonBottomDetailModal();">
+<div class="healim-modal-backdrop" id="commonBottomDetailModalBackdrop" aria-hidden="true" onclick="if(event.target === this) closeCommonBottomDetailModal();">
   <div class="healim-modal-dialog">
     <div class="healim-modal-header">
       <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-        <span class="bottom-sec-badge" id="commonBottomModalCategory" style="margin-bottom: 0;">분류</span>
-        <h3 class="healim-modal-title" id="commonBottomModalTitle">제목</h3>
+        <span class="bottom-sec-badge" id="commonBottomModalCategory" style="margin-bottom: 0;"></span>
+        <h3 class="healim-modal-title" id="commonBottomModalTitle"></h3>
       </div>
-      <button type="button" class="btn-modal-close" onclick="closeCommonBottomDetailModal()">&times;</button>
+      <button type="button" class="btn-modal-close" aria-label="닫기" onclick="closeCommonBottomDetailModal()">&times;</button>
     </div>
     <div class="modal-meta-row">
       <div>
-        작성자: <strong style="color: #0d3a42;" id="commonBottomModalAuthor">해아림한의원</strong>
+        작성자: <strong style="color: #0d3a42;" id="commonBottomModalAuthor">해아림한의원 대구본점</strong>
         <span style="margin: 0 8px; color: #cbd5e1;">|</span>
-        등록일: <span id="commonBottomModalDate">2026.09.28</span>
+        등록일: <span id="commonBottomModalDate"></span>
       </div>
       <div>
-        조회수: <span id="commonBottomModalViews">1</span>
+        조회수: <span id="commonBottomModalViews"></span>
       </div>
     </div>
     <div id="commonBottomModalYoutubeArea" style="display: none; margin-bottom: 16px;"></div>
@@ -693,9 +625,7 @@
         🔒 회원 인증 열람: 의료법 제56조에 따라 로그인 회원에게 제공되는 원본 치료후기 사진입니다.
       </div>
     </div>
-    <div id="commonBottomModalContent" class="modal-content-body">
-      내용이 여기에 표시됩니다.
-    </div>
+    <div id="commonBottomModalContent" class="modal-content-body"></div>
     <div class="modal-footer">
       <a id="commonBottomModalMoreLink" href="/columns/">
         <span>커뮤니티에서 더 많은 글 보기 &gt;</span>

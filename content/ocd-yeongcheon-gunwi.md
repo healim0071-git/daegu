@@ -7,9 +7,17 @@ url: "/ocd/yeongcheon-gunwi/"
 disease_slug: "ocd"
 category: "강박증"
 keywords: ["영천강박증", "군위강박증", "영천 강박증 병원", "군위 강박증 병원", "영천 강박증 한의원", "군위 강박증 한의원", "영천 불안장애", "군위 신경정신과"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/ocd/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="yeongcheon-gunwi" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 영천·군위 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">대구와 인접한 영천·군위 생활권 환자분들은 대구선·경부고속도로 및 중앙고속도로를 통해 범어역까지 30~40분 내외로 도달할 수 있어, 평일 20시 야간진료(월·화·수·금)와 토요일 진료를 활용한 주 1~2회 꾸준한 침·약침 병행 치료에 적합합니다.</p>
+<p style="margin: 0;">영천 완산·야사·금호 및 군위권 직장인·학생 환자분들을 위해 퇴근·방과 후 야간 예약 슬롯을 운영하며, 증상 변동에 따라 유연하게 처방을 조절합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

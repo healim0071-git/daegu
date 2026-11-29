@@ -1,0 +1,78 @@
+{{ define "main" }}
+{{ partial "community-header.html" (dict "context" . "activeTab" "notice") }}
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 10px;">
+  <div style="display: flex; gap: 8px; flex-wrap: wrap;" id="noticeCatFilters">
+    <button type="button" class="notice-filter-btn is-active" data-cat="ALL" onclick="filterNotices('ALL', this)">전체 ({{ len .Pages }})</button>
+    <button type="button" class="notice-filter-btn" data-cat="공지사항" onclick="filterNotices('공지사항', this)">공지사항</button>
+    <button type="button" class="notice-filter-btn" data-cat="언론·소식" onclick="filterNotices('언론·소식', this)">언론·소식</button>
+  </div>
+  <div style="font-size: 13px; color: #64748B;">
+    해아림한의원 대구본점 진료 안내 · 휴진 공지 · 언론 보도
+  </div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,0.02); margin-bottom: 32px;">
+  <table class="community-board-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
+    <thead>
+      <tr style="background: #F8FAFB; border-bottom: 1.5px solid #E2E8F0; color: #475569; font-weight: 700; font-size: 13.5px;">
+        <th style="width: 8%; padding: 14px 10px; text-align: center;">번호</th>
+        <th style="width: 15%; padding: 14px 10px; text-align: center;">분류</th>
+        <th style="padding: 14px 16px;">제목</th>
+        <th style="width: 16%; padding: 14px 12px; text-align: center;">작성일</th>
+      </tr>
+    </thead>
+    <tbody id="noticeTableBody">
+      {{ $total := len .Pages }}
+      {{ range $idx, $p := .Pages.ByDate.Reverse }}
+      <tr class="notice-row" data-cat="{{ $p.Params.category | default "공지사항" }}" style="border-bottom: 1px solid #F1F5F9; transition: background 0.15s;" onmouseover="this.style.background='#F8FAFB';" onmouseout="this.style.background='#FFFFFF';">
+        <td style="padding: 14px 10px; text-align: center; color: #64748B; font-size: 13px;">{{ sub $total $idx }}</td>
+        <td style="padding: 14px 10px; text-align: center;">
+          <span style="display: inline-block; padding: 3px 8px; background: {{ if eq ($p.Params.category | default "공지사항") "공지사항" }}#E6F6F8{{ else }}#FEF3C7{{ end }}; color: {{ if eq ($p.Params.category | default "공지사항") "공지사항" }}#008194{{ else }}#B45309{{ end }}; font-size: 12px; font-weight: 700; border-radius: 4px; white-space: nowrap;">{{ $p.Params.category | default "공지사항" }}</span>
+        </td>
+        <td style="padding: 14px 16px;">
+          <a href="{{ $p.RelPermalink }}" style="color: #0F172A; font-weight: 700; text-decoration: none; font-size: 14.5px; line-height: 1.45; display: block;">{{ $p.Title }}</a>
+        </td>
+        <td style="padding: 14px 12px; text-align: center; color: #64748B; font-size: 13px; white-space: nowrap;">
+          <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006.01.02" }}</time>
+        </td>
+      </tr>
+      {{ end }}
+    </tbody>
+  </table>
+</div>
+
+<style>
+.notice-filter-btn {
+  padding: 8px 16px;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 20px;
+  background: #FFFFFF;
+  color: #475569;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.notice-filter-btn:hover {
+  border-color: #008194;
+  color: #008194;
+}
+.notice-filter-btn.is-active {
+  background: #0C4349;
+  border-color: #0C4349;
+  color: #FFFFFF;
+}
+</style>
+<script>
+function filterNotices(cat, btn) {
+  document.querySelectorAll('.notice-filter-btn').forEach(function(b){ b.classList.remove('is-active'); });
+  if (btn) btn.classList.add('is-active');
+  document.querySelectorAll('.notice-row').forEach(function(row){
+    row.style.display = (cat === 'ALL' || row.getAttribute('data-cat') === cat) ? '' : 'none';
+  });
+}
+</script>
+</div>
+{{ end }}
+

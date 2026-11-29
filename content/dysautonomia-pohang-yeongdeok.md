@@ -1,4 +1,4 @@
-﻿---
+---
 title: "포항 영덕 자율신경실조증 치료 병원 ㅣ 해아림한의원"
 seo_title: "포항 영덕 자율신경실조증 치료 병원 ㅣ 해아림한의원"
 description: "포항 영덕 자율신경실조증 치료 병원·한의원을 찾으신다면, 16여 년 임상 노하우를 지닌 한방신경정신과 박사 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 두근거림, 어지럼증, 만성 소화불량, 불면, 식은땀, 호흡곤란 등 검사상 정상인 전신 신체화 증상을 교감·부교감신경 균형 복원으로 체계적으로 치료합니다."
@@ -10,6 +10,11 @@ keywords: ["포항자율신경실조증", "영덕자율신경실조증", "포항
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="pohang-yeongdeok" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">포항(양덕·두호·이동·효자·오천) 및 영덕 동해안권 환자분들은 KTX(포항역~동대구역 35분)와 대구포항고속도로를 통해 내원하시며, 원거리 통원 효율을 높이는 당일 원스톱 검사·해석 및 2~4주 주기 집중 관리 프로토콜을 적용합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

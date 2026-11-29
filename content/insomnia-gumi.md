@@ -10,6 +10,11 @@ keywords: ["구미불면증", "구미 불면증", "구미 불면증 병원", "�
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="gumi" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">구미(송정·형곡·옥계·인동·산동) 국가산업단지 및 주거권 환자분들은 KTX·광역철도(대경선) 및 경부고속도로로 대구 접근이 매우 편리하며, 교대근무·장시간 업무 피로에 특화된 야간진료 및 토요일 연속진료 프로그램을 많이 이용하십니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

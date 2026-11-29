@@ -1,4 +1,4 @@
-﻿---
+---
 title: "영양 울진 어지럼증 치료 병원 ㅣ 해아림한의원"
 seo_title: "영양 울진 어지럼증 치료 병원 ㅣ 해아림한의원"
 description: "영양 울진 어지럼증 치료 병원·한의원을 찾으신다면, 16여 년 임상 노하우를 지닌 한방신경정신과 박사 김대억 대표원장이 직접 1:1 진료하는 해아림한의원 대구본점(범어역)을 만나보세요. 뇌 MRI·이비인후과 검사상 정상인 만성 어지럼부터 이석증 후유증, 메니에르, 심인성 어지럼, 두통·이명 동반까지 뇌 신경계와 자율신경 자생력을 깨워 회복후 안정적인 상태가 유지되게 돕습니다."
@@ -7,9 +7,17 @@ url: "/dizziness/yeongyang-uljin/"
 disease_slug: "dizziness"
 category: "어지럼증"
 keywords: ["영양어지럼증", "울진어지럼증", "영양 어지럼증", "울진 어지럼증", "영양 어지럼증 병원", "울진 어지럼증 병원", "영양 어지럼증 한의원"]
+robots_meta: "noindex, follow"
+canonical_url: "https://healim-daegu.com/dizziness/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="yeongyang-uljin" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 영양·울진 권역 맞춤 내원·통원 안내</strong>
+<p style="margin: 0 0 8px;">경북 동북권(영양·울진)에서 전문 한방신경정신과 진료를 찾아 대구본점으로 오시는 환자분들을 위해, 장거리 이동 피로를 줄이는 원스톱 당일 검사·상담 및 월 1~2회 집중 관리 일정을 지원합니다.</p>
+<p style="margin: 0;">영양·울진 지역에서 자차 방문 시 범어역 두산위브 상가 전용 지하주차장 무료 주차를 지원하며, 치료 경과에 맞춘 단계별 탕약 조제와 생활 리듬 교정 가이드를 제공합니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

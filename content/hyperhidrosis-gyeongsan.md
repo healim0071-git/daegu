@@ -10,6 +10,11 @@ keywords: ["경산다한증", "경산 다한증", "경산 다한증 병원", "�
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="gyeongsan" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">경산(하양·압량·중산·사동·옥산) 지역은 달구벌대로와 도시철도 2호선으로 범어역 본점과 15~25분 생활권으로 직결되어, 영남대·하양권 대학생과 직장인·학부모님들이 퇴근·하교 후 야간진료로 꾸준히 통원하고 계십니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">

@@ -10,6 +10,11 @@ keywords: ["예천강박증", "안동강박증", "예천 강박증 병원", "안
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
+<div data-region-guide="yecheon-andong" style="background: #F4F9FA; border: 1px solid #CDE4E8; border-left: 4px solid #008194; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 0.96rem; line-height: 1.75; color: #1E293B;">
+<strong style="color: #0C4349; display: block; margin-bottom: 6px;">📍 권역별 실제 내원 동선 및 진료 특징</strong>
+<p style="margin: 0;">안동(옥동·용상·송현)·예천(경북도청 신도시) 북부 중심권 환자분들은 중앙고속도로 및 KTX-이음 직통 노선으로 내원하시며, 도청 신도시 학부모님과 직장인들의 주말(토요일 11:00~16:00) 집중 예약 비중이 높은 지역입니다.</p>
+</div>
+
 
 <!-- 상단 요약 안내 박스 -->
 <div style="background: #F8FAFB; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 24px 22px; margin-bottom: 28px;">
