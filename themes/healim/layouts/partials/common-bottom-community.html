@@ -402,7 +402,7 @@
             <h3 class="bottom-card-title"><a href="/columns/{{ .id }}/" style="color:inherit;text-decoration:none;">{{ .title }}</a></h3>
             <p class="bottom-card-desc">{{ .desc }}</p>
             <div class="bottom-card-footer">
-              <span>{{ .author | default "해아림한의원" }}</span>
+              <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">{{ .author | default "김대억 대표원장" }}</a>
               <a href="/columns/{{ .id }}/" class="bottom-column-read-btn" style="text-decoration:none;">칼럼 읽기 &gt;</a>
             </div>
           </div>
@@ -423,7 +423,7 @@
           <h3 class="bottom-card-title">[포항 영덕 갱년기] 갱년기 이후 가슴 두근거림과 만성 불면, 무기력증이 심한데 왜 그럴까요? 갱년기 자율신경 실조(HRV 저하) 진단과 뇌신경 활력 회복법</h3>
           <p class="bottom-card-desc">[포항 영덕 갱년기] 포항 양덕동과 두호동 영덕 지역 환자분들을 위한 갱년기 Q&amp;A 안내 및 원인 치료 가이드입니다.</p>
           <div class="bottom-card-footer">
-            <span>해아림한의원</span>
+            <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">김대억 대표원장</a>
             <span class="bottom-column-read-btn">칼럼 읽기 &gt;</span>
           </div>
         </div>
@@ -441,7 +441,7 @@
           <h3 class="bottom-card-title">새벽 3시마다 깨는 불면증, 왜 그럴까요? 직장인 야간 코르티솔 각성과 수면유지장애 치료 사례</h3>
           <p class="bottom-card-desc">[대구 불면증] 대구 수성구 범어동과 만촌동 지역 환자분들을 위한 불면증 치료사례 분석 및 원인 치료 가이드입니다.</p>
           <div class="bottom-card-footer">
-            <span>해아림한의원</span>
+            <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">김대억 대표원장</a>
             <span class="bottom-column-read-btn">칼럼 읽기 &gt;</span>
           </div>
         </div>
@@ -459,7 +459,7 @@
           <h3 class="bottom-card-title">갑자기 숨이 안 쉬어지고 심장이 터질 듯 뛸 때, 공황발작일까 심장질환일까? 40대 직장인 과호흡 회복 가이드</h3>
           <p class="bottom-card-desc">[구미 공황장애] 구미 송정동과 형곡동 지역 환자분들을 위한 공황장애 치료사례 분석 및 원인 치료 가이드입니다.</p>
           <div class="bottom-card-footer">
-            <span>해아림한의원</span>
+            <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">김대억 대표원장</a>
             <span class="bottom-column-read-btn">칼럼 읽기 &gt;</span>
           </div>
         </div>
@@ -609,7 +609,7 @@
     </div>
     <div class="modal-meta-row">
       <div>
-        작성자: <strong style="color: #0d3a42;" id="commonBottomModalAuthor">해아림한의원 대구본점</strong>
+        작성자: <a id="commonBottomModalAuthorLink" href="/about/#doctor" rel="author" style="color: #008194; text-decoration: none;"><strong style="color: #008194;" id="commonBottomModalAuthor">김대억 대표원장</strong></a>
         <span style="margin: 0 8px; color: #cbd5e1;">|</span>
         등록일: <span id="commonBottomModalDate"></span>
       </div>

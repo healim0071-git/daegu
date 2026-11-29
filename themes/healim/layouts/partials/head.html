@@ -107,6 +107,10 @@
   {{ end }}{{ end }}
   <meta name="robots" content="{{ .Params.robots_meta | default "index, follow" }}">
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta name="author" content="김대억 대표원장">
+  {{- if eq .Section "columns" }}
+  <link rel="author" href="{{ .Site.BaseURL }}about/#doctor">
+  {{- end }}
   <link rel="canonical" href="{{ .Params.canonical_url | default .Permalink }}">
 
   <!-- Naver Site Verification -->

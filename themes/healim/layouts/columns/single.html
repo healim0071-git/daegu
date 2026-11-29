@@ -12,7 +12,7 @@
       <span style="display: inline-block; padding: 4px 12px; background: #E6F6F8; color: #008194; font-weight: 700; font-size: 13px; border-radius: 20px; margin-bottom: 12px;">{{ .Params.category }}</span>
       <h1 style="font-size: 26px; font-weight: 800; color: #0F172A; line-height: 1.4; margin: 0 0 16px;">{{ .Title }}</h1>
       <div style="font-size: 14px; color: #64748B; display: flex; gap: 16px; flex-wrap: wrap;">
-        <span>✍️ {{ .Params.author }}</span>
+        <span>✍️ <a href="/about/#doctor" rel="author" class="column-author-link" style="color: #008194; font-weight: 700; text-decoration: none;">{{ .Params.author | default "김대억 대표원장" }}</a></span>
         <span>📅 {{ .Date.Format "2006.01.02" }}</span>
         <span>📍 대구 수성구 범어역 해아림한의원</span>
       </div>
@@ -79,6 +79,10 @@
         font-weight: 800;
         color: #0C4349;
         margin: 0 0 6px;
+      }
+      .column-author-link:hover,
+      .column-content-area .column-author-card a:hover {
+        text-decoration: underline !important;
       }
       .column-content-area .author-desc {
         font-size: 14px;

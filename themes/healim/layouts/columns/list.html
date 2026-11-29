@@ -15,7 +15,7 @@
       </h2>
       <p style="font-size: 14px; color: #64748B; line-height: 1.6; margin: 0 0 16px; flex-grow: 1;">{{ .Description | truncate 120 }}</p>
       <div style="font-size: 13px; color: #94A3B8; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #F1F5F9; padding-top: 12px;">
-        <span>{{ .Params.author }}</span>
+        <a href="/about/#doctor" rel="author" style="color: #008194; font-weight: 600; text-decoration: none;">{{ .Params.author | default "김대억 대표원장" }}</a>
         <a href="{{ .Permalink }}" style="color: #008194; font-weight: 600; text-decoration: none;">전문 읽기 →</a>
       </div>
     </article>
