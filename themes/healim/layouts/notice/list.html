@@ -12,7 +12,7 @@
   </div>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,0.02); margin-bottom: 32px;">
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,0.02); margin-bottom: 24px;">
   <table class="community-board-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
     <thead>
       <tr style="background: #F8FAFB; border-bottom: 1.5px solid #E2E8F0; color: #475569; font-weight: 700; font-size: 13.5px;">
@@ -26,7 +26,7 @@
       {{ $total := len .Pages }}
       {{ range $idx, $p := .Pages.ByDate.Reverse }}
       <tr class="notice-row" data-cat="{{ $p.Params.category | default "공지사항" }}" style="border-bottom: 1px solid #F1F5F9; transition: background 0.15s;" onmouseover="this.style.background='#F8FAFB';" onmouseout="this.style.background='#FFFFFF';">
-        <td style="padding: 14px 10px; text-align: center; color: #64748B; font-size: 13px;">{{ sub $total $idx }}</td>
+        <td class="notice-num-cell" style="padding: 14px 10px; text-align: center; color: #64748B; font-size: 13px;">{{ sub $total $idx }}</td>
         <td style="padding: 14px 10px; text-align: center;">
           <span style="display: inline-block; padding: 3px 8px; background: {{ if eq ($p.Params.category | default "공지사항") "공지사항" }}#E6F6F8{{ else }}#FEF3C7{{ end }}; color: {{ if eq ($p.Params.category | default "공지사항") "공지사항" }}#008194{{ else }}#B45309{{ end }}; font-size: 12px; font-weight: 700; border-radius: 4px; white-space: nowrap;">{{ $p.Params.category | default "공지사항" }}</span>
         </td>
@@ -40,6 +40,11 @@
       {{ end }}
     </tbody>
   </table>
+</div>
+
+<!-- 페이지네이션 -->
+<div class="board-pagination-wrapper" style="display: flex; justify-content: center; align-items: center; width: 100%; margin: 32px auto 48px; text-align: center;">
+  <div id="noticePagination" class="board-pagination" style="display: flex; justify-content: center; align-items: center; gap: 6px; margin: 0 auto; width: 100%;"></div>
 </div>
 
 <style>
@@ -65,13 +70,129 @@
 }
 </style>
 <script>
-function filterNotices(cat, btn) {
-  document.querySelectorAll('.notice-filter-btn').forEach(function(b){ b.classList.remove('is-active'); });
-  if (btn) btn.classList.add('is-active');
-  document.querySelectorAll('.notice-row').forEach(function(row){
-    row.style.display = (cat === 'ALL' || row.getAttribute('data-cat') === cat) ? '' : 'none';
-  });
-}
+(function() {
+  var noticeCurrentCat = 'ALL';
+  var noticeCurrentPage = 1;
+  var noticePerPage = 10;
+
+  function renderNoticeList(shouldScroll) {
+    var allRows = Array.prototype.slice.call(document.querySelectorAll('#noticeTableBody .notice-row'));
+    var filtered = allRows.filter(function(row) {
+      return noticeCurrentCat === 'ALL' || row.getAttribute('data-cat') === noticeCurrentCat;
+    });
+
+    var total = filtered.length;
+    var totalPages = Math.ceil(total / noticePerPage) || 1;
+    if (noticeCurrentPage > totalPages) noticeCurrentPage = 1;
+    if (noticeCurrentPage < 1) noticeCurrentPage = 1;
+
+    var startIdx = (noticeCurrentPage - 1) * noticePerPage;
+    var endIdx = startIdx + noticePerPage;
+
+    allRows.forEach(function(row) {
+      row.style.display = 'none';
+    });
+
+    filtered.slice(startIdx, endIdx).forEach(function(row, idx) {
+      row.style.display = '';
+      var numCell = row.querySelector('.notice-num-cell');
+      if (numCell) {
+        numCell.textContent = total - (startIdx + idx);
+      }
+    });
+
+    renderNoticePagination(totalPages);
+
+    if (shouldScroll) {
+      var target = document.querySelector('.community-board-table') || document.getElementById('noticePagination');
+      if (target) {
+        var topPos = Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - 120);
+        window.scrollTo({ top: topPos, behavior: 'smooth' });
+      }
+    }
+  }
+
+  function renderNoticePagination(totalPages) {
+    var container = document.getElementById('noticePagination');
+    if (!container) return;
+    container.innerHTML = '';
+    if (totalPages <= 1) return;
+
+    var blockSize = 10;
+    var currentBlock = Math.floor((noticeCurrentPage - 1) / blockSize);
+    var startPage = currentBlock * blockSize + 1;
+    var endPage = Math.min(startPage + blockSize - 1, totalPages);
+
+    function createNavBtn(text, targetPage, disabled, title, extraClass) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'pg-btn nav-btn' + (extraClass ? ' ' + extraClass : '') + (disabled ? ' disabled' : '');
+      btn.innerHTML = text;
+      btn.setAttribute('aria-label', title);
+      btn.title = title;
+      btn.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;font-weight:800;border-radius:8px;box-sizing:border-box;line-height:1;' +
+        (disabled
+          ? 'background:#F8FAFC;border:1px solid #E2E8F0;color:#CBD5E1;cursor:not-allowed;opacity:0.65;'
+          : 'background:#F8FAFC;border:1px solid #CBD5E1;color:#0C4349;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,0.04);');
+      if (disabled) {
+        btn.disabled = true;
+      } else {
+        btn.onclick = function() {
+          noticeCurrentPage = targetPage;
+          renderNoticeList(true);
+        };
+      }
+      return btn;
+    }
+
+    // 1. << (첫 페이지)
+    container.appendChild(createNavBtn('&lt;&lt;', 1, noticeCurrentPage === 1, '첫 페이지', ''));
+
+    // 2. < (이전 페이지)
+    container.appendChild(createNavBtn('&lt;', Math.max(1, noticeCurrentPage - 1), noticeCurrentPage === 1, '이전 페이지', 'nav-prev-end'));
+
+    // 3. 1 ~ 10 번호 버튼
+    for (var p = startPage; p <= endPage; p++) {
+      (function(pageNum) {
+        var isAct = (pageNum === noticeCurrentPage);
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'pg-btn' + (isAct ? ' active' : '');
+        btn.textContent = pageNum;
+        btn.setAttribute('aria-label', pageNum + '페이지');
+        btn.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;border-radius:8px;box-sizing:border-box;line-height:1;' +
+          (isAct
+            ? 'background:#008194;border:1px solid #008194;color:#FFFFFF;font-weight:800;cursor:default;box-shadow:0 3px 8px rgba(0,129,148,0.28);'
+            : 'background:#FFFFFF;border:1px solid #CBD5E1;color:#334155;font-weight:700;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,0.04);');
+        if (isAct) {
+          btn.setAttribute('aria-current', 'page');
+        } else {
+          btn.onclick = function() {
+            noticeCurrentPage = pageNum;
+            renderNoticeList(true);
+          };
+        }
+        container.appendChild(btn);
+      })(p);
+    }
+
+    // 4. > (다음 페이지)
+    container.appendChild(createNavBtn('&gt;', Math.min(totalPages, noticeCurrentPage + 1), noticeCurrentPage === totalPages, '다음 페이지', 'nav-next-start'));
+
+    // 5. >> (마지막 페이지)
+    container.appendChild(createNavBtn('&gt;&gt;', totalPages, noticeCurrentPage === totalPages, '마지막 페이지', ''));
+  }
+
+  window.filterNotices = function(cat, btn) {
+    document.querySelectorAll('.notice-filter-btn').forEach(function(b) { b.classList.remove('is-active'); });
+    if (btn) btn.classList.add('is-active');
+    noticeCurrentCat = cat;
+    noticeCurrentPage = 1;
+    renderNoticeList(false);
+  };
+
+  renderNoticeList(false);
+})();
 </script>
 </div>
 {{ end }}
