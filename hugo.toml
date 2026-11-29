@@ -2,7 +2,6 @@ baseURL = 'https://healim-daegu.com/'
 defaultContentLanguage = 'ko'
 title = '해아림한의원 대구본점 | 틱장애 ADHD 공황장애 불안장애 자율신경실조증 불면증 치료'
 theme = 'healim'
-enableGitInfo = true
 
 [markup]
   [markup.goldmark]
@@ -11,9 +10,9 @@ enableGitInfo = true
 
 [params]
   description = '대구 수성구 범어역 한방신경정신과. 틱장애·ADHD·공황장애·불면증 1:1 진료, 김대억 박사.'
-  ogTitle = '해아림한의원 대구본점 | 틱·공황·불면 한방치료'
-  ogDescription = '틱장애·공황장애·불면증 한방신경정신과 | 대구 수성구 범어역 | 053-751-0071'
-  ogImage = 'https://healim-daegu.com/og.jpg'
+  ogtitle = '해아림한의원 대구본점 | 틱·공황·불면 한방치료'
+  ogdescription = '틱장애·공황장애·불면증 한방신경정신과 | 대구 수성구 범어역 | 053-751-0071'
+  ogimage = 'https://healim-daegu.com/og.jpg'
   author = '김대억 한방신경정신과 박사'
   telephone = '053-751-0071'
   address = '대구광역시 수성구 달구벌대로 2435 두산위브 상가 3층'

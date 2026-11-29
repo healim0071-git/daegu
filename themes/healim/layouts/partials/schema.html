@@ -148,7 +148,7 @@
           "name": {{ $faq.q | jsonify | safeJS }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ ($faq.a | replaceRE `<br\s*/?>` " " | replaceRE `\s+` " " | strings.TrimSpace) | jsonify | safeJS }}
+            "text": {{ (replace (replace $faq.a "<br><br>" " ") "<br>" " ") | jsonify | safeJS }}
           }
         }
         {{- end }}
@@ -174,7 +174,7 @@
           "name": {{ $faq.q | jsonify | safeJS }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ ($faq.a | replaceRE `<br\s*/?>` " " | replaceRE `\s+` " " | strings.TrimSpace) | jsonify | safeJS }}
+            "text": {{ (replace (replace $faq.a "<br><br>" " ") "<br>" " ") | jsonify | safeJS }}
           }
         }
         {{- end }}
@@ -187,8 +187,8 @@
       "@type": "Article",
       "@id": "{{ .Permalink }}#article",
       "headline": {{ .Title | jsonify | safeJS }},
-      "description": {{ (or .Description .Site.Params.description) | jsonify | safeJS }},
-      "image": "{{ .Params.og_image | default (printf "%sog.jpg" .Site.BaseURL) }}",
+      "description": {{ with .Description }}{{ . | jsonify | safeJS }}{{ else }}{{ .Site.Params.description | jsonify | safeJS }}{{ end }},
+      "image": "{{ with .Params.og_image }}{{ . }}{{ else }}{{ .Site.BaseURL }}og.jpg{{ end }}",
       "url": "{{ .Permalink }}",
       "author": {"@id": "{{ .Site.BaseURL }}#physician"},
       "publisher": {"@id": "{{ .Site.BaseURL }}#clinic"},

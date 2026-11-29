@@ -115,23 +115,23 @@
   <meta name="google-site-verification" content="jezJlLZCsNloa04nfC1qISjJK45zVviWzr--kmXZjgk" />
 
   <!-- Open Graph -->
-  {{- $ogTitle := "" -}}
+  {{- $ogTitle := .Site.Title -}}
   {{- if .IsHome -}}
-    {{- $ogTitle = .Site.Params.ogTitle | default .Site.Title -}}
+    {{- with .Site.Params.ogtitle -}}{{- $ogTitle = . -}}{{- end -}}
   {{- else if .Params.seo_title -}}
     {{- $ogTitle = .Params.seo_title -}}
   {{- else -}}
     {{- $ogTitle = printf "%s | 해아림한의원 대구본점" .Title -}}
   {{- end -}}
-  {{- $ogDesc := "" -}}
+  {{- $ogDesc := .Site.Params.description -}}
   {{- if .IsHome -}}
-    {{- $ogDesc = .Site.Params.ogDescription | default .Site.Params.description -}}
+    {{- with .Site.Params.ogdescription -}}{{- $ogDesc = . -}}{{- end -}}
   {{- else if .Description -}}
     {{- $ogDesc = .Description -}}
-  {{- else -}}
-    {{- $ogDesc = .Site.Params.description -}}
   {{- end -}}
-  {{- $ogImg := .Params.og_image | default .Site.Params.ogImage | default "https://healim-daegu.com/og.jpg" -}}
+  {{- $ogImg := "https://healim-daegu.com/og.jpg" -}}
+  {{- with .Site.Params.ogimage -}}{{- $ogImg = . -}}{{- end -}}
+  {{- with .Params.og_image -}}{{- $ogImg = . -}}{{- end -}}
   <meta property="og:type" content="{{ if and (or (eq .Section "columns") (eq .Section "notice")) .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="{{ $ogTitle }}">
