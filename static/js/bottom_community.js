@@ -1,5 +1,5 @@
 (function() {
-  var HEALIM_DATA_VERSION = '20261129_v218_author_v7';
+  var HEALIM_DATA_VERSION = '20261201_v218_faq_v8';
   try {
     var curVer = localStorage.getItem('healim_data_version');
     if (curVer !== HEALIM_DATA_VERSION) {
@@ -470,7 +470,7 @@
 
     topItems.forEach(function(item) {
       var tag = escapeHtml(item.disease || item.category || item.tag || 'FAQ');
-      var q = escapeHtml(item.q || item.title || '');
+      var q = escapeHtml(String(item.q || item.title || '').replace(/^(\[[^\]]+?)\s+상담\]/, '$1]'));
       var a = (item.a || item.content || '').replace(/\n/g, '<br>');
       var link = item.link;
       var linkText = item.linkText;

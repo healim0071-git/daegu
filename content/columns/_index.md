@@ -537,4 +537,4 @@ layout: single
 </div>
 </div>
 
-<script defer data-cfasync="false" src="/js/board_columns.js?v=20261129_author1"></script>
+<script defer data-cfasync="false" src="/js/board_columns.js?v=20261201_faq1"></script>

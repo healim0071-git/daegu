@@ -73,7 +73,7 @@ function getDiseaseDetailPageUrl(disease) {
   return '/columns/';
 }
 
-var HEALIM_CANONICAL_VERSION = '20261129_v218_author_v7';
+var HEALIM_CANONICAL_VERSION = '20261201_v218_faq_v8';
 function normalizeColTitle(t) {
   return String(t || '').replace(/\s+/g, '').trim();
 }

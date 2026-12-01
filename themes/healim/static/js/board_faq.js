@@ -32,7 +32,7 @@ function getDiseaseDetailPageUrl(disease) {
   return '/columns/';
 }
 
-var HEALIM_CANONICAL_FAQ_VERSION = '20261109_v218_sync_v6';
+var HEALIM_CANONICAL_FAQ_VERSION = '20261201_v218_faq_v8';
 function getRealtimeBoardFaqData() {
   try {
     var storedVer = localStorage.getItem('healim_canonical_faq_version');
@@ -101,6 +101,13 @@ function getRealtimeBoardFaqData() {
       return !isDel;
     });
   }
+
+  // FAQ 제목 말머리에서 반복되는 '상담' 단어 제거 정규화
+  list.forEach(function(it) {
+    if (it && typeof it.q === 'string') {
+      it.q = it.q.replace(/^(\[[^\]]+?)\s+상담\]/, '$1]');
+    }
+  });
 
   return list;
 }

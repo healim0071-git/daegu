@@ -20,7 +20,7 @@
 
 (function(window) {
   'use strict';
-  var HEALIM_DATA_VERSION = '20261129_v218_author_v7';
+  var HEALIM_DATA_VERSION = '20261201_v218_faq_v8';
   try {
     var curVer = localStorage.getItem('healim_data_version');
     if (curVer !== HEALIM_DATA_VERSION) {
@@ -1547,7 +1547,7 @@
       var dongsText = pickTwoDongs(regionObj.dongs);
       var statText = getDiseaseStat(finalDisease);
       var baseQ = rawQ.replace(/^\[[^\]]+\]\s*/, '');
-      rawQ = '[' + regionObj.name + ' ' + finalDisease + ' 상담] ' + baseQ;
+      rawQ = '[' + regionObj.name + ' ' + finalDisease + '] ' + baseQ;
       if (existingQuestions[rawQ.trim()]) {
         rawQ = '[' + regionObj.name + '·' + dongsText + ' ' + finalDisease + '] ' + baseQ;
       }
@@ -1871,7 +1871,7 @@
     var dongsText = pickDeterministicTwoDongs(regionObj.dongs, dateInt + 77);
     var statText = getDeterministicDiseaseStat(finalDisease, dateInt + 77);
     var baseQ = candidate.q.replace(/^\[[^\]]+\]\s*/, '');
-    var rawQ = '[' + regionObj.name + ' ' + finalDisease + ' 상담] ' + baseQ;
+    var rawQ = '[' + regionObj.name + ' ' + finalDisease + '] ' + baseQ;
     var rawA = '최근 ' + regionObj.name + '(' + dongsText + ') 지역에서도 ' + finalDisease + ' 증상으로 내원하시어 자주 문의하시는 핵심 질문입니다.\n\n' +
       candidate.a + '\n\n[임상 통계 및 치료 안내]\n' + statText;
 
