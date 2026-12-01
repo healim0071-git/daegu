@@ -29,10 +29,10 @@
       <a href="/login/" class="header-auth-dot" title="로그인" aria-label="로그인">ㆍ</a>
     </div>
 
-    <!-- 모바일 전용 헤더 진료시간 2줄 안내 (PC 숨김) -->
+    <!-- 모바일 전용 헤더 진료시간 2줄 안내 (PC 숨김, 좌우 시작·끝선 정렬) -->
     <a href="/about/#location-center" class="mobile-header-hours" aria-label="진료시간 및 오시는 길 안내" onclick="if (typeof window.scrollToLocationCenter === 'function') { event.preventDefault(); window.scrollToLocationCenter('smooth'); }">
-      <span class="mhh-line">월·화·수·금 <strong>12시-20시</strong></span>
-      <span class="mhh-line">토 <strong>11시-16시</strong> <span class="mhh-off">(목·일 휴진)</span></span>
+      <span class="mhh-line"><span>월·화·수·금</span><strong>12시-20시</strong></span>
+      <span class="mhh-line"><span>토 <strong>11시-16시</strong></span><span class="mhh-off">(목·일 휴진)</span></span>
     </a>
 
     <!-- 데스크톱 전용 네비게이션 (961px 이상) -->
@@ -418,7 +418,7 @@
   .mobile-header-hours {
     display: flex !important;
     flex-direction: column !important;
-    align-items: flex-end !important;
+    align-items: stretch !important;
     justify-content: center !important;
     margin-left: auto !important;
     padding: 4px 7px !important;
@@ -430,9 +430,14 @@
     letter-spacing: -0.35px !important;
     white-space: nowrap !important;
     flex-shrink: 0 !important;
+    box-sizing: border-box !important;
   }
   .mobile-header-hours .mhh-line {
-    display: block !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 5px !important;
+    width: 100% !important;
     font-size: 10px !important;
     font-weight: 600 !important;
     color: #334155 !important;

@@ -4,7 +4,56 @@
     <span class="btn-text"><strong>[ 100% <span style="color: #FFE600; font-size: 1.18em; font-weight: 800; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 2px 6px rgba(0, 0, 0, 0.7); display: inline-block;">예약제</span> ]</strong> 053-751-0071</span>
   </a>
   <a href="/about/#location-center" class="floating-btn map-btn" onclick="if (typeof window.scrollToLocationCenter === 'function') { event.preventDefault(); window.scrollToLocationCenter('smooth'); }">
-    <span class="btn-icon">📍</span>
-    <span class="btn-text">진료시간 & 오시는 길</span>
+    <span class="map-btn-main"><span class="btn-icon">📍</span><span class="btn-text">진료시간 &amp; 오시는 길</span></span>
+    <span class="map-btn-hours">월화수금 12-20시 토 11-16시 (목·일 휴진)</span>
   </a>
 </aside>
+<style>
+.mobile-floating-bar {
+  grid-template-columns: 1.15fr 1fr;
+}
+.floating-btn.map-btn {
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 6px;
+  text-align: center;
+  line-height: 1.2;
+}
+.floating-btn.map-btn .map-btn-main {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.floating-btn.map-btn .map-btn-hours {
+  display: block;
+  font-size: 9.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: -0.4px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .floating-btn.map-btn .map-btn-main {
+    font-size: 0.83rem;
+  }
+  .floating-btn.map-btn .map-btn-hours {
+    font-size: 8.3px;
+    letter-spacing: -0.5px;
+  }
+}
+@media (max-width: 370px) {
+  .floating-btn.map-btn .map-btn-main {
+    font-size: 0.78rem;
+  }
+  .floating-btn.map-btn .map-btn-hours {
+    font-size: 7.6px;
+    letter-spacing: -0.55px;
+  }
+}
+</style>
