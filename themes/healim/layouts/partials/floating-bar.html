@@ -1,7 +1,13 @@
 <aside class="mobile-floating-bar" aria-label="빠른 예약 및 길찾기">
   <a href="tel:053-751-0071" class="floating-btn call-btn">
-    <span class="btn-icon">📞</span>
-    <span class="btn-text"><strong>[ 100% <span style="color: #FFE600; font-size: 1.18em; font-weight: 800; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 2px 6px rgba(0, 0, 0, 0.7); display: inline-block;">예약제</span> ]</strong> 053-751-0071</span>
+    <span class="call-btn-top">
+      <span class="call-btn-pill">100% <span class="call-btn-reserve">예약제</span></span>
+      <span class="call-btn-label">전화예약하기</span>
+    </span>
+    <span class="call-btn-num">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+      <span>053-751-0071</span>
+    </span>
   </a>
   <a href="/about/#location-center" class="floating-btn map-btn" onclick="if (typeof window.scrollToLocationCenter === 'function') { event.preventDefault(); window.scrollToLocationCenter('smooth'); }">
     <span class="map-btn-main"><span class="btn-icon">📍</span><span class="btn-text">진료시간 &amp; 오시는 길</span></span>
@@ -11,6 +17,61 @@
 <style>
 .mobile-floating-bar {
   grid-template-columns: 1.15fr 1fr;
+}
+.floating-btn.call-btn {
+  background: linear-gradient(135deg, #DD4F4B 0%, #C63D39 100%);
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 6px;
+  text-align: center;
+  line-height: 1.15;
+}
+.floating-btn.call-btn .call-btn-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  line-height: 1;
+  white-space: nowrap;
+}
+.floating-btn.call-btn .call-btn-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  background: rgba(255, 232, 85, 0.18);
+  border: 1px solid rgba(255, 232, 85, 0.72);
+  color: #FFE855;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 999px;
+  letter-spacing: -0.3px;
+  line-height: 1.1;
+}
+.floating-btn.call-btn .call-btn-reserve {
+  font-size: 12px;
+  font-weight: 900;
+  color: #FFE600;
+  text-shadow: 0 1.5px 3px rgba(0, 0, 0, 0.92), 0 2px 6px rgba(0, 0, 0, 0.75);
+}
+.floating-btn.call-btn .call-btn-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: -0.3px;
+}
+.floating-btn.call-btn .call-btn-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 15.5px;
+  font-weight: 900;
+  color: #FFFFFF;
+  letter-spacing: 0.4px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .floating-btn.map-btn {
   flex-direction: column;
@@ -39,6 +100,19 @@
   white-space: nowrap;
 }
 @media (max-width: 420px) {
+  .floating-btn.call-btn .call-btn-pill {
+    font-size: 9px;
+    padding: 1.5px 5px;
+  }
+  .floating-btn.call-btn .call-btn-reserve {
+    font-size: 11.2px;
+  }
+  .floating-btn.call-btn .call-btn-label {
+    font-size: 10.2px;
+  }
+  .floating-btn.call-btn .call-btn-num {
+    font-size: 14.2px;
+  }
   .floating-btn.map-btn .map-btn-main {
     font-size: 0.83rem;
   }
@@ -48,6 +122,19 @@
   }
 }
 @media (max-width: 370px) {
+  .floating-btn.call-btn .call-btn-pill {
+    font-size: 8.5px;
+    padding: 1.5px 4px;
+  }
+  .floating-btn.call-btn .call-btn-reserve {
+    font-size: 10.5px;
+  }
+  .floating-btn.call-btn .call-btn-label {
+    font-size: 9.5px;
+  }
+  .floating-btn.call-btn .call-btn-num {
+    font-size: 13.5px;
+  }
   .floating-btn.map-btn .map-btn-main {
     font-size: 0.78rem;
   }
