@@ -7,8 +7,6 @@ layout: "local"
 url: "/about/mungyeong-sangju/"
 category: "한의원소개"
 keywords: ["문경정신과", "상주정신과", "문경 정신과 치료", "상주 정신과 치료", "문경 한방신경정신과", "상주 한방신경정신과", "상주 소아정신과"]
-robots_meta: "noindex, follow"
-canonical_url: "https://healim-daegu.com/about/"
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
