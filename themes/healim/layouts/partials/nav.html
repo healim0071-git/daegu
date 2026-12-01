@@ -29,6 +29,12 @@
       <a href="/login/" class="header-auth-dot" title="로그인" aria-label="로그인">ㆍ</a>
     </div>
 
+    <!-- 모바일 전용 헤더 진료시간 2줄 안내 (PC 숨김) -->
+    <a href="/about/#location-center" class="mobile-header-hours" aria-label="진료시간 및 오시는 길 안내" onclick="if (typeof window.scrollToLocationCenter === 'function') { event.preventDefault(); window.scrollToLocationCenter('smooth'); }">
+      <span class="mhh-line">월·화·수·금 <strong>12시-20시</strong></span>
+      <span class="mhh-line">토 <strong>11시-16시</strong> <span class="mhh-off">(목·일 휴진)</span></span>
+    </a>
+
     <!-- 데스크톱 전용 네비게이션 (961px 이상) -->
     <nav class="main-nav desktop-nav-only" id="mainNav">
       <ul class="nav-list">
@@ -203,7 +209,8 @@
 }
 
 /* PC 화면 기본 */
-.mobile-drawer-overlay {
+.mobile-drawer-overlay,
+.mobile-header-hours {
   display: none !important;
 }
 
@@ -371,42 +378,73 @@
     justify-content: space-between !important;
     align-items: center !important;
     height: 72px !important;
-    padding: 0 14px !important;
-    gap: 8px !important;
+    padding: 0 12px !important;
+    gap: 6px !important;
   }
   .header-brand-wrap {
     display: flex !important;
     align-items: center !important;
-    gap: 4px !important;
+    gap: 3px !important;
     min-width: 0 !important;
-    flex: 1 1 auto !important;
+    flex: 0 1 auto !important;
   }
   .site-brand {
     display: flex !important;
     align-items: center !important;
-    gap: 6px !important;
+    gap: 5px !important;
     min-width: 0 !important;
   }
   .site-brand .brand-main {
-    font-size: 1.18rem !important;
+    font-size: 1.12rem !important;
     white-space: nowrap !important;
   }
   .brand-logo-img {
-    height: 36px !important;
+    height: 34px !important;
     flex-shrink: 0 !important;
   }
   .branch-pill {
-    font-size: 0.72rem !important;
-    padding: 2px 6px !important;
+    font-size: 0.7rem !important;
+    padding: 2px 5px !important;
   }
   .header-auth-dot {
-    font-size: 22px !important;
+    font-size: 20px !important;
     font-weight: 900 !important;
     color: #146369 !important;
-    padding: 4px 6px !important;
+    padding: 4px 3px !important;
     line-height: 1 !important;
     flex-shrink: 0 !important;
     display: inline-flex !important;
+  }
+  .mobile-header-hours {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    margin-left: auto !important;
+    padding: 4px 7px !important;
+    background: #F3FAFB !important;
+    border: 1px solid #D1E9ED !important;
+    border-radius: 7px !important;
+    text-decoration: none !important;
+    line-height: 1.32 !important;
+    letter-spacing: -0.35px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+  .mobile-header-hours .mhh-line {
+    display: block !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    color: #334155 !important;
+    white-space: nowrap !important;
+  }
+  .mobile-header-hours .mhh-line strong {
+    color: #0C4349 !important;
+    font-weight: 800 !important;
+  }
+  .mobile-header-hours .mhh-off {
+    color: #DC2626 !important;
+    font-weight: 700 !important;
   }
 
   /* A 부분: 1번째 사진 스타일 전체메뉴 버튼 */
@@ -532,6 +570,71 @@
     background: #146369 !important;
     display: inline-block !important;
     flex-shrink: 0 !important;
+  }
+}
+@media (max-width: 430px) {
+  .header-container {
+    padding: 0 10px !important;
+    gap: 4px !important;
+  }
+  .site-brand .brand-main {
+    font-size: 1.02rem !important;
+  }
+  .brand-logo-img {
+    height: 30px !important;
+  }
+  .branch-pill {
+    font-size: 0.65rem !important;
+    padding: 1.5px 5px !important;
+  }
+  .header-auth-dot {
+    font-size: 18px !important;
+    padding: 2px 1px !important;
+  }
+  .mobile-header-hours {
+    padding: 3px 6px !important;
+    border-radius: 6px !important;
+  }
+  .mobile-header-hours .mhh-line {
+    font-size: 9.2px !important;
+    letter-spacing: -0.45px !important;
+  }
+  .menu-toggle {
+    width: 46px !important;
+    height: 42px !important;
+  }
+}
+@media (max-width: 375px) {
+  .header-container {
+    padding: 0 8px !important;
+    gap: 3px !important;
+  }
+  .site-brand {
+    gap: 4px !important;
+  }
+  .site-brand .brand-main {
+    font-size: 0.94rem !important;
+  }
+  .brand-logo-img {
+    height: 27px !important;
+  }
+  .branch-pill {
+    font-size: 0.6rem !important;
+    padding: 1px 4px !important;
+  }
+  .mobile-header-hours {
+    padding: 3px 5px !important;
+  }
+  .mobile-header-hours .mhh-line {
+    font-size: 8.5px !important;
+    letter-spacing: -0.5px !important;
+  }
+  .menu-toggle {
+    width: 44px !important;
+    height: 40px !important;
+  }
+  .menu-toggle .menu-toggle-label {
+    font-size: 9px !important;
   }
 }
 </style>

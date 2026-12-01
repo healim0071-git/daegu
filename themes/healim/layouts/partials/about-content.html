@@ -697,7 +697,7 @@
     </div>
 
     <!-- 위치 A: 초슬림 한 줄 진료시간 안내 바 -->
-    <div class="location-hours-bar">
+    <div id="locationHoursBar" class="location-hours-bar">
       <div class="lh-col">
         <span class="lh-badge lh-badge-weekday">평일 (월·화·수·금)</span>
         <strong class="lh-time">12:00 ~ 20:00</strong>
@@ -715,9 +715,9 @@
     </div>
 
     <!-- 네이버 지도 연동 박스 -->
-    <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 28px 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); margin-bottom: 24px;">
+    <div id="locationMapCard" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 28px 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); margin-bottom: 24px;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 14px;">
-        <div>
+        <div id="locationMapHeading">
           <div style="display: inline-flex; align-items: center; gap: 6px; background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; padding: 3px 12px; border-radius: 20px; font-size: 12px; font-weight: 800; margin-bottom: 6px;">
             📍 NAVER MAP 연동
           </div>
@@ -1437,9 +1437,71 @@ function setupAboutScrollSpy() {
   });
 }
 
-// 페이지 로드 시 URL 해시(#philosophy, #location, #exam-system 등) 처리
+// 진료시간 바 ~ 오시는 길(지도 안내) 제목 영역의 정중앙(C)이 모바일 보이는 화면의 정중앙에 오도록 스크롤
+function scrollToLocationCenter(behavior) {
+  initClinicLocationMap();
+  var hoursBar = document.getElementById('locationHoursBar') || document.querySelector('.location-hours-bar');
+  var mapHeading = document.getElementById('locationMapHeading');
+  if (!hoursBar || !mapHeading) {
+    smoothScrollToSection(null, 'location');
+    return;
+  }
+
+  var headerEl = document.querySelector('.site-header');
+  var floatingEl = document.querySelector('.mobile-floating-bar');
+  var topBarH = headerEl ? headerEl.getBoundingClientRect().height : 72;
+  var bottomBarH = 0;
+  if (floatingEl) {
+    var fStyle = window.getComputedStyle(floatingEl);
+    if (fStyle && fStyle.display !== 'none' && fStyle.visibility !== 'hidden') {
+      bottomBarH = floatingEl.getBoundingClientRect().height || 58;
+    }
+  }
+
+  var hoursRect = hoursBar.getBoundingClientRect();
+  var headingRect = mapHeading.getBoundingClientRect();
+  var boxTop = hoursRect.top + window.pageYOffset;
+  var boxBottom = headingRect.bottom + window.pageYOffset;
+  var centerC = (boxTop + boxBottom) / 2;
+
+  var viewportH = (window.visualViewport && window.visualViewport.height) ? window.visualViewport.height : window.innerHeight;
+  var visibleCenterY = topBarH + (viewportH - topBarH - bottomBarH) / 2;
+  var targetScrollTop = Math.max(0, Math.round(centerC - visibleCenterY));
+
+  window.scrollTo({
+    top: targetScrollTop,
+    behavior: behavior || 'smooth'
+  });
+
+  if (history.replaceState) {
+    history.replaceState(null, null, '#location-center');
+  }
+  updateActiveSubnavTab('location');
+}
+window.scrollToLocationCenter = scrollToLocationCenter;
+
+// 페이지 로드 시 URL 해시(#philosophy, #location, #location-center, #exam-system 등) 처리
 function handleInitialAboutHash() {
   var hash = window.location.hash.replace('#', '');
+  if (hash === 'location-center') {
+    initClinicLocationMap();
+    setTimeout(function() {
+      scrollToLocationCenter('auto');
+    }, 80);
+    setTimeout(function() {
+      scrollToLocationCenter('smooth');
+    }, 360);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function() {
+        setTimeout(function() {
+          if (window.location.hash === '#location-center') {
+            scrollToLocationCenter('auto');
+          }
+        }, 60);
+      });
+    }
+    return;
+  }
   if (hash === 'location') {
     initClinicLocationMap();
   }
