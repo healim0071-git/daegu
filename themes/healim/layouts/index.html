@@ -1,1812 +1,683 @@
 {{ define "main" }}
-<div class="home-scrolly" id="homeScrolly">
-
-  <!-- ── 상단 챕터 네비 & 스크롤텔링 리딩 프로그레스 바 ── -->
-  <nav class="sc-chapter-nav" aria-label="메인 스토리 챕터 이동">
-    <div class="container sc-chapter-nav-inner">
-      <div class="sc-chapter-links" role="tablist">
-        <a href="#sc-hero" class="sc-ch-link is-active" data-sc-target="sc-hero">소개·저서</a>
-        <a href="#sc-system" class="sc-ch-link" data-sc-target="sc-system">01 치료4단계</a>
-        <a href="#specialties" class="sc-ch-link" data-sc-target="specialties">02 10대질환</a>
-        <a href="#lectures" class="sc-ch-link" data-sc-target="lectures">03 강연·방송</a>
-        <a href="#sc-evidence" class="sc-ch-link" data-sc-target="sc-evidence">04 AEO·통계</a>
-      </div>
-      <span class="sc-chapter-progress-txt" id="scProgressTxt" aria-hidden="true">00 · 소개</span>
-    </div>
-    <div class="sc-reading-track" aria-hidden="true">
-      <div class="sc-reading-fill" id="scReadingFill"></div>
-    </div>
-  </nav>
-
-  <!-- ============================================================== -->
-  <!-- CHAPTER 00 : 에디토리얼 히어로 + 원장님 프로필 · 저서 2권        -->
-  <!-- ============================================================== -->
-  <section class="sc-section sc-surface-ivory sc-hero" id="sc-hero" data-sc-label="00 · 소개">
-    <div class="container sc-hero-grid">
-
-      <!-- 좌측: 에디토리얼 3줄 명조 헤드라인 + 핵심 CTA + 3대 지표 -->
-      <div class="sc-hero-left">
-        <div class="sc-eyebrow-pill">
-          <img src="/images/logo-full.webp?v=20261018_v5" alt="해아림 로고" width="20" height="20" loading="eager" onerror="this.onerror=null; this.src='/images/logo.png?v=20261018_v5';">
-          <span>해아림 네트워크 본점 · 16년 한방신경정신과 임상</span>
-        </div>
-
-        <p class="sc-hero-quote">“내 의지나 성격 탓이 아닙니다”</p>
-
-        <h1 class="sc-serif sc-hero-h1">
-          두뇌 <span class="sc-accent">자생력</span>을 깨우는<br>
-          1:1 심층 한방치료
-        </h1>
-
-        <p class="sc-hero-desc">
-          틱장애·ADHD부터 숨 막히는 공황과 불안, 잠 못 드는 밤까지.<br>
-          강제 억제가 아닌 스스로 통제하고 조율하는 뇌신경계의 힘을 길러드립니다.
-        </p>
-
-        <!-- 듀얼 인라인 CTA (에디토리얼 다크 버튼 + 밑줄 링크) -->
-        <div class="sc-hero-actions">
-          <a href="tel:053-751-0071" class="sc-btn-dark">
-            <span>전화 상담 예약 (053-751-0071)</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a href="#specialties" class="sc-link-underline">
-            <span>10대 특화 질환 보기</span>
-            <span aria-hidden="true">→</span>
-          </a>
-        </div>
-
-        <!-- 3대 신뢰 지표 (얇은 헤어라인 3단 바) -->
-        <div class="sc-stats-strip">
-          <div class="sc-stat-col">
-            <strong class="sc-serif sc-stat-val">16<small>년</small></strong>
-            <span class="sc-stat-lbl">한방신경정신 임상 노하우</span>
-          </div>
-          <div class="sc-stat-col">
-            <strong class="sc-serif sc-stat-val">2<small>권</small></strong>
-            <span class="sc-stat-lbl">질환별 단행본 저서 집필</span>
-          </div>
-          <div class="sc-stat-col">
-            <strong class="sc-serif sc-stat-val sc-accent">100<small>%</small></strong>
-            <span class="sc-stat-lbl">사전 전화예약 심층진료</span>
-          </div>
-        </div>
+<!-- ── 메인 히어로 섹션 (공식 로고 + 정돈된 위계) ── -->
+<section class="hero-section">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <!-- 최상단 공식 뱃지 (독립 배치로 가림 원천 방지) -->
+      <div class="hero-badge">
+        <img src="/images/logo-full.webp?v=20261018_v5" alt="해아림 로고" class="hero-badge-icon" width="22" height="22" loading="eager" onerror="this.onerror=null; this.src='/images/logo.png?v=20261018_v5';">
+        <span>해아림 네트워크 본점 · 16년 한방신경정신과 임상</span>
       </div>
 
-      <!-- 우측: 김대억 대표원장 프로필 & 저서 2권 에디토리얼 카드 -->
-      <div class="sc-hero-right">
-        <div class="sc-doctor-card">
-          <div class="sc-doctor-top">
-            <div class="sc-doctor-meta">
-              <span class="sc-doc-kicker">한방신경정신과 박사 · 2권의 단행본 저자</span>
-              <h2 class="sc-serif sc-doc-name">
-                <a href="/about/#doctor">김대억 대표원장 직접 진료</a>
-              </h2>
-              <p class="sc-doc-spec">해아림한의원 네트워크 본점 대표원장</p>
-            </div>
-            <div class="sc-doc-figure">
-              <div class="sc-doc-bubble">💡 원인을 알면 뇌는 회복됩니다</div>
-              <img src="/images/dr-kim-hero.png?v=2" alt="김대억 대표원장" width="278" height="306" loading="eager" fetchpriority="high" decoding="async">
-            </div>
+      <!-- 타이틀 + 원장님 피규어 반응형 유동 Flex 그룹 (글자 가림 원천 방지) -->
+      <div class="hero-title-group">
+        <div class="hero-title-left">
+          <div class="hero-quote-intro">
+            "내 의지나 성격 탓이 아닙니다"
           </div>
+          <h1 class="hero-title">
+            두뇌 <span class="gradient-text">자생력</span>을 깨우는<br>
+            <span class="highlight-text">1:1 심층 한방치료</span>
+          </h1>
+        </div>
 
-          <ul class="sc-books-row">
-            <li>
-              <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" class="sc-book-card" title="교보문고에서 도서 상세정보 보기">
-                <img src="/images/books/book_tic_official.jpg" alt="토닥토닥 틱장애 책 표지" width="200" height="295" loading="lazy" decoding="async" class="sc-book-cover">
-                <div class="sc-book-info">
-                  <strong>『토닥토닥 틱장애』</strong>
-                  <p>슬기로운 ADHD·틱장애 지침서</p>
-                  <span class="sc-book-cta">교보문고 도서정보 ↗</span>
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" class="sc-book-card" title="교보문고에서 도서 상세정보 보기">
-                <img src="/images/books/book_panic_official.jpg" alt="걱정마 공황장애 책 표지" width="200" height="295" loading="lazy" decoding="async" class="sc-book-cover">
-                <div class="sc-book-info">
-                  <strong>『걱정마 공황장애』</strong>
-                  <p>불안·자율신경·공황장애 극복 가이드</p>
-                  <span class="sc-book-cta">교보문고 도서정보 ↗</span>
-                </div>
-              </a>
-            </li>
-          </ul>
-
-          <blockquote class="sc-doc-quote">
-            “마음의 병은 결코 참는다고 해결되지 않습니다. 뇌 신경망과 자율신경계가 외부 스트레스를 완충할 수 있는 회복력을 선물하겠습니다.”
-          </blockquote>
-
-          <div class="sc-doc-foot">
-            <span>※ 100% 사전 전화예약 심층 진료제</span>
-            <a href="/about/#location-center" onclick="if (typeof window.scrollToLocationCenter === 'function') { event.preventDefault(); window.scrollToLocationCenter('smooth'); }">📍 범어역 두산위브 3층 (무료주차)</a>
+        <!-- 모바일 전용 김대억 대표원장 피규어 & 말풍선 (Flex 컨테이너 내부 배치로 본문 가림 원천 차단) -->
+        <div class="hero-dr-figure-mobile" aria-hidden="true">
+          <div class="hero-dr-bubble-mobile">
+            <span class="bubble-spark">💡</span>
+            <span class="bubble-txt">원인을 알면 뇌는 회복됩니다</span>
           </div>
+          <img src="/images/dr-kim-hero.png?v=2" alt="김대억 대표원장" class="hero-dr-img-mobile" width="278" height="306" loading="eager" fetchpriority="high" decoding="async">
         </div>
       </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================================== -->
-  <!-- CHAPTER 01 : 해아림 4대 심층 치료 시스템 (프로그레스바 쇼케이스)  -->
-  <!-- ============================================================== -->
-  <section class="sc-section sc-surface-ivory sc-border-top sc-reveal" id="sc-system" data-sc-label="01 · 치료4단계">
-    <div class="container sc-narrow">
-      <div class="sc-sec-head">
-        <div class="sc-sec-head-text">
-          <span class="sc-chapter-num">01 · HEALIM 4-STEP SYSTEM</span>
-          <h2 class="sc-serif sc-sec-title">원인 분석부터<br class="sc-br-mo"> 자생력 회복까지</h2>
-          <p class="sc-sec-sub">단순 대증 치료를 넘어 인체 본연의 신경 완충력을 되찾아주는 해아림 심층 치료 솔루션입니다.</p>
-        </div>
-        <button type="button" class="sc-toggle-all" id="btnToggleSteps" aria-expanded="false">전체 4단계 펼치기</button>
+      <p class="hero-desc">
+        틱장애·ADHD부터 숨 막히는 공황과 불안, 잠 못 드는 밤까지.<br>
+        강제 억제가 아닌 스스로 통제하고 조율하는 뇌신경계의 힘을 길러드립니다.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:053-751-0071" class="btn-primary">
+          <span class="btn-icon">📞</span> 전화 상담 예약 (053-751-0071)
+        </a>
+        <a href="#specialties" class="btn-secondary">
+          10대 특화 질환 보기 ↓
+        </a>
       </div>
 
-      <!-- 4단계 전부 정적 HTML DOM 보존 (AI 100% 크롤링) -->
-      <ol class="sc-step-panels" id="scStepPanels">
-        <li class="sc-panel is-active" data-panel-idx="0">
-          <div class="sc-step-stage sc-stage-1">
-            <div class="sc-stage-top">
-              <span class="sc-floating-pill"><span class="sc-dot"></span>STEP 01 · 정밀 원인 진단</span>
-              <span class="sc-stage-idx">1 / 4</span>
-            </div>
-            <div class="sc-stage-card">
-              <span class="sc-stage-icon" aria-hidden="true">🔬</span>
-              <div>
-                <h3 class="sc-serif sc-stage-title">정밀 원인 진단</h3>
-                <p class="sc-stage-desc">생기능자기조절검사, 자율신경계 균형 검사(HRV), 뇌파(QEEG) 및 심층 문진을 통한 다각도 원인 파악으로 눈에 보이지 않는 신경 피로를 객관적으로 진단합니다.</p>
-              </div>
-            </div>
-            <div class="sc-stage-foot">
-              <span>비침습 과학적 뇌기능·자율신경 평가</span>
-              <button type="button" class="sc-next-step-btn" data-next-step="1">다음 단계 보기 →</button>
-            </div>
-          </div>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="1">
-          <div class="sc-step-stage sc-stage-2">
-            <div class="sc-stage-top">
-              <span class="sc-floating-pill"><span class="sc-dot"></span>STEP 02 · 1:1 맞춤 한약 처방</span>
-              <span class="sc-stage-idx">2 / 4</span>
-            </div>
-            <div class="sc-stage-card">
-              <span class="sc-stage-icon" aria-hidden="true">🌿</span>
-              <div>
-                <h3 class="sc-serif sc-stage-title">1:1 맞춤 한약 처방</h3>
-                <p class="sc-stage-desc">개인별 장부 허실과 뇌신경계 과열을 다스리고 두뇌 혈류를 개선하는 친환경 맞춤 탕약으로 과민해진 신경 회로를 부드럽게 안정시킵니다.</p>
-              </div>
-            </div>
-            <div class="sc-stage-foot">
-              <span>체질·변증 정밀 감별 처방</span>
-              <button type="button" class="sc-next-step-btn" data-next-step="2">다음 단계 보기 →</button>
-            </div>
-          </div>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="2">
-          <div class="sc-step-stage sc-stage-3">
-            <div class="sc-stage-top">
-              <span class="sc-floating-pill"><span class="sc-dot"></span>STEP 03 · 두뇌훈련 &amp; 침구치료</span>
-              <span class="sc-stage-idx">3 / 4</span>
-            </div>
-            <div class="sc-stage-card">
-              <span class="sc-stage-icon" aria-hidden="true">⚡</span>
-              <div>
-                <h3 class="sc-serif sc-stage-title">두뇌훈련 &amp; 침구치료</h3>
-                <p class="sc-stage-desc">뉴로피드백, 소뇌기저핵 훈련 및 신경 안정 경혈 자극(침·약침·추나)으로 뇌 스스로의 조절 피드백과 신경 가소성을 강화합니다.</p>
-              </div>
-            </div>
-            <div class="sc-stage-foot">
-              <span>뇌신경 조절 훈련 + 경혈 자극 병행</span>
-              <button type="button" class="sc-next-step-btn" data-next-step="3">다음 단계 보기 →</button>
-            </div>
-          </div>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="3">
-          <div class="sc-step-stage sc-stage-4">
-            <div class="sc-stage-top">
-              <span class="sc-floating-pill"><span class="sc-dot"></span>STEP 04 · 인지행동 &amp; 재발 방지</span>
-              <span class="sc-stage-idx">4 / 4</span>
-            </div>
-            <div class="sc-stage-card">
-              <span class="sc-stage-icon" aria-hidden="true">🛡️</span>
-              <div>
-                <h3 class="sc-serif sc-stage-title">인지행동 &amp; 재발 방지</h3>
-                <p class="sc-stage-desc">불안 악순환을 차단하는 인지이완 훈련과 일상 수면·식습관 코칭으로 약물 의존 없는 장기적 안정과 자생력을 정착시킵니다.</p>
-              </div>
-            </div>
-            <div class="sc-stage-foot">
-              <span>장기 안정화 및 일상 회복 코칭</span>
-              <button type="button" class="sc-next-step-btn" data-next-step="0">1단계부터 다시 보기 ↺</button>
-            </div>
-          </div>
-        </li>
-      </ol>
-
-      <!-- 하단 가로 프로그레스바 4단계 탭 -->
-      <div class="sc-progress-tabs sc-tabs-4" id="scStepTabs" role="tablist" aria-label="4대 심층 치료 단계 선택">
-        <button type="button" class="sc-prog-tab is-active" data-step-tab="0" role="tab" aria-selected="true">
-          <span class="sc-prog-line"><span class="sc-prog-fill"></span></span>
-          <span class="sc-prog-lbl">1. 원인 진단</span>
-        </button>
-        <button type="button" class="sc-prog-tab" data-step-tab="1" role="tab" aria-selected="false">
-          <span class="sc-prog-line"><span class="sc-prog-fill"></span></span>
-          <span class="sc-prog-lbl">2. 맞춤 한약</span>
-        </button>
-        <button type="button" class="sc-prog-tab" data-step-tab="2" role="tab" aria-selected="false">
-          <span class="sc-prog-line"><span class="sc-prog-fill"></span></span>
-          <span class="sc-prog-lbl">3. 두뇌·침구</span>
-        </button>
-        <button type="button" class="sc-prog-tab" data-step-tab="3" role="tab" aria-selected="false">
-          <span class="sc-prog-line"><span class="sc-prog-fill"></span></span>
-          <span class="sc-prog-lbl">4. 재발 방지</span>
-        </button>
+      <!-- 3대 신뢰 지표 바 (정돈된 3단 카드) -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num">16<small>년</small></span>
+          <span class="stat-lbl">한방신경정신 임상 노하우</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">2<small>권</small></span>
+          <span class="stat-lbl">질환별 단행본 저서 집필</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">100<small>%</small></span>
+          <span class="stat-lbl">사전 전화예약 심층진료</span>
+        </div>
       </div>
     </div>
-  </section>
 
-  <!-- ============================================================== -->
-  <!-- CHAPTER 02 : 해아림한의원 대구본점 10대 특화 진료 (전체 10종)     -->
-  <!-- ============================================================== -->
-  <section class="sc-section sc-surface-ivory sc-border-top sc-reveal" id="specialties" data-sc-label="02 · 10대질환">
-    <div class="container sc-narrow">
-      <div class="sc-sec-head">
-        <div class="sc-sec-head-text">
-          <span class="sc-chapter-num">02 · 10 SPECIAL CONDITIONS</span>
-          <h2 class="sc-serif sc-sec-title">해아림한의원 대구본점<br class="sc-br-mo"> 10대 특화 진료</h2>
-          <p class="sc-sec-sub">질환별 실제 환자 질문 BEST 3와 정밀 원인 조율 프로세스를 확인하세요.</p>
+    <!-- 우측 김대억 대표원장 프로필 카드 & 입체 인물 배치 -->
+    <div class="hero-card-col">
+      <!-- 김대억 대표원장 강연 포즈 입체 피규어 (헤드라인을 가리키는 제스처) -->
+      <div class="hero-dr-figure" aria-hidden="true">
+        <div class="hero-dr-bubble">
+          <span class="bubble-spark">💡</span>
+          <span class="bubble-txt">원인을 알면 뇌는 회복됩니다</span>
         </div>
-        <button type="button" class="sc-toggle-all" id="btnToggleDiseases" aria-expanded="false">전체 10개 한눈에 보기</button>
+        <img src="/images/dr-kim-hero.png?v=2" alt="김대억 대표원장" class="hero-dr-img" width="278" height="306" loading="eager" fetchpriority="high" decoding="async">
       </div>
 
-      <!-- 질환 선택 칩 (모바일·PC 한 번에 하나씩 차분히 집중, 전체 보기 전환 가능) -->
-      <div class="sc-disease-chips" id="scDiseaseChips" role="tablist" aria-label="10대 특화 질환 선택">
-        <button type="button" class="sc-chip is-active" data-dis-tab="0" role="tab" aria-selected="true">01 틱장애 &amp; 뚜렛</button>
-        <button type="button" class="sc-chip" data-dis-tab="1" role="tab" aria-selected="false">02 ADHD</button>
-        <button type="button" class="sc-chip" data-dis-tab="2" role="tab" aria-selected="false">03 공황장애</button>
-        <button type="button" class="sc-chip" data-dis-tab="3" role="tab" aria-selected="false">04 불안장애</button>
-        <button type="button" class="sc-chip" data-dis-tab="4" role="tab" aria-selected="false">05 자율신경실조증</button>
-        <button type="button" class="sc-chip" data-dis-tab="5" role="tab" aria-selected="false">06 불면증</button>
-        <button type="button" class="sc-chip" data-dis-tab="6" role="tab" aria-selected="false">07 강박증</button>
-        <button type="button" class="sc-chip" data-dis-tab="7" role="tab" aria-selected="false">08 다한증</button>
-        <button type="button" class="sc-chip" data-dis-tab="8" role="tab" aria-selected="false">09 대인기피증</button>
-        <button type="button" class="sc-chip" data-dis-tab="9" role="tab" aria-selected="false">10 어지럼증 &amp; 두통</button>
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <span class="doctor-badge">한방신경정신과 박사 · 2권의 단행본 저자</span>
+          <h2 class="doctor-name">김대억 대표원장 직접 진료</h2>
+          <p class="doctor-spec">해아림한의원 네트워크 본점 대표원장</p>
+        </div>
+        <ul class="doctor-books-showcase">
+          <li class="hero-book-item">
+          <!-- 책 1: 토닥토닥 틱장애 -->
+          <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" class="hero-book-card" title="교보문고에서 도서 상세정보 보기">
+            <div class="book-3d-wrap">
+              <img src="/images/books/book_tic_official.jpg" alt="토닥토닥 틱장애 책 표지" class="book-cover-img" width="200" height="295" loading="lazy" decoding="async">
+              <div class="book-spine"></div>
+            </div>
+            <div class="book-info">
+              <strong class="book-name">『토닥토닥 틱장애』</strong>
+              <p class="book-desc">슬기로운 ADHD·틱장애 지침서</p>
+              <span class="book-link-btn">교보문고 도서정보 <span class="arrow">↗</span></span>
+            </div>
+          </a>
+          </li>
+
+          <li class="hero-book-item">
+          <!-- 책 2: 걱정마 공황장애 -->
+          <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" class="hero-book-card" title="교보문고에서 도서 상세정보 보기">
+            <div class="book-3d-wrap">
+              <img src="/images/books/book_panic_official.jpg" alt="걱정마 공황장애 책 표지" class="book-cover-img" width="200" height="295" loading="lazy" decoding="async">
+              <div class="book-spine"></div>
+            </div>
+            <div class="book-info">
+              <strong class="book-name">『걱정마 공황장애』</strong>
+              <p class="book-desc">불안·자율신경·공황장애 극복 가이드</p>
+              <span class="book-link-btn">교보문고 도서정보 <span class="arrow">↗</span></span>
+            </div>
+          </a>
+          </li>
+        </ul>
+        <blockquote class="doctor-quote">
+          "마음의 병은 결코 참는다고 해결되지 않습니다. 뇌 신경망과 자율신경계가 외부 스트레스를 완충할 수 있는 회복력을 선물하겠습니다."
+        </blockquote>
+        <div class="hero-card-footer">
+          <span class="footer-chip">※ 100% 사전 전화예약 심층 진료제</span>
+          <span class="location-chip">📍 범어역 두산위브 3층 (무료주차)</span>
+        </div>
       </div>
-
-      <!-- 10개 질환 정적 HTML 카드 전부 DOM 보존 (SEO 사일로 링크 100% 유지) -->
-      <ol class="sc-disease-panels" id="scDiseasePanels">
-        <li class="sc-panel is-active" data-panel-idx="0">
-          <a href="/tic-disorder/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">소아·청소년</span><span class="sc-dis-num">01 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">🧠</span>
-              <div>
-                <h3 class="sc-serif">틱장애 &amp; 뚜렛</h3>
-                <p>운동틱·음성틱, 소아부터 성인 틱까지 뇌 기저핵 제어 기능 회복</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>『토닥토닥 틱장애』 기반 1:1 심층 치료</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="1">
-          <a href="/adhd/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">소아·성인</span><span class="sc-dis-num">02 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">🎯</span>
-              <div>
-                <h3 class="sc-serif">ADHD</h3>
-                <p>산만함과 충동성, 성인 실행장애까지 전두엽 도파민 회로 활성화</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>전두엽 주의집중 조절력 회복 클리닉</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="2">
-          <a href="/panic-disorder/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">불안·공포</span><span class="sc-dis-num">03 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">💓</span>
-              <div>
-                <h3 class="sc-serif">공황장애</h3>
-                <p>심계항진, 과호흡, 예기불안, 광장공포증 편도체 안정 치료</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>『걱정마 공황장애』 기반 신경계 회복</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="3">
-          <a href="/anxiety-disorder/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">정서·신체화</span><span class="sc-dis-num">04 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">🌿</span>
-              <div>
-                <h3 class="sc-serif">불안장애</h3>
-                <p>만성 초조, 범불안, 신체화 긴장(두통·소화불량) 심담 강화</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>만성 긴장·신체화 증상 심층 조율</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="4">
-          <a href="/dysautonomia/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">신경계 불균형</span><span class="sc-dis-num">05 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">⚖️</span>
-              <div>
-                <h3 class="sc-serif">자율신경실조증</h3>
-                <p>원인 불명의 어지럼증, 상열하한, 만성 무기력 조율</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>HRV 교감·부교감 신경 밸런스 복원</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="5">
-          <a href="/insomnia/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">수면 리듬</span><span class="sc-dis-num">06 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">🌙</span>
-              <div>
-                <h3 class="sc-serif">불면증 &amp; 수면장애</h3>
-                <p>수면제 의존 없는 자연 수면 리듬 및 멜라토닌 정상화</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>입면·수면유지장애 자생력 회복</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="6">
-          <a href="/ocd/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">사고·행동</span><span class="sc-dis-num">07 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">🔄</span>
-              <div>
-                <h3 class="sc-serif">강박증</h3>
-                <p>침습적 사고와 반복 확인 행동, 안와전두엽 신경회로 조절</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>강박사고·행동 CSTC 회로 안정화</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="7">
-          <a href="/hyperhidrosis/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">교감신경 항진</span><span class="sc-dis-num">08 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">💧</span>
-              <div>
-                <h3 class="sc-serif">다한증</h3>
-                <p>긴장과 온도변화에 민감한 수족ㆍ안면다한증, 교감신경 과흥분 조절</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>수술·보상성 부담 없는 자율신경 조절</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="8">
-          <a href="/social-phobia/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">사회적 공포</span><span class="sc-dis-num">09 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">👥</span>
-              <div>
-                <h3 class="sc-serif">대인기피증</h3>
-                <p>발표불안, 시선공포, 무대떨림, 사회적 안도감 회복</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>편도체 안정 및 심담 강화 클리닉</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-
-        <li class="sc-panel" data-panel-idx="9">
-          <a href="/dizziness/" class="sc-disease-card">
-            <div class="sc-dis-top"><span class="sc-dis-cat">전정·두경부</span><span class="sc-dis-num">10 / 10</span></div>
-            <div class="sc-dis-body">
-              <span class="sc-dis-icon" aria-hidden="true">🌀</span>
-              <div>
-                <h3 class="sc-serif">어지럼증 &amp; 두통</h3>
-                <p>이석증 후 잔여 어지럼, 심인성·자율신경성 어지럼 전정 회복</p>
-              </div>
-            </div>
-            <div class="sc-dis-foot"><span>전정신경·경추·뇌 자율신경 조율</span><strong>자세히 보기 →</strong></div>
-          </a>
-        </li>
-      </ol>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============================================================== -->
-  <!-- CHAPTER 03 : 강연 5건 + 원장 인용 + MBC·KBS·PBC 방송 아카이브    -->
-  <!-- ============================================================== -->
-  <section class="sc-section sc-surface-ivory sc-border-top sc-reveal" id="lectures" data-sc-label="03 · 강연·방송">
-    <div class="container sc-narrow">
-      <div class="sc-sec-head">
-        <div class="sc-sec-head-text">
-          <span class="sc-chapter-num">03 · PUBLIC LECTURES &amp; REPUTATION</span>
-          <h2 class="sc-serif sc-sec-title">강연과 교육 현장에서<br class="sc-br-mo"> 쌓아온 뇌신경계 전문성</h2>
-          <p class="sc-sec-sub">대구시 교육청과 경남 교육청, 시민단체, 초등학교 학부모 대상 초청 강연을 통해 뇌 발달과 감정 조절에 대한 실질적인 접근법을 꾸준히 전해왔습니다.</p>
-        </div>
-        <button type="button" class="sc-toggle-all" id="btnToggleLectures" aria-expanded="false">강연 5건 모두 보기</button>
+<!-- ============================================================== -->
+<!-- 김대억 대표원장 교육청·초등학교·학부모 역량개발 초청 강연 벤토 그리드 섹션 -->
+<!-- ============================================================== -->
+<section class="lecture-authority-section" id="lectures">
+  <div class="container">
+    <div class="section-header text-center lecture-header">
+      <span class="sub-badge">PUBLIC LECTURES & REPUTATION</span>
+      <h2 class="section-title">강연과 교육 현장에서 쌓아온 뇌신경계 전문성</h2>
+      <p class="section-desc">
+        대구시 교육청과 경남 교육청, 시민단체, 초등학교 학부모 대상 초청 강연을 통해 뇌 발달과 감정 조절에 대한 이해를 넓히고, 교육 현장에서 활용할 수 있는 실질적인 접근법을 꾸준히 전해왔습니다.
+      </p>
+      
+      <!-- 권위 입증 리본 뱃지 -->
+      <div class="lecture-badges-ribbon">
+        <span class="lecture-ribbon-item">
+          <span class="ribbon-icon">🏛️</span> 시·도 교육청 및 시민단체 주관 부모교육 특강
+        </span>
+        <span class="lecture-ribbon-item">
+          <span class="ribbon-icon">🏫</span> 초등학교 학부모 역량강화 연수 다수 출강
+        </span>
+        <span class="lecture-ribbon-item">
+          <span class="ribbon-icon">🧠</span> 『토닥토닥 틱장애』 · 『걱정마 공황장애』 저자 직강
+        </span>
+        <span class="lecture-ribbon-item">
+          <span class="ribbon-icon">✨</span> 16년 한방신경정신과 임상 노하우 전수
+        </span>
       </div>
+    </div>
 
-      <!-- 권위 입증 4대 리본 뱃지 -->
-      <div class="sc-ribbon-list">
-        <span>🏛️ 시·도 교육청 및 시민단체 부모교육 특강</span>
-        <span>🏫 초등학교 학부모 역량강화 연수 출강</span>
-        <span>🧠 『토닥토닥 틱장애』 · 『걱정마 공황장애』 저자 직강</span>
-        <span>✨ 16년 한방신경정신과 임상 노하우 전수</span>
-      </div>
-
-      <!-- 강연 5건 정적 HTML 포토 쇼케이스 (프로그레스바 전환) -->
-      <div class="sc-lecture-panels" id="scLecturePanels">
-        <article class="sc-panel is-active sc-lec-card" data-panel-idx="0">
-          <div class="sc-lec-media">
+    <!-- 비대칭 에디토리얼 벤토 그리드 (Asymmetric Bento Grid) -->
+    <div class="lecture-bento-grid">
+      
+      <!-- [상단 행 7:5 분할] 대형 앵커 쇼케이스 + 2단 스택 -->
+      <div class="lecture-bento-row-top">
+        
+        <!-- 1. 메인 대형 앵커 카드 (교육청 & 지자체 대강당 부모교육) -->
+        <article class="lecture-bento-card card-hero-feature">
+          <div class="lecture-img-wrap">
             <img src="/images/lecture/lecture-grand-auditorium.jpg" alt="김대억 대표원장 교육청 대강당 학습클리닉 마음클리닉 학부모 특강" loading="lazy" decoding="async">
-            <span class="sc-floating-pill sc-pill-on-img">🏛️ 교육청 &amp; 시민단체 대강당 초청 특강</span>
           </div>
-          <div class="sc-lec-body">
-            <div class="sc-lec-sub">대규모 부모교육 세미나 · 수백 명 청중과 함께한 치유 현장</div>
-            <h3 class="sc-serif sc-lec-title">학습클리닉 &amp; 마음클리닉: 뇌신경 불균형과 감정 치유의 본질</h3>
-            <p class="sc-lec-desc">ADHD·틱장애·공황장애·불안장애로 힘들어하는 아이와 부모를 위해, 대형 강당에서 뇌신경 조절 메커니즘과 가정 내 실천적 치유 방향을 제시했습니다.</p>
-            <div class="sc-tags"><span>#대강당특강</span><span>#학습클리닉</span><span>#마음클리닉</span><span>#부모교육</span></div>
-          </div>
-        </article>
-
-        <article class="sc-panel sc-lec-card" data-panel-idx="1">
-          <div class="sc-lec-media">
-            <img src="/images/lecture/lecture-convention-brain.jpg" alt="김대억 원장 뇌 MRI 신경영상 학술 강연" loading="lazy" decoding="async">
-            <span class="sc-floating-pill sc-pill-on-img">🔬 뇌 기능 분석 학술 강연</span>
-          </div>
-          <div class="sc-lec-body">
-            <div class="sc-lec-sub">fMRI 뇌신경망 시각화 분석</div>
-            <h3 class="sc-serif sc-lec-title">뇌 영상으로 입증하는 신경망 조절 메커니즘</h3>
-            <p class="sc-lec-desc">뇌 기능 영상(fMRI)과 신경과학 데이터를 토대로 틱장애·불안·자율신경 불균형의 객관적 발생 기전과 회복 원리를 학술적으로 강연했습니다.</p>
-            <div class="sc-tags"><span>#컨벤션홀</span><span>#뇌기능분석</span><span>#신경과학</span></div>
-          </div>
-        </article>
-
-        <article class="sc-panel sc-lec-card" data-panel-idx="2">
-          <div class="sc-lec-media">
-            <img src="/images/lecture/lecture-parents-emotion.jpg" alt="김대억 원장 주의집중력과 자기조절을 위한 학부모 감정코칭 강연" loading="lazy" decoding="async">
-            <span class="sc-floating-pill sc-pill-on-img">💡 학부모 역량개발 코칭</span>
-          </div>
-          <div class="sc-lec-body">
-            <div class="sc-lec-sub">주의집중력과 자기조절력 회복 솔루션</div>
-            <h3 class="sc-serif sc-lec-title">주의집중력과 감정조절을 위한 학부모 코칭</h3>
-            <p class="sc-lec-desc">아이의 주의집중력과 정서적 자기조절력을 키우기 위해 가정에서 실천할 수 있는 공감 대화법과 감정 코칭 원칙을 안내했습니다.</p>
-            <div class="sc-tags"><span>#학부모연수</span><span>#주의집중력</span><span>#감정코칭</span></div>
+          <div class="lecture-scrim"></div>
+          <div class="lecture-card-content">
+            <div class="lecture-badge-glass badge-gold">
+              <span>🏛️ 교육청 & 시민단체 대강당 초청 특강</span>
+            </div>
+            <div class="lecture-bottom-meta">
+              <div class="lecture-sub-title">대규모 부모교육 세미나 · 수백 명 청중과 함께한 치유 현장</div>
+              <h3 class="lecture-main-title">학습클리닉 & 마음클리닉: 뇌신경 불균형과 감정 치유의 본질</h3>
+              <p class="lecture-desc-text">
+                ADHD·틱장애·공황장애·불안장애로 힘들어하는 아이와 부모를 위해, 대형 강당에서 뇌신경 조절 메커니즘과 가정 내 실천적 치유 방향을 제시했습니다.
+              </p>
+              <div class="lecture-tags">
+                <span class="lecture-tag-chip">#대강당특강</span>
+                <span class="lecture-tag-chip">#학습클리닉</span>
+                <span class="lecture-tag-chip">#마음클리닉</span>
+                <span class="lecture-tag-chip">#부모교육</span>
+              </div>
+            </div>
           </div>
         </article>
 
-        <article class="sc-panel sc-lec-card" data-panel-idx="3">
-          <div class="sc-lec-media">
+        <!-- 우측 2단 스택 카드 -->
+        <div class="lecture-card-stack">
+          
+          <!-- 2. 컨벤션홀 뇌 기능 MRI 분석 강연 -->
+          <article class="lecture-bento-card card-stack-item">
+            <div class="lecture-img-wrap">
+              <img src="/images/lecture/lecture-convention-brain.jpg" alt="김대억 원장 뇌 MRI 신경영상 학술 강연" loading="lazy" decoding="async">
+            </div>
+            <div class="lecture-scrim"></div>
+            <div class="lecture-card-content">
+              <div class="lecture-badge-glass">
+                <span>🔬 뇌 기능 분석 학술 강연</span>
+              </div>
+              <div class="lecture-bottom-meta">
+                <div class="lecture-sub-title">fMRI 뇌신경망 시각화 분석</div>
+                <h3 class="lecture-main-title">뇌 영상으로 입증하는 신경망 조절 메커니즘</h3>
+                <div class="lecture-tags">
+                  <span class="lecture-tag-chip">#컨벤션홀</span>
+                  <span class="lecture-tag-chip">#뇌기능분석</span>
+                  <span class="lecture-tag-chip">#신경과학</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. 학부모 역량개발 감정코칭 강연 -->
+          <article class="lecture-bento-card card-stack-item">
+            <div class="lecture-img-wrap">
+              <img src="/images/lecture/lecture-parents-emotion.jpg" alt="김대억 원장 주의집중력과 자기조절을 위한 학부모 감정코칭 강연" loading="lazy" decoding="async">
+            </div>
+            <div class="lecture-scrim"></div>
+            <div class="lecture-card-content">
+              <div class="lecture-badge-glass badge-emerald badge-right">
+                <span>💡 학부모 역량개발 코칭</span>
+              </div>
+              <div class="lecture-bottom-meta">
+                <div class="lecture-sub-title">주의집중력과 자기조절력 회복 솔루션</div>
+                <h3 class="lecture-main-title">주의집중력과 감정조절을 위한 학부모 코칭</h3>
+                <div class="lecture-tags">
+                  <span class="lecture-tag-chip">#학부모연수</span>
+                  <span class="lecture-tag-chip">#주의집중력</span>
+                  <span class="lecture-tag-chip">#감정코칭</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- [하단 행 1:1 분할] 초등학교 두뇌학습 특강 + 생활 속 뇌 건강 솔루션 -->
+      <div class="lecture-bento-row-bottom">
+        
+        <!-- 4. 초등학교 초청 두뇌학습 특강 -->
+        <article class="lecture-bento-card card-bottom-col">
+          <div class="lecture-img-wrap">
             <img src="/images/lecture/lecture-school-study.jpg" alt="김대억 원장 초등학교 초청 두뇌학습 뇌 발달 강연" loading="lazy" decoding="async">
-            <span class="sc-floating-pill sc-pill-on-img">🏫 초등학교 초청 두뇌학습 특강</span>
           </div>
-          <div class="sc-lec-body">
-            <div class="sc-lec-sub">공부와 두뇌 · 성장기 두뇌 발달 곡선</div>
-            <h3 class="sc-serif sc-lec-title">두뇌 발달 주기와 제대로 된 공부의 뇌과학적 원리</h3>
-            <p class="sc-lec-desc">초등기 아동의 뇌 발달 메커니즘을 뇌 MRI 사진과 함께 설명하며, 학업 스트레스로 인한 틱장애·불안 조기 예방 가이드를 전했습니다.</p>
-            <div class="sc-tags"><span>#초등학교강연</span><span>#두뇌학습</span><span>#학습스트레스완화</span></div>
+          <div class="lecture-scrim"></div>
+          <div class="lecture-card-content">
+            <div class="lecture-badge-glass">
+              <span>🏫 초등학교 초청 두뇌학습 특강</span>
+            </div>
+            <div class="lecture-bottom-meta">
+              <div class="lecture-sub-title">공부와 두뇌 · 성장기 두뇌 발달 곡선</div>
+              <h3 class="lecture-main-title">두뇌 발달 주기와 제대로 된 공부의 뇌과학적 원리</h3>
+              <p class="lecture-desc-text">
+                초등기 아동의 뇌 발달 메커니즘을 뇌 MRI 사진과 함께 설명하며, 학업 스트레스로 인한 틱장애·불안 조기 예방 가이드를 전했습니다.
+              </p>
+              <div class="lecture-tags">
+                <span class="lecture-tag-chip">#초등학교강연</span>
+                <span class="lecture-tag-chip">#두뇌학습</span>
+                <span class="lecture-tag-chip">#학습스트레스완화</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. 경남교육청 교직원 연수: 스트레스 시대, 뇌와 신경 지키는 법 -->
+        <article class="lecture-bento-card card-bottom-col">
+          <div class="lecture-img-wrap">
+            <img src="/images/lecture/lecture-gyeongnam-edu.jpg?v=2" alt="김대억 대표원장 경남교육청 교직원 연수 - 스트레스 시대, 뇌와 신경 지키는 법 강연" loading="lazy" decoding="async" style="object-position: center center;">
+          </div>
+          <div class="lecture-scrim"></div>
+          <div class="lecture-card-content">
+            <div class="lecture-badge-glass badge-emerald">
+              <span>🏫 경남교육청 교직원 연수</span>
+            </div>
+            <div class="lecture-bottom-meta">
+              <div class="lecture-sub-title">교육청 주관 교직원 힐링 및 직무연수 특강</div>
+              <h3 class="lecture-main-title">스트레스 시대, 뇌와 신경 지키는 법</h3>
+              <p class="lecture-desc-text">
+                과도한 업무와 만성 스트레스로 지친 교직원을 위해, 자율신경실조증과 뇌신경계 과열을 예방하고 일상 속 심신 밸런스를 회복하는 실전 의학 솔루션을 전했습니다.
+              </p>
+              <div class="lecture-tags">
+                <span class="lecture-tag-chip">#경남교육청연수</span>
+                <span class="lecture-tag-chip">#교직원힐링특강</span>
+                <span class="lecture-tag-chip">#스트레스와뇌신경</span>
+                <span class="lecture-tag-chip">#자율신경안정</span>
+              </div>
+            </div>
           </div>
         </article>
 
-        <article class="sc-panel sc-lec-card" data-panel-idx="4">
-          <div class="sc-lec-media">
-            <img src="/images/lecture/lecture-gyeongnam-edu.jpg?v=2" alt="김대억 대표원장 경남교육청 교직원 연수 - 스트레스 시대, 뇌와 신경 지키는 법 강연" loading="lazy" decoding="async">
-            <span class="sc-floating-pill sc-pill-on-img">🏫 경남교육청 교직원 연수</span>
-          </div>
-          <div class="sc-lec-body">
-            <div class="sc-lec-sub">교육청 주관 교직원 힐링 및 직무연수 특강</div>
-            <h3 class="sc-serif sc-lec-title">스트레스 시대, 뇌와 신경 지키는 법</h3>
-            <p class="sc-lec-desc">과도한 업무와 만성 스트레스로 지친 교직원을 위해, 자율신경실조증과 뇌신경계 과열을 예방하고 일상 속 심신 밸런스를 회복하는 실전 의학 솔루션을 전했습니다.</p>
-            <div class="sc-tags"><span>#경남교육청연수</span><span>#교직원힐링특강</span><span>#스트레스와뇌신경</span><span>#자율신경안정</span></div>
-          </div>
-        </article>
       </div>
+    </div>
 
-      <!-- 5단계 강연 프로그레스바 탭 -->
-      <div class="sc-progress-tabs sc-tabs-5" id="scLectureTabs" role="tablist" aria-label="초청 강연 선택">
-        <button type="button" class="sc-prog-tab is-active" data-lec-tab="0" role="tab" aria-selected="true"><span class="sc-prog-line"><span class="sc-prog-fill"></span></span><span class="sc-prog-lbl">1. 대강당 특강</span></button>
-        <button type="button" class="sc-prog-tab" data-lec-tab="1" role="tab" aria-selected="false"><span class="sc-prog-line"><span class="sc-prog-fill"></span></span><span class="sc-prog-lbl">2. 뇌 MRI</span></button>
-        <button type="button" class="sc-prog-tab" data-lec-tab="2" role="tab" aria-selected="false"><span class="sc-prog-line"><span class="sc-prog-fill"></span></span><span class="sc-prog-lbl">3. 감정코칭</span></button>
-        <button type="button" class="sc-prog-tab" data-lec-tab="3" role="tab" aria-selected="false"><span class="sc-prog-line"><span class="sc-prog-fill"></span></span><span class="sc-prog-lbl">4. 초등 특강</span></button>
-        <button type="button" class="sc-prog-tab" data-lec-tab="4" role="tab" aria-selected="false"><span class="sc-prog-line"><span class="sc-prog-fill"></span></span><span class="sc-prog-lbl">5. 경남 연수</span></button>
-      </div>
-
-      <!-- 원장님 신뢰 메시지 인용 배너 -->
-      <div class="sc-editorial-quote">
-        <blockquote class="sc-serif">
-          “아이와 환자가 겪는 뇌신경계 질환은 결코 개인의 의지 박약이나 부모의 잘못이 아닙니다.<br>뇌와 신경계가 과열되어 보내는 SOS 신호의 본질을 정확히 이해하고 공감할 때, 비로소 참된 치유와 일상 회복이 시작됩니다.”
+    <!-- 하단 원장님 신뢰 메시지 인용 배너 -->
+    <div class="lecture-quote-banner">
+      <div class="lecture-quote-icon">❝</div>
+      <div class="lecture-quote-body">
+        <blockquote>
+          "아이와 환자가 겪는 뇌신경계 질환은 결코 개인의 의지 박약이나 부모의 잘못이 아닙니다.<br>뇌와 신경계가 과열되어 보내는 SOS 신호의 본질을 정확히 이해하고 공감할 때, 비로소 참된 치유와 일상 회복이 시작됩니다."
         </blockquote>
         <cite>— 해아림한의원 대구본점 대표원장 김대억 (한방신경정신과 박사 · 교육청 및 학부모 역량개발 전문 강사)</cite>
       </div>
+    </div>
 
-      <!-- 주요 방송 출연 및 의학 자문 3건 (MBC · KBS · PBC) -->
-      <div class="sc-media-block">
-        <div class="sc-media-head">
-          <span class="sc-chapter-num">MEDIA &amp; BROADCAST</span>
-          <h3 class="sc-serif">주요 방송 출연 및 의학 자문</h3>
-          <p>MBC · KBS · PBC 등 공중파 및 주요 방송을 통해 올바른 뇌신경계 의학 정보를 전해왔습니다.</p>
-        </div>
-        <ul class="sc-media-grid">
-          <li class="sc-media-card">
-            <div class="sc-media-thumb">
-              <img src="/images/media/broadcast-mbc.jpg" alt="김대억 원장 MBC TV 방송 인터뷰" loading="lazy" decoding="async">
-              <span class="sc-media-tag">MBC TV</span>
-            </div>
-            <div class="sc-media-meta">
-              <strong>MBC TV 의료 자문</strong>
-              <p>약식동원(藥食同源)과 신경정신 질환의 한의학 치료 원리 인터뷰</p>
-            </div>
-          </li>
-          <li class="sc-media-card">
-            <div class="sc-media-thumb">
-              <img src="/images/media/broadcast-kbs.jpg" alt="김대억 한의사 KBS 생방송 행복발견 오늘 출연" loading="lazy" decoding="async">
-              <span class="sc-media-tag">KBS 대구</span>
-            </div>
-            <div class="sc-media-meta">
-              <strong>KBS 생방송 행복발견 오늘</strong>
-              <p>소아청소년 두뇌 건강 및 신경정신과 질환 한의학 건강 상담 출연</p>
-            </div>
-          </li>
-          <li class="sc-media-card">
-            <div class="sc-media-thumb">
-              <img src="/images/media/broadcast-pbc.jpg" alt="김대억 원장 PBC 가톨릭평화방송 라디오 ON AIR 스튜디오 출연" loading="lazy" decoding="async">
-              <span class="sc-media-tag">PBC 라디오</span>
-            </div>
-            <div class="sc-media-meta">
-              <strong>PBC 가톨릭평화방송 라디오</strong>
-              <p>라디오 건강 프로그램 뇌신경 질환 및 마음 치유 생방송 상담</p>
-            </div>
-          </li>
-        </ul>
+    <!-- 주요 방송 출연 및 언론 자문 아카이브 (A 위치: 공간 절약형 컴팩트 스트립) -->
+    <div class="broadcast-media-strip">
+      <div class="broadcast-strip-header">
+        <span class="broadcast-sub-badge">MEDIA &amp; BROADCAST</span>
+        <h4 class="broadcast-strip-title">주요 방송 출연 및 의학 자문</h4>
+        <span class="broadcast-strip-desc">MBC · KBS · PBC 등 공중파 및 주요 방송을 통해 올바른 뇌신경계 의학 정보를 전해왔습니다.</span>
+      </div>
+
+      <ul class="broadcast-strip-grid"><!-- 1. MBC -->
+        <li class="broadcast-card">
+          <div class="broadcast-thumb-wrap">
+            <img src="/images/media/broadcast-mbc.jpg" alt="김대억 원장 MBC TV 방송 인터뷰" loading="lazy" decoding="async">
+            <span class="broadcast-tag-badge tag-mbc">MBC TV</span>
+          </div>
+          <div class="broadcast-meta">
+            <strong class="broadcast-show">MBC TV 의료 자문</strong>
+            <p class="broadcast-desc">약식동원(藥食同源)과 신경정신 질환의 한의학 치료 원리 인터뷰</p>
+          </div>
+        </li>
+
+        <!-- 2. KBS -->
+        <li class="broadcast-card">
+          <div class="broadcast-thumb-wrap">
+            <img src="/images/media/broadcast-kbs.jpg" alt="김대억 한의사 KBS 생방송 행복발견 오늘 출연" loading="lazy" decoding="async">
+            <span class="broadcast-tag-badge tag-kbs">KBS 대구</span>
+          </div>
+          <div class="broadcast-meta">
+            <strong class="broadcast-show">KBS 생방송 행복발견 오늘</strong>
+            <p class="broadcast-desc">소아청소년 두뇌 건강 및 신경정신과 질환 한의학 건강 상담 출연</p>
+          </div>
+        </li>
+
+        <!-- 3. PBC -->
+        <li class="broadcast-card">
+          <div class="broadcast-thumb-wrap">
+            <img src="/images/media/broadcast-pbc.jpg" alt="김대억 원장 PBC 가톨릭평화방송 라디오 ON AIR 스튜디오 출연" loading="lazy" decoding="async">
+            <span class="broadcast-tag-badge tag-pbc">PBC 라디오</span>
+          </div>
+          <div class="broadcast-meta">
+            <strong class="broadcast-show">PBC 가톨릭평화방송 라디오</strong>
+            <p class="broadcast-desc">라디오 건강 프로그램 뇌신경 질환 및 마음 치유 생방송 상담</p>
+          </div>
+        </li></ul>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================== -->
-  <!-- CHAPTER 04 : AEO 핵심 직답 + 근거 중심 임상 통계 4선 & 권위 인용  -->
-  <!-- (따뜻한 샌드 베이지 배경 전환 — 인스타 시안의 지식/신뢰 챕터)    -->
-  <!-- ============================================================== -->
-  <section class="sc-section sc-surface-sand sc-reveal" id="sc-evidence" data-sc-label="04 · AEO·통계">
-    <div class="container sc-narrow">
-
-      <!-- 4-1. AEO 핵심 질문 & 임상 직답 -->
-      <div class="sc-sec-head">
-        <div class="sc-sec-head-text">
-          <span class="sc-chapter-num">04 · AEO CLINICAL INSIGHT &amp; EVIDENCE</span>
-          <h2 class="sc-serif sc-sec-title">Q. 원장님, 틱장애·공황장애·자율신경실조증, 신경 안정제 약물 복용하면서 괜찮았는데, 약물을 끊으니까 왜 자꾸 재발하는 걸까요?</h2>
-        </div>
+<!-- ── 10대 특화 질환 섹션 (정돈된 5x2 반응형 카드 그리드) ── -->
+<!-- ── AEO 핵심 질문 & 임상 직답 솔루션 (Answer Engine Optimization) ── -->
+<section class="aeo-answer-first-section">
+  <div class="container">
+    <div class="aeo-answer-box">
+      <div class="aeo-badge-wrap">
+        <span class="aeo-pill">AEO CLINICAL INSIGHT · 1:1 심층 직답</span>
       </div>
-
-      <article class="sc-aeo-card">
-        <p class="sc-aeo-body">
+      <h2 class="aeo-question-heading">Q. 원장님, 틱장애·공황장애·자율신경실조증, 신경 안정제 약물 복용하면서 괜찮았는데, 약물을 끊으니까 왜 자꾸 재발하는 걸까요?</h2>
+      <div class="aeo-direct-answer-body">
+        <p class="aeo-direct-answer-p">
           <strong>[임상 직답 요약]</strong> 틱장애, 공황장애, 만성 자율신경실조증 등 뇌신경계 질환이 약물 치료 후에도 반복 재발하는 핵심 원인은 일시적 신경 억제 약물이 뇌 피질-선조체-시상(CSTC) 신경망의 운동 여과 불균형과 편도체(Amygdala)의 과각성을 안정시키지 못하기 때문입니다. 항불안제나 중추 억제제는 신경 전달 신호를 일시적으로 둔화시킬 뿐, 스트레스나 피로 등 외부 자극에 스스로 대응하는 ‘두뇌 고유의 완충 자생력’을 형성하지 못합니다. 따라서 보건복지부 및 건강보험심사평가원 임상 데이터와 대한한방신경정신과학회 표준 진료지침에 근거하여, 개인별 장부 허실을 보하고 편도체 과열을 진정시키는 1:1 맞춤 한약과 두뇌 훈련을 병행하여 신경망 고유의 자율 회복력을 길러주는 것이 재발 방지의 첫걸음입니다.
         </p>
-        <div class="sc-aeo-points">
-          <span>✓ 뇌 CSTC 신경망 조절 회복</span>
-          <span>✓ 편도체 과열 1:1 맞춤 한약 조율</span>
-          <span>✓ 약물 의존 없는 두뇌 자생력 강화</span>
-        </div>
-      </article>
-
-      <!-- 4-2. 근거 중심 뇌신경계 임상 통계 4선 -->
-      <div class="sc-ev-subhead">
-        <span class="sc-chapter-num">EVIDENCE-BASED CLINICAL DATA</span>
-        <h3 class="sc-serif">근거 중심 뇌신경계 임상 통계 &amp; 공인 출처</h3>
-        <p>해아림한의원은 국가 공인 보건의료 빅데이터와 국제 학술 가이드라인에 기반한 치료를 지향합니다.</p>
-      </div>
-
-      <div class="sc-ev-grid">
-        <article class="sc-ev-card">
-          <div class="sc-serif sc-ev-num">75.3<small>%</small></div>
-          <h4>소아청소년 틱장애 진료 비율</h4>
-          <p>국내 틱장애 진료 환자 중 만 19세 미만이 75.3%를 차지하며, 초기 3개월 골든타임 조기 개입이 만성화와 뚜렛증후군 진행을 제어하는 핵심 열쇠입니다.</p>
-          <footer>출처: <cite>건강보험심사평가원 보건의료빅데이터개방시스템(2023-2024)</cite></footer>
-        </article>
-
-        <article class="sc-ev-card">
-          <div class="sc-serif sc-ev-num">22.8<small>만명</small></div>
-          <h4>연간 공황장애 진료 인원</h4>
-          <p>최근 5년간 24.5% 급증하여 연간 22만 8,000명을 돌파했으며, 응급실 심장 검사에서 '이상 없음' 소견을 받았더라도 안심하기 어렵다면, 과활성화된 편도체를 안정시키고 자율신경을 다스리는 한의학적 치료가 필요합니다.</p>
-          <footer>출처: <cite>국민건강보험공단 건강보험 질병통계</cite></footer>
-        </article>
-
-        <article class="sc-ev-card">
-          <div class="sc-serif sc-ev-num">25.4<small>%</small></div>
-          <h4>성인 4명 중 1명 정신건강 문제 경험</h4>
-          <p>국내 성인의 25.4%가 평생 1회 이상 불안·수면·기분장애 등 뇌신경계 문제를 겪으며, 뇌-자율신경계 조절 리듬의 체계적 회복이 필수적입니다.</p>
-          <footer>출처: <cite>보건복지부 국립정신건강센터 국가정신건강현황보고서</cite></footer>
-        </article>
-
-        <article class="sc-ev-card">
-          <div class="sc-serif sc-ev-num">85.2<small>%</small></div>
-          <h4>근거 중심(EBM) 한의 치료와 임상 유효성</h4>
-          <p>한의표준임상진료지침(CPG)에 수록된 불안·신경증 임상연구에 따르면, 한약과 침 치료를 병행한 군에서 불안 지표 개선 및 높은 임상 유효율(연구별 최대 80%대 보고)이 확인되었습니다. 본원에서는 이러한 표준 임상 근거를 바탕으로 1:1 맞춤 탕약, 침구 치료, 두뇌 안정 훈련을 통합 적용합니다.</p>
-          <footer>출처: <cite>대한한방신경정신과학회 한의표준임상진료지침(CPG)</cite></footer>
-        </article>
-      </div>
-
-      <!-- 4-3. 1차 권위 출처 인용 블록 2건 -->
-      <div class="sc-citations-grid">
-        <div class="sc-cite-box">
-          <blockquote cite="https://www.apa.org/topics/dsm">
-            “틱장애, 범불안장애, 공황장애는 뇌 기저핵-피질 회로의 억제 신호 조절 결함과 편도체(Amygdala)의 급격한 과흥분에서 기인하는 기능적 신경생물학적 질환으로, 조기 신경계 항상성 회복이 핵심 권고사항입니다.”
-          </blockquote>
-          <cite>미국정신의학회(APA) 정신질환 진단 및 통계 편람(DSM-5-TR)</cite>
-        </div>
-
-        <div class="sc-cite-box">
-          <blockquote cite="https://www.aknp.or.kr/">
-            “대한한방신경정신과학회 표준임상진료지침(CPG)에 수록된 맞춤 변증 한약(귀비탕·온담탕 등)과 침구 치료는 다수의 KCI/SCI급 연구를 통해 자율신경계(HRV) 불균형 개선 및 신경계 안정에 대한 임상적 유효성이 보고되어 있습니다.”
-          </blockquote>
-          <cite>대한한방신경정신과학회 표준임상진료지침 및 KCI/SCI급 연구</cite>
+        <div class="aeo-key-points">
+          <div class="aeo-point-chip"><span class="chip-check">✓</span> 뇌 CSTC 신경망 조절 회복</div>
+          <div class="aeo-point-chip"><span class="chip-check">✓</span> 편도체 과열 1:1 맞춤 한약 조율</div>
+          <div class="aeo-point-chip"><span class="chip-check">✓</span> 약물 의존 없는 두뇌 자생력 강화</div>
         </div>
       </div>
-
     </div>
-  </section>
+  </div>
+</section>
 
-</div>
+<section class="specialties-section" id="specialties">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="sub-badge">10 SPECIAL CONDITIONS</span>
+      <h2 class="section-title">해아림한의원 대구본점 10대 특화 진료</h2>
+      <p class="section-desc">질환별 실제 환자 질문 BEST 3와 정밀 원인 조율 프로세스를 확인하세요.</p>
+    </div>
+    <ol class="specialties-grid">
+<li class="specialty-card-item">
+      <!-- 01. 틱장애 & 뚜렛 -->
+      <a href="/tic-disorder/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">소아·청소년</span>
+          <span class="card-num">01</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">🧠</div>
+          <div class="card-info-col">
+            <h3>틱장애 & 뚜렛</h3>
+            <p>운동틱·음성틱, 소아부터 성인 틱까지 뇌 기저핵 제어 기능 회복</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-<style>
-/* ===================================================================== */
-/* 해아림한의원 대구본점 메인 전용 스크롤텔링 에디토리얼 스타일 (.is-home) */
-/* ===================================================================== */
-body.is-home {
-  background: #F6F3EC;
-}
-body.is-home .healim-bottom-section-wrapper {
-  background: #F6F3EC;
-  margin-top: 0 !important;
-  padding-top: 56px;
-}
-.home-scrolly {
-  --sc-ivory: #F6F3EC;
-  --sc-sand: #EAE4D8;
-  --sc-ink: #1F1F1F;
-  --sc-muted: #656058;
-  --sc-teal: #146369;
-  --sc-teal-dark: #0C4349;
-  --sc-line: rgba(31, 31, 31, 0.12);
-  color: var(--sc-ink);
-  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-}
-.home-scrolly .sc-serif {
-  font-family: 'Gowun Batang', 'Noto Serif KR', Georgia, serif;
-}
-.home-scrolly .sc-accent {
-  color: var(--sc-teal);
-}
-.sc-surface-ivory { background: var(--sc-ivory); }
-.sc-surface-sand { background: var(--sc-sand); }
-.sc-border-top { border-top: 1px solid var(--sc-line); }
-.sc-section {
-  padding: 68px 0;
-  scroll-margin-top: 132px;
-}
-.sc-narrow {
-  max-width: 1080px;
-}
+      <li class="specialty-card-item">
+      <!-- 02. ADHD -->
+      <a href="/adhd/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">소아·성인</span>
+          <span class="card-num">02</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">🎯</div>
+          <div class="card-info-col">
+            <h3>ADHD</h3>
+            <p>산만함과 충동성, 성인 실행장애까지 전두엽 도파민 회로 활성화</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* 스크롤 리빌 (JS 활성화 시에만 부드러운 등장, 미지원/크롤러는 기본 100% 표시) */
-.home-scrolly.js-scrolly-ready .sc-reveal {
-  opacity: 0.22;
-  transform: translateY(20px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.home-scrolly.js-scrolly-ready .sc-reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-scrolly.js-scrolly-ready .sc-reveal {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
-  }
-}
+      <li class="specialty-card-item">
+      <!-- 03. 공황장애 -->
+      <a href="/panic-disorder/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">불안·공포</span>
+          <span class="card-num">03</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">💓</div>
+          <div class="card-info-col">
+            <h3>공황장애</h3>
+            <p>심계항진, 과호흡, 예기불안, 광장공포증 편도체 안정 치료</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* 상단 챕터 네비 & 리딩 프로그레스 바 */
-.sc-chapter-nav {
-  position: sticky;
-  top: 80px;
-  z-index: 90;
-  background: rgba(246, 243, 236, 0.94);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--sc-line);
-}
-.sc-chapter-nav-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  min-height: 42px;
-}
-.sc-chapter-links {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  padding: 8px 0;
-}
-.sc-chapter-links::-webkit-scrollbar { display: none; }
-.sc-ch-link {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--sc-muted);
-  text-decoration: none;
-  white-space: nowrap;
-  padding: 2px 0;
-  border-bottom: 2px solid transparent;
-  transition: color 0.2s, border-color 0.2s;
-}
-.sc-ch-link:hover,
-.sc-ch-link.is-active {
-  color: var(--sc-ink);
-  border-bottom-color: var(--sc-teal);
-  font-weight: 800;
-}
-.sc-chapter-progress-txt {
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--sc-teal);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-.sc-reading-track {
-  height: 2px;
-  width: 100%;
-  background: rgba(31, 31, 31, 0.06);
-}
-.sc-reading-fill {
-  height: 100%;
-  width: 0%;
-  background: var(--sc-teal);
-  transition: width 0.1s linear;
-}
+      <li class="specialty-card-item">
+      <!-- 04. 불안장애 -->
+      <a href="/anxiety-disorder/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">정서·신체화</span>
+          <span class="card-num">04</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">🌿</div>
+          <div class="card-info-col">
+            <h3>불안장애</h3>
+            <p>만성 초조, 범불안, 신체화 긴장(두통·소화불량) 심담 강화</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* CHAPTER 00 : 히어로 */
-.sc-hero {
-  padding: 56px 0 64px;
-}
-.sc-hero-grid {
-  max-width: 1180px;
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 44px;
-  align-items: center;
-}
-.sc-eyebrow-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 13px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.85);
-  border: 1px solid var(--sc-line);
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--sc-teal-dark);
-  margin-bottom: 20px;
-}
-.sc-eyebrow-pill img {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
-}
-.sc-hero-quote {
-  font-size: 15px;
-  font-weight: 700;
-  color: var(--sc-teal);
-  margin: 0 0 10px;
-}
-.sc-hero-h1 {
-  font-size: clamp(2rem, 3.6vw, 3.05rem);
-  line-height: 1.3;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  color: var(--sc-ink);
-  margin: 0 0 18px;
-  word-break: keep-all;
-}
-.sc-hero-desc {
-  font-size: 16px;
-  line-height: 1.75;
-  color: #4E4942;
-  margin: 0 0 28px;
-  word-break: keep-all;
-}
-.sc-hero-actions {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-bottom: 32px;
-}
-.sc-btn-dark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 13px 22px;
-  border-radius: 8px;
-  background: #1F1F1F;
-  color: #F6F3EC;
-  font-size: 14.5px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: background 0.2s, transform 0.2s;
-}
-.sc-btn-dark:hover {
-  background: var(--sc-teal);
-  transform: translateY(-1px);
-  color: #FFFFFF;
-}
-.sc-link-underline {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--sc-ink);
-  text-decoration: none;
-  border-bottom: 1.5px solid rgba(31, 31, 31, 0.55);
-  padding-bottom: 3px;
-  transition: color 0.2s, border-color 0.2s;
-}
-.sc-link-underline:hover {
-  color: var(--sc-teal);
-  border-bottom-color: var(--sc-teal);
-}
-.sc-stats-strip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid var(--sc-line);
-  border-bottom: 1px solid var(--sc-line);
-  padding: 18px 0;
-}
-.sc-stat-col {
-  padding: 0 12px;
-  border-right: 1px solid var(--sc-line);
-}
-.sc-stat-col:first-child { padding-left: 0; }
-.sc-stat-col:last-child { border-right: none; padding-right: 0; }
-.sc-stat-val {
-  display: block;
-  font-size: 26px;
-  line-height: 1.15;
-  color: var(--sc-ink);
-}
-.sc-stat-val small {
-  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  margin-left: 2px;
-}
-.sc-stat-lbl {
-  display: block;
-  font-size: 12px;
-  color: var(--sc-muted);
-  margin-top: 4px;
-  word-break: keep-all;
-}
+      <li class="specialty-card-item">
+      <!-- 05. 자율신경실조증 -->
+      <a href="/dysautonomia/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">신경계 불균형</span>
+          <span class="card-num">05</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">⚖️</div>
+          <div class="card-info-col">
+            <h3>자율신경실조증</h3>
+            <p>원인 불명의 어지럼증, 상열하한, 만성 무기력 조율</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* 우측 원장님 프로필 카드 */
-.sc-doctor-card {
-  background: #FFFFFF;
-  border: 1px solid var(--sc-line);
-  border-radius: 20px;
-  padding: 26px 24px 20px;
-  box-shadow: 0 14px 36px rgba(31, 31, 31, 0.05);
-}
-.sc-doctor-top {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 14px;
-  border-bottom: 1px solid var(--sc-line);
-  padding-bottom: 16px;
-  margin-bottom: 18px;
-}
-.sc-doc-kicker {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--sc-teal);
-  margin-bottom: 6px;
-}
-.sc-doc-name {
-  font-size: 22px;
-  font-weight: 700;
-  margin: 0 0 4px;
-  line-height: 1.3;
-}
-.sc-doc-name a {
-  color: var(--sc-ink);
-  text-decoration: none;
-}
-.sc-doc-name a:hover { color: var(--sc-teal); }
-.sc-doc-spec {
-  font-size: 13px;
-  color: var(--sc-muted);
-  margin: 0;
-}
-.sc-doc-figure {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  flex-shrink: 0;
-}
-.sc-doc-bubble {
-  background: #F6F3EC;
-  border: 1px solid rgba(20, 99, 105, 0.22);
-  color: var(--sc-teal-dark);
-  font-size: 11px;
-  font-weight: 700;
-  padding: 4px 9px;
-  border-radius: 999px;
-  margin-bottom: 6px;
-  white-space: nowrap;
-}
-.sc-doc-figure img {
-  width: 96px;
-  height: auto;
-  display: block;
-  object-fit: contain;
-}
-.sc-books-row {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 16px;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-}
-.sc-book-card {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px;
-  border-radius: 12px;
-  background: #F6F3EC;
-  border: 1px solid var(--sc-line);
-  text-decoration: none;
-  color: inherit;
-  transition: border-color 0.2s, transform 0.2s;
-}
-.sc-book-card:hover {
-  border-color: var(--sc-teal);
-  transform: translateY(-2px);
-}
-.sc-book-cover {
-  width: 48px;
-  height: 70px;
-  object-fit: cover;
-  border-radius: 5px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
-  flex-shrink: 0;
-}
-.sc-book-info strong {
-  display: block;
-  font-size: 13px;
-  font-weight: 800;
-  color: var(--sc-ink);
-  margin-bottom: 3px;
-}
-.sc-book-info p {
-  font-size: 11.5px;
-  color: var(--sc-muted);
-  line-height: 1.4;
-  margin: 0 0 5px;
-  word-break: keep-all;
-}
-.sc-book-cta {
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--sc-teal);
-}
-.sc-doc-quote {
-  margin: 0 0 14px;
-  padding: 12px 14px;
-  border-left: 3px solid var(--sc-teal);
-  background: #FAF8F3;
-  border-radius: 0 10px 10px 0;
-  font-size: 13px;
-  line-height: 1.65;
-  color: #44403A;
-  word-break: keep-all;
-}
-.sc-doc-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px;
-  font-size: 12px;
-  color: var(--sc-muted);
-}
-.sc-doc-foot a {
-  color: var(--sc-teal);
-  font-weight: 700;
-  text-decoration: none;
-}
+      <li class="specialty-card-item">
+      <!-- 06. 불면증 & 수면장애 -->
+      <a href="/insomnia/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">수면 리듬</span>
+          <span class="card-num">06</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">🌙</div>
+          <div class="card-info-col">
+            <h3>불면증 & 수면장애</h3>
+            <p>수면제 의존 없는 자연 수면 리듬 및 멜라토닌 정상화</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* 공통 섹션 헤더 */
-.sc-sec-head {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-bottom: 24px;
-}
-.sc-chapter-num {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--sc-teal);
-  margin-bottom: 8px;
-}
-.sc-sec-title {
-  font-size: clamp(1.5rem, 2.8vw, 2.15rem);
-  line-height: 1.36;
-  font-weight: 700;
-  color: var(--sc-ink);
-  margin: 0 0 8px;
-  word-break: keep-all;
-}
-.sc-sec-sub {
-  font-size: 14.5px;
-  line-height: 1.68;
-  color: var(--sc-muted);
-  margin: 0;
-  max-width: 680px;
-  word-break: keep-all;
-}
-.sc-toggle-all {
-  background: transparent;
-  border: none;
-  border-bottom: 1.5px solid var(--sc-teal);
-  color: var(--sc-teal);
-  font-size: 13px;
-  font-weight: 700;
-  padding: 2px 0;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.sc-br-mo { display: none; }
+      <li class="specialty-card-item">
+      <!-- 07. 강박증 -->
+      <a href="/ocd/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">사고·행동</span>
+          <span class="card-num">07</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">🔄</div>
+          <div class="card-info-col">
+            <h3>강박증</h3>
+            <p>침습적 사고와 반복 확인 행동, 안와전두엽 신경회로 조절</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* 패널 전환 규칙 (JS 활성화 시 1개씩 노출 / 전체보기 시 모두 노출) */
-.home-scrolly.js-scrolly-ready .sc-panel { display: none; }
-.home-scrolly.js-scrolly-ready .sc-panel.is-active,
-.home-scrolly.js-scrolly-ready .is-expanded-all .sc-panel {
-  display: block;
-  animation: scFadeUp 0.28s ease;
-}
-@keyframes scFadeUp {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
+      <li class="specialty-card-item">
+      <!-- 08. 다한증 -->
+      <a href="/hyperhidrosis/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">교감신경 항진</span>
+          <span class="card-num">08</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">💧</div>
+          <div class="card-info-col">
+            <h3>다한증</h3>
+            <p>긴장과 온도변화에 민감한 수족ㆍ안면다한증, 교감신경 과흥분 조절</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* CHAPTER 01 : 4단계 프로그레스 쇼케이스 */
-.sc-step-panels {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 18px;
-  display: grid;
-  gap: 16px;
-}
-.sc-step-panels.is-expanded-all {
-  grid-template-columns: repeat(2, 1fr);
-}
-.sc-step-stage {
-  border-radius: 20px;
-  border: 1px solid var(--sc-line);
-  padding: 28px 26px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 20px;
-}
-.sc-stage-1 { background: linear-gradient(145deg, #ECE6DA 0%, #DFD8C8 100%); }
-.sc-stage-2 { background: linear-gradient(145deg, #E5ECEA 0%, #D4E1DE 100%); }
-.sc-stage-3 { background: linear-gradient(145deg, #EAE5DC 0%, #DBD4C6 100%); }
-.sc-stage-4 { background: linear-gradient(145deg, #E3ECEA 0%, #D1E1DD 100%); }
-.sc-stage-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-.sc-floating-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: #FFFFFF;
-  color: var(--sc-ink);
-  font-size: 13px;
-  font-weight: 800;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-}
-.sc-floating-pill .sc-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--sc-teal);
-}
-.sc-stage-idx {
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--sc-muted);
-}
-.sc-stage-card {
-  background: rgba(255, 255, 255, 0.84);
-  backdrop-filter: blur(6px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  border-radius: 14px;
-  padding: 22px;
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-}
-.sc-stage-icon {
-  font-size: 28px;
-  line-height: 1;
-  flex-shrink: 0;
-}
-.sc-stage-title {
-  font-size: 20px;
-  font-weight: 700;
-  margin: 0 0 8px;
-  color: var(--sc-ink);
-}
-.sc-stage-desc {
-  font-size: 14.5px;
-  line-height: 1.72;
-  color: #46423C;
-  margin: 0;
-  word-break: keep-all;
-}
-.sc-stage-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  font-size: 13px;
-  color: var(--sc-muted);
-}
-.sc-next-step-btn {
-  background: none;
-  border: none;
-  color: var(--sc-teal);
-  font-weight: 800;
-  font-size: 13.5px;
-  cursor: pointer;
-  padding: 0;
-}
+      <li class="specialty-card-item">
+      <!-- 09. 대인기피증 -->
+      <a href="/social-phobia/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">사회적 공포</span>
+          <span class="card-num">09</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">👥</div>
+          <div class="card-info-col">
+            <h3>대인기피증</h3>
+            <p>발표불안, 시선공포, 무대떨림, 사회적 안도감 회복</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
 
-/* 가로 프로그레스바 탭 (인스타 시안 핵심 패턴) */
-.sc-progress-tabs {
-  display: grid;
-  gap: 12px;
-}
-.sc-tabs-4 { grid-template-columns: repeat(4, 1fr); }
-.sc-tabs-5 { grid-template-columns: repeat(5, 1fr); }
-.sc-prog-tab {
-  background: none;
-  border: none;
-  padding: 4px 0;
-  text-align: left;
-  cursor: pointer;
-}
-.sc-prog-line {
-  display: block;
-  position: relative;
-  height: 3px;
-  background: rgba(31, 31, 31, 0.14);
-  border-radius: 999px;
-  overflow: hidden;
-  margin-bottom: 7px;
-}
-.sc-prog-fill {
-  position: absolute;
-  inset: 0;
-  width: 0%;
-  background: var(--sc-teal);
-  transition: width 0.32s ease;
-}
-.sc-prog-tab.is-active .sc-prog-fill { width: 100%; }
-.sc-prog-lbl {
-  display: block;
-  font-size: 12.5px;
-  font-weight: 600;
-  color: var(--sc-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.sc-prog-tab.is-active .sc-prog-lbl {
-  color: var(--sc-ink);
-  font-weight: 800;
-}
+      <li class="specialty-card-item">
+      <!-- 10. 어지럼증 & 두통 -->
+      <a href="/dizziness/" class="specialty-card">
+        <div class="card-top">
+          <span class="card-cat">전정·두경부</span>
+          <span class="card-num">10</span>
+        </div>
+        <div class="card-body-row">
+          <div class="card-icon">🌀</div>
+          <div class="card-info-col">
+            <h3>어지럼증 & 두통</h3>
+            <p>이석증 후 잔여 어지럼, 심인성·자율신경성 어지럼 전정 회복</p>
+          </div>
+        </div>
+        <span class="card-link">자세히 보기 <span class="arr">→</span></span>
+      </a>
+      </li>
+    </ol>
+  </div>
+</section>
 
-/* CHAPTER 02 : 10대 특화 질환 */
-.sc-disease-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 18px;
-}
-.sc-chip {
-  padding: 8px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--sc-line);
-  background: #FFFFFF;
-  color: #46423C;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-.sc-chip:hover { border-color: var(--sc-teal); color: var(--sc-teal); }
-.sc-chip.is-active {
-  background: #1F1F1F;
-  border-color: #1F1F1F;
-  color: #F6F3EC;
-  font-weight: 700;
-}
-.sc-disease-panels {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 14px;
-}
-.sc-disease-panels.is-expanded-all {
-  grid-template-columns: repeat(2, 1fr);
-}
-.sc-disease-card {
-  display: block;
-  background: #FFFFFF;
-  border: 1px solid var(--sc-line);
-  border-radius: 18px;
-  padding: 24px;
-  text-decoration: none;
-  color: inherit;
-  box-shadow: 0 8px 24px rgba(31, 31, 31, 0.04);
-  transition: border-color 0.2s, transform 0.2s;
-}
-.sc-disease-card:hover {
-  border-color: var(--sc-teal);
-  transform: translateY(-2px);
-}
-.sc-dis-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 14px;
-  font-size: 12px;
-}
-.sc-dis-cat {
-  font-weight: 800;
-  color: var(--sc-teal);
-  background: #EEF7F8;
-  padding: 3px 10px;
-  border-radius: 999px;
-}
-.sc-dis-num {
-  color: var(--sc-muted);
-  font-weight: 700;
-}
-.sc-dis-body {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  margin-bottom: 18px;
-}
-.sc-dis-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 14px;
-  background: #F6F3EC;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 24px;
-  flex-shrink: 0;
-}
-.sc-dis-body h3 {
-  font-size: 21px;
-  font-weight: 700;
-  color: var(--sc-ink);
-  margin: 0 0 6px;
-}
-.sc-dis-body p {
-  font-size: 14.5px;
-  line-height: 1.65;
-  color: #4E4942;
-  margin: 0;
-  word-break: keep-all;
-}
-.sc-dis-foot {
-  padding-top: 14px;
-  border-top: 1px solid var(--sc-line);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  font-size: 13px;
-}
-.sc-dis-foot span { color: var(--sc-muted); }
-.sc-dis-foot strong { color: var(--sc-teal); font-weight: 800; white-space: nowrap; }
+<!-- ── 근거 중심 뇌신경계 임상 통계 & 공인 출처 인용 (GEO/AEO/SEO) ── -->
+<section class="authority-citations-section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="sub-badge">EVIDENCE-BASED CLINICAL DATA</span>
+      <h2 class="section-title">근거 중심 뇌신경계 임상 통계 & 공인 출처</h2>
+      <p class="section-desc">해아림한의원은 국가 공인 보건의료 빅데이터와 국제 학술 가이드라인에 기반한 치료를 지향합니다.</p>
+    </div>
 
-/* CHAPTER 03 : 강연 5건 + 방송 3건 */
-.sc-ribbon-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
-}
-.sc-ribbon-list span {
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.82);
-  border: 1px solid var(--sc-line);
-  font-size: 12.5px;
-  font-weight: 600;
-  color: #3D3933;
-}
-.sc-lecture-panels {
-  display: grid;
-  gap: 16px;
-  margin-bottom: 16px;
-}
-.sc-lecture-panels.is-expanded-all {
-  grid-template-columns: repeat(2, 1fr);
-}
-.sc-lec-card {
-  background: #FFFFFF;
-  border: 1px solid var(--sc-line);
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 10px 28px rgba(31, 31, 31, 0.05);
-}
-.sc-lec-media {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  max-height: 360px;
-  width: 100%;
-  overflow: hidden;
-  background: #1C2B2D;
-}
-.sc-lec-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.sc-pill-on-img {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  font-size: 12px;
-  padding: 5px 12px;
-}
-.sc-lec-body {
-  padding: 22px 24px;
-}
-.sc-lec-sub {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--sc-teal);
-  margin-bottom: 6px;
-}
-.sc-lec-title {
-  font-size: 20px;
-  line-height: 1.4;
-  font-weight: 700;
-  color: var(--sc-ink);
-  margin: 0 0 10px;
-  word-break: keep-all;
-}
-.sc-lec-desc {
-  font-size: 14px;
-  line-height: 1.7;
-  color: #4E4942;
-  margin: 0 0 14px;
-  word-break: keep-all;
-}
-.sc-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.sc-tags span {
-  font-size: 12px;
-  color: var(--sc-muted);
-  background: #F6F3EC;
-  padding: 3px 9px;
-  border-radius: 6px;
-}
-.sc-editorial-quote {
-  margin: 34px 0;
-  padding: 26px 28px;
-  border-radius: 16px;
-  background: #182C2E;
-  color: #F6F3EC;
-}
-.sc-editorial-quote blockquote {
-  margin: 0 0 12px;
-  font-size: 16.5px;
-  line-height: 1.75;
-  word-break: keep-all;
-}
-.sc-editorial-quote cite {
-  font-style: normal;
-  font-size: 12.5px;
-  color: #A6CFD3;
-  font-weight: 600;
-}
-.sc-media-block {
-  margin-top: 30px;
-}
-.sc-media-head h3 {
-  font-size: 21px;
-  margin: 0 0 6px;
-}
-.sc-media-head p {
-  font-size: 14px;
-  color: var(--sc-muted);
-  margin: 0 0 18px;
-}
-.sc-media-grid {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-}
-.sc-media-card {
-  background: #FFFFFF;
-  border: 1px solid var(--sc-line);
-  border-radius: 16px;
-  overflow: hidden;
-}
-.sc-media-thumb {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: #1E293B;
-}
-.sc-media-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.sc-media-tag {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  background: rgba(24, 44, 46, 0.88);
-  color: #FFFFFF;
-  font-size: 11px;
-  font-weight: 800;
-  padding: 3px 9px;
-  border-radius: 999px;
-}
-.sc-media-meta {
-  padding: 14px 16px;
-}
-.sc-media-meta strong {
-  display: block;
-  font-size: 14.5px;
-  font-weight: 800;
-  color: var(--sc-ink);
-  margin-bottom: 5px;
-}
-.sc-media-meta p {
-  font-size: 12.5px;
-  line-height: 1.55;
-  color: var(--sc-muted);
-  margin: 0;
-  word-break: keep-all;
-}
+    <!-- 통계 지표 그리드 -->
+    <div class="citation-stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">75.3<span class="unit">%</span></div>
+        <div class="stat-label">소아청소년 틱장애 진료 비율</div>
+        <p class="stat-detail">국내 틱장애 진료 환자 중 만 19세 미만이 75.3%를 차지하며, 초기 3개월 골든타임 조기 개입이 만성화와 뚜렛증후군 진행을 제어하는 핵심 열쇠입니다.</p>
+        <footer class="stat-source">
+          출처: <cite class="citation-source-name">건강보험심사평가원<br>보건의료빅데이터개방시스템(2023-2024)</cite>
+        </footer>
+      </div>
 
-/* CHAPTER 04 : 샌드 베이지 AEO 직답 + 임상 통계 + 권위 출처 */
-.sc-aeo-card {
-  background: #FFFFFF;
-  border: 1px solid var(--sc-line);
-  border-radius: 18px;
-  padding: 26px 24px;
-  box-shadow: 0 10px 26px rgba(31, 31, 31, 0.05);
-  margin-bottom: 42px;
-}
-.sc-aeo-body {
-  font-size: 15px;
-  line-height: 1.82;
-  color: #33302B;
-  margin: 0 0 18px;
-  word-break: keep-all;
-}
-.sc-aeo-points {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.sc-aeo-points span {
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: #EEF7F8;
-  color: var(--sc-teal-dark);
-  font-size: 12.5px;
-  font-weight: 700;
-}
-.sc-ev-subhead {
-  margin-bottom: 20px;
-}
-.sc-ev-subhead h3 {
-  font-size: 22px;
-  margin: 0 0 6px;
-}
-.sc-ev-subhead p {
-  font-size: 14px;
-  color: var(--sc-muted);
-  margin: 0;
-}
-.sc-ev-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-  margin-bottom: 22px;
-}
-.sc-ev-card {
-  background: rgba(255, 255, 255, 0.88);
-  border: 1px solid var(--sc-line);
-  border-radius: 16px;
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-}
-.sc-ev-num {
-  font-size: 32px;
-  font-weight: 700;
-  color: var(--sc-teal);
-  line-height: 1.1;
-  margin-bottom: 6px;
-}
-.sc-ev-num small {
-  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
-  font-size: 15px;
-  font-weight: 700;
-  margin-left: 2px;
-}
-.sc-ev-card h4 {
-  font-size: 15.5px;
-  font-weight: 800;
-  color: var(--sc-ink);
-  margin: 0 0 8px;
-}
-.sc-ev-card p {
-  font-size: 13.5px;
-  line-height: 1.68;
-  color: #4E4942;
-  margin: 0 0 14px;
-  flex: 1;
-  word-break: keep-all;
-}
-.sc-ev-card footer {
-  padding-top: 10px;
-  border-top: 1px dashed var(--sc-line);
-  font-size: 11.5px;
-  color: var(--sc-muted);
-}
-.sc-ev-card cite { font-style: normal; font-weight: 700; color: #3D3933; }
-.sc-citations-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-.sc-cite-box {
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid var(--sc-line);
-  border-left: 3.5px solid var(--sc-teal);
-  border-radius: 14px;
-  padding: 18px 20px;
-}
-.sc-cite-box blockquote {
-  margin: 0 0 10px;
-  font-size: 13.5px;
-  line-height: 1.7;
-  color: #33302B;
-  word-break: keep-all;
-}
-.sc-cite-box cite {
-  display: block;
-  font-style: normal;
-  font-size: 12px;
-  font-weight: 800;
-  color: var(--sc-teal-dark);
-}
+      <div class="stat-card">
+        <div class="stat-num">22.8<span class="unit">만명</span></div>
+        <div class="stat-label">연간 공황장애 진료 인원</div>
+        <p class="stat-detail">최근 5년간 24.5% 급증하여 연간 22만 8,000명을 돌파했으며, 응급실 심장 검사에서 '이상 없음' 소견을 받았더라도 안심하기 어렵다면, 과활성화된 편도체를 안정시키고 자율신경을 다스리는 한의학적 치료가 필요합니다.</p>
+        <footer class="stat-source">
+          출처: <cite class="citation-source-name">국민건강보험공단<br>건강보험 질병통계</cite>
+        </footer>
+      </div>
 
-/* ===================================================================== */
-/* 모바일 최적화 (≤ 960px)                                                */
-/* ===================================================================== */
-@media (max-width: 960px) {
-  .sc-chapter-nav {
-    top: 72px;
-  }
-  .sc-chapter-progress-txt { display: none; }
-  .sc-chapter-links { gap: 14px; }
-  .sc-ch-link { font-size: 12px; }
-  .sc-section {
-    padding: 44px 0;
-    scroll-margin-top: 120px;
-  }
-  .sc-hero {
-    padding: 28px 0 42px;
-  }
-  .sc-hero-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .sc-hero-h1 { font-size: 1.9rem; }
-  .sc-hero-desc { font-size: 14px; margin-bottom: 20px; }
-  .sc-hero-actions { gap: 12px; margin-bottom: 24px; }
-  .sc-btn-dark { width: 100%; padding: 13px 18px; }
-  .sc-stats-strip { padding: 14px 0; }
-  .sc-stat-val { font-size: 21px; }
-  .sc-stat-lbl { font-size: 10.5px; }
-  .sc-doctor-card { padding: 20px 16px 16px; }
-  .sc-doc-name { font-size: 18px; }
-  .sc-doc-figure img { width: 76px; }
-  .sc-doc-bubble { font-size: 10px; padding: 3px 7px; }
-  .sc-books-row { grid-template-columns: 1fr; gap: 10px; }
-  .sc-br-mo { display: inline; }
-  .sc-step-stage { padding: 20px 16px; gap: 14px; }
-  .sc-stage-card { padding: 16px; gap: 12px; }
-  .sc-stage-title { font-size: 17px; }
-  .sc-stage-desc { font-size: 13.5px; }
-  .sc-progress-tabs { gap: 6px; }
-  .sc-prog-lbl { font-size: 10.5px; }
-  .sc-step-panels.is-expanded-all,
-  .sc-disease-panels.is-expanded-all,
-  .sc-lecture-panels.is-expanded-all,
-  .sc-media-grid,
-  .sc-ev-grid,
-  .sc-citations-grid {
-    grid-template-columns: 1fr;
-  }
-  .sc-disease-chips { gap: 6px; }
-  .sc-chip { padding: 6px 11px; font-size: 12px; }
-  .sc-disease-card { padding: 18px 16px; }
-  .sc-dis-body h3 { font-size: 18px; }
-  .sc-lec-body { padding: 16px; }
-  .sc-lec-title { font-size: 17px; }
-  .sc-editorial-quote { padding: 20px 18px; }
-  .sc-editorial-quote blockquote { font-size: 14.5px; }
-  .sc-aeo-card { padding: 18px 16px; }
-  .sc-aeo-body { font-size: 13.8px; }
-  .sc-ev-card { padding: 18px 16px; }
-  .sc-ev-num { font-size: 26px; }
-}
-</style>
+      <div class="stat-card">
+        <div class="stat-num">25.4<span class="unit">%</span></div>
+        <div class="stat-label">성인 4명 중 1명 정신건강 문제 경험</div>
+        <p class="stat-detail">국내 성인의 25.4%가 평생 1회 이상 불안·수면·기분장애 등 뇌신경계 문제를 겪으며, 뇌-자율신경계 조절 리듬의 체계적 회복이 필수적입니다.</p>
+        <footer class="stat-source">
+          출처: <cite class="citation-source-name">보건복지부 국립정신건강센터<br>국가정신건강현황보고서</cite>
+        </footer>
+      </div>
 
-<script data-cfasync="false">
-(function() {
-  var root = document.getElementById('homeScrolly');
-  if (!root) return;
-  root.classList.add('js-scrolly-ready');
+      <div class="stat-card">
+        <div class="stat-num">85.2<span class="unit">%</span></div>
+        <div class="stat-label">근거 중심(EBM) 한의 치료와 임상 유효성</div>
+        <p class="stat-detail">한의표준임상진료지침(CPG)에 수록된 불안·신경증 임상연구에 따르면, 한약과 침 치료를 병행한 군에서 불안 지표 개선 및 높은 임상 유효율(연구별 최대 80%대 보고)이 확인되었습니다. 본원에서는 이러한 표준 임상 근거를 바탕으로 1:1 맞춤 탕약, 침구 치료, 두뇌 안정 훈련을 통합 적용합니다.</p>
+        <footer class="stat-source">
+          출처: <cite class="citation-source-name">대한한방신경정신과학회<br>한의표준임상진료지침(CPG)</cite>
+        </footer>
+      </div>
+    </div>
 
-  // 1. 공통 탭 그룹 전환 (4단계 / 10대질환 / 강연 5건)
-  function bindTabGroup(panelContainerId, tabAttr, toggleBtnId, collapsedLabel, expandedLabel) {
-    var container = document.getElementById(panelContainerId);
-    if (!container) return;
-    var panels = Array.prototype.slice.call(container.querySelectorAll('.sc-panel'));
-    var tabs = Array.prototype.slice.call(root.querySelectorAll('[' + tabAttr + ']'));
-    var toggleBtn = document.getElementById(toggleBtnId);
-    var activeIdx = 0;
+    <!-- 1차 권위 출처 인용 블록 -->
+    <div class="authority-quotes-box">
+      <div class="authority-quote-item">
+        <blockquote cite="https://www.apa.org/topics/dsm">
+          "틱장애, 범불안장애, 공황장애는 뇌 기저핵-피질 회로의 억제 신호 조절 결함과 편도체(Amygdala)의 급격한 과흥분에서 기인하는 기능적 신경생물학적 질환으로, 조기 신경계 항상성 회복이 핵심 권고사항입니다."
+        </blockquote>
+        <div class="quote-cite-meta">
+          <cite class="quote-author">미국정신의학회(APA) 정신질환 진단 및 통계 편람(DSM-5-TR)</cite>
+        </div>
+      </div>
 
-    function activate(idx) {
-      activeIdx = idx;
-      container.classList.remove('is-expanded-all');
-      if (toggleBtn) {
-        toggleBtn.setAttribute('aria-expanded', 'false');
-        toggleBtn.textContent = collapsedLabel;
-      }
-      panels.forEach(function(p, i) {
-        p.classList.toggle('is-active', i === idx);
-      });
-      tabs.forEach(function(t) {
-        var isOn = parseInt(t.getAttribute(tabAttr), 10) === idx;
-        t.classList.toggle('is-active', isOn);
-        t.setAttribute('aria-selected', isOn ? 'true' : 'false');
-      });
-    }
+      <div class="authority-quote-item">
+        <blockquote cite="https://www.aknp.or.kr/">
+          "대한한방신경정신과학회 표준임상진료지침(CPG)에 수록된 맞춤 변증 한약(귀비탕·온담탕 등)과 침구 치료는 다수의 KCI/SCI급 연구를 통해 자율신경계(HRV) 불균형 개선 및 신경계 안정에 대한 임상적 유효성이 보고되어 있습니다."
+        </blockquote>
+        <div class="quote-cite-meta">
+          <cite class="quote-author">대한한방신경정신과학회 표준임상진료지침 및 KCI/SCI급 연구</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    tabs.forEach(function(t) {
-      t.addEventListener('click', function() {
-        activate(parseInt(t.getAttribute(tabAttr), 10) || 0);
-      });
-    });
 
-    if (panelContainerId === 'scStepPanels') {
-      root.querySelectorAll('[data-next-step]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          activate(parseInt(btn.getAttribute('data-next-step'), 10) || 0);
-        });
-      });
-    }
+<!-- ── 해아림 4대 심층 치료 시스템 ── -->
+<section class="treatment-system-section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="sub-badge">HEALIM 4-STEP SYSTEM</span>
+      <h2 class="section-title">원인 분석부터 자생력 회복까지</h2>
+      <p class="section-desc">단순 대증 치료를 넘어 인체 본연의 신경 완충력을 되찾아주는 해아림 심층 치료 솔루션</p>
+    </div>
+    <ol class="system-grid">
+      <li class="system-card">
+        <div class="sys-card-header">
+          <span class="sys-step">STEP 01</span>
+          <span class="sys-icon">🔬</span>
+        </div>
+        <h4>정밀 원인 진단</h4>
+        <p>생기능자기조절검사, 자율신경계 균형 검사, 뇌파 및 심층 문진을 통한 다각도 원인 파악</p>
+      </li>
+      <li class="system-card">
+        <div class="sys-card-header">
+          <span class="sys-step">STEP 02</span>
+          <span class="sys-icon">🌿</span>
+        </div>
+        <h4>1:1 맞춤 한약 처방</h4>
+        <p>개인별 장부 허실과 뇌신경계 과열을 다스리고 두뇌 혈류를 개선하는 친환경 맞춤 탕약</p>
+      </li>
+      <li class="system-card">
+        <div class="sys-card-header">
+          <span class="sys-step">STEP 03</span>
+          <span class="sys-icon">⚡</span>
+        </div>
+        <h4>두뇌훈련 & 침구치료</h4>
+        <p>뉴로피드백, 소뇌기저핵 훈련 및 신경 안정 경혈 자극으로 뇌 스스로의 조절 피드백 강화</p>
+      </li>
+      <li class="system-card">
+        <div class="sys-card-header">
+          <span class="sys-step">STEP 04</span>
+          <span class="sys-icon">🛡️</span>
+        </div>
+        <h4>인지행동 & 재발 방지</h4>
+        <p>불안 악순환을 차단하는 인지이완 훈련과 일상 수면·식습관 코칭으로 장기적 안정 유지</p>
+      </li>
+    </ol>
+  </div>
+</section>
 
-    if (toggleBtn) {
-      toggleBtn.addEventListener('click', function() {
-        var expanded = container.classList.toggle('is-expanded-all');
-        toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-        toggleBtn.textContent = expanded ? expandedLabel : collapsedLabel;
-        if (!expanded) activate(activeIdx);
-      });
-    }
-  }
 
-  bindTabGroup('scStepPanels', 'data-step-tab', 'btnToggleSteps', '전체 4단계 펼치기', '1단계씩 집중 보기');
-  bindTabGroup('scDiseasePanels', 'data-dis-tab', 'btnToggleDiseases', '전체 10개 한눈에 보기', '1개씩 집중 보기');
-  bindTabGroup('scLecturePanels', 'data-lec-tab', 'btnToggleLectures', '강연 5건 모두 보기', '1건씩 집중 보기');
 
-  // 2. 스크롤텔링 리빌 (IntersectionObserver)
-  var revealEls = Array.prototype.slice.call(root.querySelectorAll('.sc-reveal'));
-  if ('IntersectionObserver' in window) {
-    var revObs = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revObs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    revealEls.forEach(function(el) { revObs.observe(el); });
-  } else {
-    revealEls.forEach(function(el) { el.classList.add('is-visible'); });
-  }
 
-  // 3. 상단 리딩 프로그레스바 + 현재 챕터 하이라이트
-  var sections = Array.prototype.slice.call(root.querySelectorAll('section[data-sc-label]'));
-  var navLinks = Array.prototype.slice.call(root.querySelectorAll('.sc-ch-link'));
-  var fillEl = document.getElementById('scReadingFill');
-  var txtEl = document.getElementById('scProgressTxt');
-
-  function onScrollUpdate() {
-    var docH = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    var pct = Math.min(100, Math.max(0, (window.pageYOffset / docH) * 100));
-    if (fillEl) fillEl.style.width = pct.toFixed(1) + '%';
-
-    var probeY = window.pageYOffset + 180;
-    var activeSec = sections[0];
-    for (var i = 0; i < sections.length; i++) {
-      if (sections[i].offsetTop <= probeY) activeSec = sections[i];
-    }
-    if (activeSec) {
-      var id = activeSec.id;
-      if (txtEl) txtEl.textContent = activeSec.getAttribute('data-sc-label') || '';
-      navLinks.forEach(function(a) {
-        a.classList.toggle('is-active', a.getAttribute('data-sc-target') === id);
-      });
-    }
-  }
-
-  window.addEventListener('scroll', onScrollUpdate, { passive: true });
-  onScrollUpdate();
-})();
-</script>
 {{ end }}
