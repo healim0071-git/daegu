@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091c2e"/>
+      <stop offset="55%" stop-color="#0e3447"/>
+      <stop offset="100%" stop-color="#1b5c6e"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#60d5e6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#60d5e6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <rect width="800" height="450" fill="url(#glow2)"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Subtle grid dots -->
+  <g fill="#a5e8f0" fill-opacity="0.16">
+    <circle cx="520" cy="64" r="2"/><circle cx="544" cy="64" r="2"/><circle cx="568" cy="64" r="2"/>
+    <circle cx="520" cy="88" r="2"/><circle cx="544" cy="88" r="2"/><circle cx="568" cy="88" r="2"/>
+  </g>
+
+  <!-- Top Pill Badge -->
+  <rect x="52" y="54" width="236" height="30" rx="15" fill="#17556b" fill-opacity="0.82" stroke="#7dd3fc" stroke-opacity="0.38"/>
+  <text x="170" y="74" text-anchor="middle" fill="#e0f2fe" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">HEALIM DAEGU COLUMN · 02</text>
+
+  <!-- Main Headline -->
+  <text x="52" y="156" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8">흔들린 뇌기능과 신경계,</text>
+  <text x="52" y="202" fill="#7dd3fc" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8">원인을 바로 아는 회복 가이드</text>
+
+  <!-- Subtext -->
+  <text x="52" y="248" fill="#cfe6f2" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="17" font-weight="500">정밀 뇌기능·자율신경 검사와 1:1 맞춤 한방 솔루션</text>
+
+  <!-- Right Emblem: Brain Network Nodes & Neural Sync -->
+  <g transform="translate(636, 206)">
+    <circle cx="0" cy="0" r="80" fill="#092133" fill-opacity="0.78" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="2"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#7dd3fc" stroke-opacity="0.16" stroke-width="1.5"/>
+    <!-- Neural connection lines -->
+    <g stroke="#7dd3fc" stroke-width="2" stroke-opacity="0.75">
+      <line x1="-30" y1="-18" x2="0" y2="-32"/>
+      <line x1="0" y1="-32" x2="32" y2="-14"/>
+      <line x1="-30" y1="-18" x2="-4" y2="4"/>
+      <line x1="32" y1="-14" x2="-4" y2="4"/>
+      <line x1="-4" y1="4" x2="-26" y2="26"/>
+      <line x1="-4" y1="4" x2="26" y2="24"/>
+      <line x1="-26" y1="26" x2="26" y2="24"/>
+    </g>
+    <circle cx="-30" cy="-18" r="5" fill="#7dd3fc"/>
+    <circle cx="0" cy="-32" r="5.5" fill="#fde68a"/>
+    <circle cx="32" cy="-14" r="5" fill="#7dd3fc"/>
+    <circle cx="-4" cy="4" r="7" fill="#ffffff"/>
+    <circle cx="-26" cy="26" r="4.5" fill="#7dd3fc"/>
+    <circle cx="26" cy="24" r="5" fill="#fde68a"/>
+  </g>
+
+  <!-- Footer Bar -->
+  <line x1="52" y1="362" x2="748" y2="362" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="52" y="395" fill="#e0f2fe" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" font-weight="700">해아림한의원 대구본점 신경정신 클리닉</text>
+  <rect x="612" y="376" width="136" height="28" rx="14" fill="#17556b" stroke="#7dd3fc" stroke-opacity="0.45"/>
+  <text x="680" y="395" text-anchor="middle" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="700">뇌기능 회복 칼럼</text>
+</svg>

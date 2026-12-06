@@ -838,4 +838,4 @@ window.toggleFaqAccordion = function(id) {
 </div>
 </div>
 
-<script defer data-cfasync="false" src="/js/board_faq.js?v=20261201_faq1"></script>
+<script defer data-cfasync="false" src="/js/board_faq.js?v=20261206_noimg"></script>

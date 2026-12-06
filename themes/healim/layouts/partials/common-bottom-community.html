@@ -391,23 +391,23 @@
         {{ $diseaseColumns = index site.Data.disease_columns (path.Base .RelPermalink) }}
       {{ end }}
       {{ if $diseaseColumns }}
-        {{/* 10개 질환 상세페이지: 해당 질환에 맞는 치료 칼럼 3개 표시 */}}
-        {{ range $diseaseColumns }}
-        <li class="bottom-item-card bottom-column-card" onclick="window.location.href='/columns/{{ .id }}/'">
+        {{/* 10개 질환 상세페이지: 해당 질환에 맞는 치료 칼럼 3개 표시 (공용 고정 썸네일 3종 적용) */}}
+        {{ range $idx, $col := $diseaseColumns }}
+        <li class="bottom-item-card bottom-column-card" onclick="window.location.href='/columns/{{ $col.id }}/'">
           <div class="bottom-column-body">
             <div class="bottom-column-top-meta">
-              <span class="bottom-card-category">{{ .category }}</span>
-              <span class="bottom-column-date">{{ .date }}</span>
+              <span class="bottom-card-category">{{ $col.category }}</span>
+              <span class="bottom-column-date">{{ $col.date }}</span>
             </div>
-            <h3 class="bottom-card-title"><a href="/columns/{{ .id }}/" style="color:inherit;text-decoration:none;">{{ .title }}</a></h3>
-            <p class="bottom-card-desc">{{ .desc }}</p>
+            <h3 class="bottom-card-title"><a href="/columns/{{ $col.id }}/" style="color:inherit;text-decoration:none;">{{ $col.title }}</a></h3>
+            <p class="bottom-card-desc">{{ $col.desc }}</p>
             <div class="bottom-card-footer">
-              <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">{{ .author | default "김대억 대표원장" }}</a>
-              <a href="/columns/{{ .id }}/" class="bottom-column-read-btn" style="text-decoration:none;">칼럼 읽기 &gt;</a>
+              <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">{{ $col.author | default "김대억 대표원장" }}</a>
+              <a href="/columns/{{ $col.id }}/" class="bottom-column-read-btn" style="text-decoration:none;">칼럼 읽기 &gt;</a>
             </div>
           </div>
           <div class="bottom-card-media bottom-column-media">
-            <img src="{{ .img }}" alt="{{ .imgAlt }}" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_tic.png';">
+            <img src="/images/columns/daegu_thumb_{{ add (mod $idx 3) 1 }}.svg" alt="{{ $col.title }}" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/columns/daegu_thumb_1.svg';">
           </div>
         </li>
 {{ end }}
@@ -428,7 +428,7 @@
           </div>
         </div>
         <div class="bottom-card-media bottom-column-media">
-          <img src="/images/columns/column_16_hormone.svg" alt="[포항 영덕 갱년기] 갱년기 자율신경 실조 진단과 뇌신경 활력 회복법" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_panic.png';">
+          <img src="/images/columns/daegu_thumb_1.svg" alt="[포항 영덕 갱년기] 갱년기 자율신경 실조 진단과 뇌신경 활력 회복법" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/columns/daegu_thumb_1.svg';">
         </div>
       </li>
 <!-- 칼럼 2 (#217) -->
@@ -446,7 +446,7 @@
           </div>
         </div>
         <div class="bottom-card-media bottom-column-media">
-          <img src="/images/columns/column_15_neurotransmitter.svg" alt="[대구 불면증] 40대 직장인 만성 불면증 치료사례" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_tic.png';">
+          <img src="/images/columns/daegu_thumb_2.svg" alt="[대구 불면증] 40대 직장인 만성 불면증 치료사례" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/columns/daegu_thumb_2.svg';">
         </div>
       </li>
 <!-- 칼럼 3 (#216) -->
@@ -464,7 +464,7 @@
           </div>
         </div>
         <div class="bottom-card-media bottom-column-media">
-          <img src="/images/columns/column_1_palpitation.svg" alt="[구미 공황장애] 40대 가장의 공황발작 치료 사례" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/books/book_panic.png';">
+          <img src="/images/columns/daegu_thumb_3.svg" alt="[구미 공황장애] 40대 가장의 공황발작 치료 사례" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='/images/columns/daegu_thumb_3.svg';">
         </div>
       </li>
 {{ end }}
