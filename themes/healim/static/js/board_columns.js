@@ -216,19 +216,43 @@ function renderColumnsList() {
   var startIdx = (columnsCurrentPage - 1) * columnsPerPage;
   var pageItems = filtered.slice(startIdx, startIdx + columnsPerPage);
 
+  var staticColumnIdMap = {};
+  if (Array.isArray(defaultColumnsData)) {
+    defaultColumnsData.forEach(function(dItem) {
+      if (dItem && dItem.id) staticColumnIdMap[String(dItem.id)] = true;
+    });
+  }
+  window._healimStaticColumnIdMap = staticColumnIdMap;
+
+  function hasStaticColumnPage(col) {
+    if (!col || !col.id || col.isLocalDraft || col.editedByAdmin) return false;
+    return !!staticColumnIdMap[String(col.id)];
+  }
+
   tbody.innerHTML = '';
   if (pageItems.length === 0) {
     tbody.innerHTML = '<tr><td colspan="7" style="text-align: center; padding: 40px; color: #94A3B8;">등록된 칼럼이 없습니다.</td></tr>';
   } else {
     pageItems.forEach(function(col, idx) {
       var displayNum = total - (startIdx + idx);
+      var isStaticPage = hasStaticColumnPage(col);
+      var colUrl = isStaticPage
+        ? ('/columns/' + encodeURIComponent(col.id) + '/')
+        : ('/columns/?id=' + encodeURIComponent(col.id));
       var tr = document.createElement('tr');
       tr.style.borderBottom = '1px solid #F1F5F9';
       tr.style.cursor = 'pointer';
       tr.style.transition = 'background 0.15s';
       tr.onmouseover = function() { this.style.background = '#F8FAFB'; };
       tr.onmouseout = function() { this.style.background = '#FFFFFF'; };
-      tr.onclick = function(e) { if (e.target.closest("a, button")) return; if (col.isLocalDraft) { openColumnModal(col.id); } else { window.location.href = "/columns/" + encodeURIComponent(col.id) + "/"; } };
+      tr.onclick = function(e) {
+        if (e.target.closest('a, button')) return;
+        if (isStaticPage) {
+          window.location.href = colUrl;
+        } else {
+          openColumnModal(col.id);
+        }
+      };
 
       var safeId = String(col.id || '').replace(/'/g, "\\'");
       var actionHtml = isSuper
@@ -241,7 +265,7 @@ function renderColumnsList() {
       tr.innerHTML = 
         '<td style="padding: 14px 12px; text-align: center; color: #64748B; font-size: 13px;">' + displayNum + '</td>' +
         '<td style="padding: 14px 12px; text-align: center;"><span style="display: inline-block; padding: 3px 8px; background: #E6F6F8; color: #008194; font-size: 12px; font-weight: 700; border-radius: 4px;">' + (col.category || '칼럼') + '</span></td>' +
-        '<td style="padding: 14px 16px;"><a href="/columns/' + encodeURIComponent(col.id) + '/" ' + (col.isLocalDraft ? ('onclick="event.preventDefault(); openColumnModal(\'' + safeId + '\');" ') : '') + 'style="color: #0F172A; font-weight: 700; text-decoration: none; font-size: 14.5px; line-height: 1.45; display: block;">' + (col.title || '') + '</a></td>' +
+        '<td style="padding: 14px 16px;"><a href="' + colUrl + '" ' + (!isStaticPage ? ('onclick="event.preventDefault(); openColumnModal(\'' + safeId + '\');" ') : '') + 'style="color: #0F172A; font-weight: 700; text-decoration: none; font-size: 14.5px; line-height: 1.45; display: block;">' + (col.title || '') + '</a></td>' +
         '<td class="col-hide-mobile" style="padding: 14px 12px; text-align: center; color: #475569; font-size: 13px;"><a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">' + ((col.author && col.author !== '해아림한의원') ? col.author : '김대억 대표원장') + '</a></td>' +
         '<td class="col-hide-mobile" style="padding: 14px 12px; text-align: center; color: #94A3B8; font-size: 12.5px;">' + (col.date || '') + '</td>' +
         '<td class="col-hide-mobile" style="padding: 14px 12px; text-align: center; color: #94A3B8; font-size: 12.5px;">' + (col.views || 0) + '</td>' +

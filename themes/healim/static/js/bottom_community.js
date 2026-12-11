@@ -358,8 +358,19 @@
     var topItems = list.slice(0, 3);
     var html = '';
 
+    function hasStaticBottomColumnPage(item) {
+      if (!item || !item.id || item.isLocalDraft || item.editedByAdmin) return false;
+      var sid = String(item.id);
+      if (window._healimStaticColumnIdMap) {
+        return !!window._healimStaticColumnIdMap[sid];
+      }
+      if (/^col-(auto-sched|auto-manual|custom|\d)/.test(sid)) return false;
+      return /^col-(auto|hist)-[a-z]+-\d+$/.test(sid);
+    }
+
     topItems.forEach(function(item, idx) {
       var idStr = String(item.id || '');
+      var safeId = idStr.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
       var imgSrc = getColumnImage(item, idx);
       var category = escapeHtml(item.category || '치료칼럼');
       var title = escapeHtml(item.title || '');
@@ -367,18 +378,28 @@
       var author = escapeHtml((item.author && item.author !== '해아림한의원') ? item.author : '김대억 대표원장');
       var date = escapeHtml(item.date || '2026.10.12');
 
-      var colHref = '/columns/' + encodeURIComponent(idStr) + '/';
-      html += '<li class="bottom-item-card bottom-column-card" onclick="window.location.href=\'' + colHref + '\'">';
+      var isStaticCol = hasStaticBottomColumnPage(item);
+      var colHref = isStaticCol
+        ? ('/columns/' + encodeURIComponent(idStr) + '/')
+        : ('/columns/?id=' + encodeURIComponent(idStr));
+      var cardOnclick = isStaticCol
+        ? ('window.location.href=\'' + colHref + '\'')
+        : ('openCommonBottomDetail(\'columns\', \'' + safeId + '\')');
+      var linkOnclick = isStaticCol
+        ? ''
+        : (' onclick="event.preventDefault(); event.stopPropagation(); openCommonBottomDetail(\'columns\', \'' + safeId + '\');"');
+
+      html += '<li class="bottom-item-card bottom-column-card" onclick="' + cardOnclick + '">';
       html += '  <div class="bottom-column-body">';
       html += '    <div class="bottom-column-top-meta">';
       html += '      <span class="bottom-card-category">' + category + '</span>';
       html += '      <span class="bottom-column-date">' + date + '</span>';
       html += '    </div>';
-      html += '    <h3 class="bottom-card-title"><a href="' + colHref + '" style="color:inherit;text-decoration:none;">' + title + '</a></h3>';
+      html += '    <h3 class="bottom-card-title"><a href="' + colHref + '"' + linkOnclick + ' style="color:inherit;text-decoration:none;">' + title + '</a></h3>';
       html += '    <p class="bottom-card-desc">' + desc + '</p>';
       html += '    <div class="bottom-card-footer">';
       html += '      <a href="/about/#doctor" rel="author" onclick="event.stopPropagation();" style="color: #008194; font-weight: 600; text-decoration: none;">' + author + '</a>';
-      html += '      <a href="' + colHref + '" class="bottom-column-read-btn" style="text-decoration:none;">칼럼 읽기 &gt;</a>';
+      html += '      <a href="' + colHref + '"' + linkOnclick + ' class="bottom-column-read-btn" style="text-decoration:none;">칼럼 읽기 &gt;</a>';
       html += '    </div>';
       html += '  </div>';
       html += '  <div class="bottom-card-media bottom-column-media">';

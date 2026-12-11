@@ -522,4 +522,4 @@ layout: single
 </div>
 </div>
 
-<script defer data-cfasync="false" src="/js/board_columns.js?v=20261206_noimg"></script>
+<script defer data-cfasync="false" src="/js/board_columns.js?v=20261211_colfix"></script>
