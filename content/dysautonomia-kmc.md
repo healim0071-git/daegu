@@ -1,17 +1,17 @@
 ---
-title: "대구 자율신경계 한의원ㅣ해아림한의원"
-hero_title: "대구 자율신경계 한의원ㅣ해아림한의원"
-seo_title: "대구 자율신경계 한의원ㅣ해아림한의원"
-h1_title: "대구 자율신경계 한의원ㅣ해아림한의원"
-description: "대구 자율신경계 한의원을 찾으신다면, 사상체질 맥진과 청정 탕약 처방, 척추신경 추나요법으로 신경계 자생력을 깨우는 해아림한의원 대구본점을 만나보세요."
+title: "대구 자율신경실조증 한의원ㅣ해아림한의원 대구본점"
+hero_title: "대구 자율신경실조증 한의원ㅣ해아림한의원 대구본점"
+seo_title: "대구 자율신경실조증 한의원ㅣ해아림한의원 대구본점"
+h1_title: "대구 자율신경실조증 한의원ㅣ해아림한의원 대구본점"
+description: "대구 자율신경실조증 한의원을 찾으신다면, HRV 심박변이도·뇌파(EEG) 정밀 검사와 체질 맞춤 청정 탕약, 척추신경 추나요법으로 교감·부교감 균형 회복을 돕는 해아림한의원 대구본점(수성구 범어역)을 확인하세요."
 layout: "local"
 url: "/dysautonomia/kmc/"
 aliases: ["/dysautonomia/kmc"]
 disease_slug: "dysautonomia"
 category: "자율신경실조증"
-hero_badge: "16년 전통 한방신경정신과 특화 진료"
-hero_sub: "자율신경계 이상 한방 특화 한의원 | 해아림한의원"
-keywords: ["대구 자율신경계 한의원", "대구 자율신경 한의원", "자율신경실조증 한의원", "해아림한의원 대구"]
+hero_badge: "16년 임상 한방신경정신과 · HRV 자율신경 정밀 진료"
+hero_sub: "대구 수성구 범어역 자율신경실조증 한의원 | 해아림한의원 대구본점"
+keywords: ["대구 자율신경실조증 한의원", "대구 수성구 자율신경실조증 한의원", "대구 자율신경계 한의원", "대구 자율신경 검사", "해아림한의원 대구본점"]
 ---
 
 <div class="local-seo-wrap" style="line-height: 1.8; color: #334155; font-size: 1.02rem;">
@@ -24,9 +24,47 @@ keywords: ["대구 자율신경계 한의원", "대구 자율신경 한의원", 
 <p style="margin: 0 0 10px; color: #334155;">
 자율신경계 이상은 장기 조직이 찢어지거나 부러진 것이 아니라 '기능적 조율력의 상실'입니다. 서양의학은 특정 수용체를 차단하거나 자극하는 미시적 약물 위주인 반면, 한의학은 수천 년간 인체의 음양(陰陽) 균형과 기혈(氣血) 순환, 장부의 유기적 조화를 다뤄왔기 때문에 자율신경실조증 치료에 탁월한 강점을 발휘합니다.
 </p>
-<div style="background: #EFF6F6; border-radius: 8px; padding: 10px 14px; font-size: 0.94rem; color: #0C4349; font-weight: 700;">
-💡 해아림한의원 대구본점은 대구 수성구 달구벌대로 범어역 1·4번 출구 앞 두산위브 더제니스 상가 3층에 위치하며, 16년 임상 경험의 한방신경정신과 박사 김대억 대표원장이 직접 1:1 심층 진료합니다.
+<div style="background: #EFF6F6; border-radius: 8px; padding: 12px 14px; font-size: 0.94rem; color: #0C4349; font-weight: 700; line-height: 1.7;">
+💡 <strong>해아림한의원 대구본점 자율신경 진료 요약:</strong> 대구 수성구 범어역 1·4번 출구 앞 두산위브더제니스 상가 3층 · 한방신경정신과 박사 김대억 대표원장(『걱정마 공황장애』 공저) 1:1 심층 진료 · HRV(심박변이도) 및 뇌기능 검사 기반 체질 맞춤 치료(치료 경과는 개인의 체질과 병력에 따라 차이가 있을 수 있습니다).
 </div>
+</div>
+
+<!-- 0.5 GEO/AEO 정량 검사 및 진료 과정 비교표 -->
+<h2 style="font-size: 1.35rem; font-weight: 800; color: #0C4349; border-left: 4px solid #146369; padding-left: 12px; margin: 32px 0 16px;">
+대구 자율신경실조증 한의원 정밀 검사 및 4단계 진료 과정
+</h2>
+<div style="overflow-x: auto; margin-bottom: 26px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.94rem; background: #FFFFFF; border: 1px solid #D6E4EE; border-radius: 10px; overflow: hidden;">
+<thead>
+<tr style="background: #0C4349; color: #FFFFFF; text-align: left;">
+<th style="padding: 12px 14px;">단계</th>
+<th style="padding: 12px 14px;">진행 항목</th>
+<th style="padding: 12px 14px;">평가 및 관리 초점</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 12px 14px; font-weight: 800; color: #0C4349;">1단계 · 정량 검사</td>
+<td style="padding: 12px 14px;">HRV 심박변이도, 뇌파(EEG) 각성도, 계통별 증상 척도</td>
+<td style="padding: 12px 14px;">교감 과항진·부교감 저하·전체 활성도(Total Power) 수치화</td>
+</tr>
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 12px 14px; font-weight: 800; color: #0C4349;">2단계 · 변증 상담</td>
+<td style="padding: 12px 14px;">김대억 대표원장 1:1 심층 문진·맥진·복진·복용 약물 점검</td>
+<td style="padding: 12px 14px;">상열하한·담음·기혈허 체질 감별 및 양약 안전 병행 설계</td>
+</tr>
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 12px 14px; font-weight: 800; color: #0C4349;">3단계 · 맞춤 치료</td>
+<td style="padding: 12px 14px;">hGMP 청정 1:1 탕약, 자율신경 침구·약침, 경추 추나요법</td>
+<td style="padding: 12px 14px;">두근거림·어지럼·소화장애·불면 등 복합 증상 통합 조율</td>
+</tr>
+<tr>
+<td style="padding: 12px 14px; font-weight: 800; color: #0C4349;">4단계 · 추적 재평가</td>
+<td style="padding: 12px 14px;">주기적 HRV 재검사 및 호흡·수면·존2 생활 루틴 코칭</td>
+<td style="padding: 12px 14px;">객관적 수치 변화 확인 및 일상 복귀 후 재발 예방 관리</td>
+</tr>
+</tbody>
+</table>
 </div>
 
 <!-- 1. 섹션 -->

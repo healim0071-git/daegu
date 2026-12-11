@@ -6,7 +6,12 @@
       "@type": ["MedicalClinic", "LocalBusiness"],
       "@id": "{{ .Site.BaseURL }}#clinic",
       "name": "해아림한의원 대구본점",
-      "alternateName": "Healim Korean Medicine Clinic Daegu",
+      "alternateName": [
+        "해아림한의원",
+        "해아림한의원 대구점",
+        "해아림한의원 수성구 범어역 본점",
+        "Healim Korean Medicine Clinic Daegu"
+      ],
       "url": "{{ .Site.BaseURL }}",
       "logo": {
         "@type": "ImageObject",
@@ -22,6 +27,9 @@
         "https://naver.me/FDQX9ZIr",
         "https://blog.naver.com/healim0071",
         "https://healim.com",
+        "https://healim-insomnia.com",
+        "https://healim-autonomic.com",
+        "https://healim-panic.com",
         "https://www.youtube.com/@healim",
         "https://product.kyobobook.co.kr/detail/S000001851814",
         "https://product.kyobobook.co.kr/detail/S000212414668"
@@ -106,7 +114,7 @@
       "jobTitle": ["대표원장", "한방신경정신과 박사"],
       "worksFor": {"@id": "{{ .Site.BaseURL }}#clinic"},
       "description": "해아림한의원 대구본점 대표원장, 『토닥토닥 틱장애』, 『걱정마 공황장애』 저자",
-      "knowsAbout": ["틱장애", "ADHD", "공황장애", "불안장애", "자율신경실조증", "불면증", "강박증", "다한증", "사회공포증", "두통어지럼"],
+      "knowsAbout": ["불면증", "대구 불면증", "대구 수성구 불면증", "자율신경실조증", "대구 자율신경실조증", "공황장애", "불안장애", "어지럼증", "틱장애", "ADHD", "강박증", "다한증", "사회공포증"],
       "sameAs": [
         "https://product.kyobobook.co.kr/detail/S000001851814",
         "https://product.kyobobook.co.kr/detail/S000212414668",
@@ -122,6 +130,9 @@
       "publisher": {"@id": "{{ .Site.BaseURL }}#clinic"},
       "sameAs": [
         "https://healim.com",
+        "https://healim-insomnia.com",
+        "https://healim-autonomic.com",
+        "https://healim-panic.com",
         "https://blog.naver.com/healim0071"
       ]
     },
@@ -133,6 +144,8 @@
       "description": "{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}",
       "isPartOf": {"@id": "{{ .Site.BaseURL }}#website"},
       "about": {"@id": "{{ .Site.BaseURL }}#clinic"},
+      "author": {"@id": "{{ .Site.BaseURL }}#physician"},
+      "reviewedBy": {"@id": "{{ .Site.BaseURL }}#physician"},
       "breadcrumb": {"@id": "{{ .Permalink }}#breadcrumb"},
       "primaryImageOfPage": {
         "@type": "ImageObject",
