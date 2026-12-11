@@ -14,12 +14,28 @@
       <div style="font-size: 14px; color: #64748B; display: flex; gap: 16px; flex-wrap: wrap;">
         <span>✍️ <a href="/about/#doctor" rel="author" class="column-author-link" style="color: #008194; font-weight: 700; text-decoration: none;">{{ .Params.author | default "김대억 대표원장" }}</a></span>
         <span>📅 {{ .Date.Format "2006.01.02" }}</span>
-        <span>📍 대구 수성구 범어역 해아림한의원</span>
+        <span>📍 대구 수성구 범어역 해아림한의원 대구본점</span>
       </div>
     </header>
 
     <div class="column-content-area" style="font-size: 16px; line-height: 1.85; color: #334155;">
-      {{ .Content }}
+      {{- $paperBar := `<p class="author-papers" style="margin: 8px 0 0; font-size: 13px; color: #475569; line-height: 1.65;"><strong style="color: #0C4349;">학술 연구:</strong> <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">KCI 등재 논문(동의신경정신과학회지)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">RISS 뇌파 비교 분석 논문</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">RISS 한방신경정신과 논문</a></p><p style="margin: 8px 0 0; font-size: 12px; color: #64748B;">※ 본 칼럼은 의학 정보 제공 목적이며 진단과 치료 경과는 개인의 체질·병력에 따라 차이가 있을 수 있습니다.</p>` -}}
+      {{- if strings.Contains .Content "column-author-card" -}}
+        {{- $anchor := `<p style="margin: 10px 0 0;"><a href="/about/#doctor"` -}}
+        {{- if strings.Contains .Content $anchor -}}
+          {{- replace .Content $anchor (printf "%s%s" $paperBar $anchor) | safeHTML -}}
+        {{- else -}}
+          {{- .Content -}}
+        {{- end -}}
+      {{- else -}}
+        {{- .Content -}}
+        <aside class="column-author-card" aria-label="의학 집필 및 감수 의료진">
+          <div class="author-badge">의학 집필 · 감수</div>
+          <h3><a href="/about/#doctor" rel="author" style="color: #0C4349; text-decoration: none;">김대억 대표원장 (해아림한의원 대구본점 · 한방신경정신과 박사)</a></h3>
+          <p class="author-desc">대한한방신경정신과학회 정회원 · 16여 년 임상 · 『토닥토닥 틱장애』·『걱정마 공황장애』 공저</p>
+          {{- $paperBar | safeHTML -}}
+        </aside>
+      {{- end -}}
     </div>
 
     <style>

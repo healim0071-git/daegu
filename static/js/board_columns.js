@@ -356,6 +356,28 @@ function openColumnModal(id) {
     imgWrap.style.display = 'none';
   }
 
+  if (contentEl && contentEl.parentNode) {
+    var eeatBox = document.getElementById('modalColEeatCard');
+    if (!eeatBox) {
+      eeatBox = document.createElement('aside');
+      eeatBox.id = 'modalColEeatCard';
+      eeatBox.setAttribute('aria-label', '의학 집필 및 감수 의료진');
+      eeatBox.style.cssText = 'margin-top: 22px; padding: 15px 17px; background: #F8FAFB; border: 1px solid #D6E4EE; border-left: 4px solid #008194; border-radius: 10px; font-size: 12.5px; line-height: 1.65; color: #475569;';
+      eeatBox.innerHTML =
+        '<div style="font-weight: 800; color: #0C4349; margin-bottom: 4px;">' +
+          '의학 집필 · 감수 | <a href="/about/#doctor" rel="author" style="color: #008194; text-decoration: underline;">김대억 대표원장</a> (해아림한의원 대구본점 · 한방신경정신과 박사)' +
+        '</div>' +
+        '<div style="margin-bottom: 4px;">' +
+          '<strong style="color: #0C4349;">저서·논문:</strong> 『토닥토닥 틱장애』·『걱정마 공황장애』 공저 | ' +
+          '<a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">KCI 논문</a> · ' +
+          '<a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">RISS 뇌파 논문</a> · ' +
+          '<a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">RISS 학술 논문</a>' +
+        '</div>' +
+        '<div style="font-size: 11.5px; color: #64748B;">※ 본 칼럼은 의학 정보 제공 목적이며 진단과 치료 경과는 개인의 체질·병력에 따라 차이가 있을 수 있습니다.</div>';
+      contentEl.parentNode.insertBefore(eeatBox, contentEl.nextSibling);
+    }
+  }
+
   var btnDisease = document.getElementById('btnModalDiseaseLink');
   var txtDisease = document.getElementById('txtModalDiseaseLink');
   if (btnDisease && txtDisease) {
