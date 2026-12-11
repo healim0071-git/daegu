@@ -326,17 +326,17 @@ layout: "disease"
 
 <!-- 10. 김대억 원장 소개 및 차별화 -->
 <div class="cond-section">
-<h2 class="cond-h2">16년 임상 경험 『걱정마 공황장애』 저자 김대억 대표원장 진료</h2>
+<h2 class="cond-h2">16년 임상 경험 <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">『걱정마 공황장애』</a> 저자 김대억 대표원장 진료</h2>
 <div style="background: #FFFFFF; border: 1.5px solid #D6E4EE; border-radius: 14px; padding: 22px 24px; line-height: 1.8; color: #334155;">
 <p style="margin-top: 0; font-size: 1.02rem;">
 공황장애는 치료를 미룰수록 예기불안의 뿌리가 깊어지고 회피 장소가 늘어나 삶의 반경이 급격히 좁아집니다.
 </p>
 <p>
-해아림한의원 대구본점 김대억 대표원장은 <strong>한방신경정신과 박사로서 16년 이상 공황장애, 광장공포증, 불안장애, 자율신경실조증을 전문적으로 집중 연구 및 진료</strong>해왔으며, 단행본 <strong>『걱정마 공황장애』(불안장애 자율신경실조증 공황장애 지침서)</strong>를 저술하여 환자들에게 공황 극복의 길잡이를 제시해왔습니다.
+해아림한의원 대구본점 김대억 대표원장은 <strong>한방신경정신과 박사로서 16년 이상 공황장애, 광장공포증, 불안장애, 자율신경실조증을 전문적으로 집중 연구 및 진료</strong>해왔으며, 단행본 <strong><a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a>(불안장애 자율신경실조증 공황장애 지침서)</strong>를 저술하여 환자들에게 공황 극복의 길잡이를 제시해왔습니다.
 </p>
 <ul style="margin: 12px 0 0; padding-left: 20px; color: #146369; font-weight: 700; line-height: 1.8;">
 <li>한방신경정신과 박사 대표원장의 1:1 전담 심층 문진 및 진료</li>
-<li>단행본 『걱정마 공황장애』 저자의 검증된 임상 프로토콜 적용</li>
+<li>단행본 <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a> 저자의 검증된 임상 프로토콜 적용</li>
 <li>항불안제·신경안정제 복용 환자의 안전한 감량(테이퍼링) 협진 상담</li>
 <li>철저한 100% 사전예약제 및 개인 사생활 비밀 보장 시스템</li>
 </ul>

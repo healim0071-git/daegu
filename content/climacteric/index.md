@@ -319,7 +319,7 @@ hero_title: "16년 이상 갱년기·자율신경·불면·불안을<br>집중�
 </div>
 <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; font-size: 0.93rem; color: #334155;">
 <li style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">📚 한방신경정신과 박사 학위</li>
-<li style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">📖 『토닥토닥 틱장애』, 『불안장애 극복』 원장단 공저</li>
+<li style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">📖 <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『토닥토닥 틱장애』</a>, 『불안장애 극복』 원장단 공저</li>
 <li style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px;">🏥 전국 16개 네트워크 해아림한의원 대구본점 대표원장</li>
 </ul>
 </div>

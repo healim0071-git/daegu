@@ -301,7 +301,7 @@ hero_title: "16년 이상 대인기피증·사회공포증을<br>집중적으로
 사람 앞에만 서면 무너지는 마음의 상처를 따뜻하게 보듬고, 신체적 떨림과 불안을 1:1 맞춤 진료로 안전하게 치료합니다.
 </p>
 <div style="font-size: 0.92rem; color: #1e3a8a; font-weight: 500;">
-📚 전문 서적 저자: 『토닥토닥 틱장애』(틱장애 ADHD 지침서) · 『걱정마 공황장애』(불안장애 자율신경실조증 공황장애 지침서)
+📚 전문 서적 저자: <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『토닥토닥 틱장애』</a>(틱장애 ADHD 지침서) · <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a>(불안장애 자율신경실조증 공황장애 지침서)
 </div>
 </div>
 </div>

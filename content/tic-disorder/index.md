@@ -440,7 +440,7 @@ layout: "disease"
 <div style="background: #F8FAFB; border: 1px solid #D6E4EE; border-radius: 8px; padding: 14px;">
 <h4 style="font-size: 0.98rem; font-weight: 800; color: #146369; margin: 0 0 6px;">📖 단행본 저자의 1:1 직접 진료</h4>
 <p style="font-size: 0.9rem; color: #64748B; margin: 0; line-height: 1.6;">
-『토닥토닥 틱장애』, 『걱정마 공황장애』 단행본 저자이자 한방신경정신과 박사 김대억 대표원장이 첫 진단부터 경과 관리까지 직접 1:1 책임 진료합니다.
+<a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『토닥토닥 틱장애』</a>, <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a> 단행본 저자이자 한방신경정신과 박사 김대억 대표원장이 첫 진단부터 경과 관리까지 직접 1:1 책임 진료합니다.
 </p>
 </div>
 

@@ -298,7 +298,7 @@ layout: "disease"
 자율신경실조증은 치료 시기를 놓치면 공황장애, 만성 불면증, 우울증 등 만성 신경정신과 질환으로 악화될 위험이 큽니다.
 </p>
 <p>
-해아림한의원 대구본점 김대억 대표원장은 <strong>한방신경정신과 박사로서 16년 이상 자율신경실조증, 공황장애, 만성 어지럼증, 불면증을 전문적으로 연구하고 진료</strong>해왔으며, 단행본 <strong>『걱정마 공황장애』(불안장애 자율신경실조증 공황장애 지침서)</strong>를 비롯한 다수의 저술과 학술 임상을 통해 자율신경 질환 치료의 길을 제시해왔습니다.
+해아림한의원 대구본점 김대억 대표원장은 <strong>한방신경정신과 박사로서 16년 이상 자율신경실조증, 공황장애, 만성 어지럼증, 불면증을 전문적으로 연구하고 진료</strong>해왔으며, 단행본 <strong><a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a>(불안장애 자율신경실조증 공황장애 지침서)</strong>를 비롯한 다수의 저술과 학술 임상을 통해 자율신경 질환 치료의 길을 제시해왔습니다.
 </p>
 <ul style="margin: 12px 0 0; padding-left: 20px; color: #146369; font-weight: 700; line-height: 1.8;">
 <li>한방신경정신과 박사 대표원장의 1:1 전담 심층 문진 및 체질 진단</li>

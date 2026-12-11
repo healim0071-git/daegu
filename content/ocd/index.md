@@ -330,7 +330,7 @@ NICE(영국 국립보건임상연구원) 가이드라인에서도 강박증의 �
 환자가 겪는 강박사고의 고통과 수치심을 누구보다 깊이 이해하기에, 마음을 편안히 열고 이야기할 수 있는 따뜻한 1:1 맞춤 진료를 약속드립니다.
 </p>
 <div style="font-size: 0.92rem; color: #1e3a8a; font-weight: 500;">
-📚 전문 서적 저자: 『토닥토닥 틱장애』(틱장애 ADHD 지침서) · 『걱정마 공황장애』(불안장애 자율신경실조증 공황장애 지침서)
+📚 전문 서적 저자: <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『토닥토닥 틱장애』</a>(틱장애 ADHD 지침서) · <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a>(불안장애 자율신경실조증 공황장애 지침서)
 </div>
 </div>
 </div>

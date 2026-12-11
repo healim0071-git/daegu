@@ -271,7 +271,7 @@ hero_title: "16년 이상 긴장성 다한증·수족다한증을<br>집중적�
 수술 후유증에 대한 두려움 없이, 몸과 마음의 조화를 통해 뽀송하고 당당한 일상을 되찾아드리겠습니다.
 </p>
 <div style="font-size: 0.92rem; color: #1e3a8a; font-weight: 500;">
-📚 전문 서적 저자: 『토닥토닥 틱장애』(틱장애 ADHD 지침서) · 『걱정마 공황장애』(불안장애 자율신경실조증 공황장애 지침서)
+📚 전문 서적 저자: <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『토닥토닥 틱장애』</a>(틱장애 ADHD 지침서) · <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a>(불안장애 자율신경실조증 공황장애 지침서)
 </div>
 </div>
 </div>

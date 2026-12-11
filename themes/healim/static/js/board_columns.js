@@ -414,7 +414,7 @@ function openColumnModal(id) {
           '의학 집필 · 감수 | <a href="/about/#doctor" rel="author" style="color: #008194; text-decoration: underline;">김대억 대표원장</a> (해아림한의원 대구본점 · 한방신경정신과 박사)' +
         '</div>' +
         '<div style="margin-bottom: 4px;">' +
-          '<strong style="color: #0C4349;">저서·논문:</strong> 『토닥토닥 틱장애』·『걱정마 공황장애』 공저 | ' +
+          '<strong style="color: #0C4349;">저서·논문:</strong> <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『토닥토닥 틱장애』</a>·<a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">『걱정마 공황장애』</a> 공저 | ' +
           '<a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">KCI 논문</a> · ' +
           '<a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">RISS 뇌파 논문</a> · ' +
           '<a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" style="color: #008194; text-decoration: underline;">RISS 학술 논문</a>' +
