@@ -40,7 +40,7 @@ canonical_url: "https://healim-daegu.com/panic-disorder/"
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 28px;">
 <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-<h3 style="font-size: 1.08rem; font-weight: 800; color: #146369; margin: 0 0 8px;">① 한방신경정신과 전문의 박사의 심층 상담</h3>
+<h3 style="font-size: 1.08rem; font-weight: 800; color: #146369; margin: 0 0 8px;">① 한방신경정신과 박사(대구한의대, 2019)의 심층 상담</h3>
 <p style="margin: 0; font-size: 0.95rem; color: #475569;">
 『걱정마 공황장애』 저자인 <strong>김대억 대표원장(한방신경정신과 박사)</strong>이 16여 년간 축적된 뇌신경정신질환 임상 데이터를 바탕으로 환자의 무의식적 불안 요소까지 세밀하게 진료합니다.
 </p>

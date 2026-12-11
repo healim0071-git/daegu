@@ -230,7 +230,7 @@ layout: "disease"
 <div class="tic-grid-2col">
 <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px 16px;">
 <strong style="color: #0C4349;">1. 심박변이도(HRV) 자율신경 균형 검사</strong>
-<p style="margin: 4px 0 0; font-size: 0.9rem; color: #64748B;">교감/부교감 신경의 활성도, 밸런스 비율, 스트레스 저항도 및 혈관 탄성도 정량화</p>
+<p style="margin: 4px 0 0; font-size: 0.9rem; color: #64748B;">심박 간격 변화를 분석해 심장 자율신경 조절 특성을 간접·보조적으로 평가 (단독 확진 불가 · LF/HF 단독 비율 해석 지양)</p>
 </div>
 <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px 16px;">
 <strong style="color: #0C4349;">2. 뇌파(EEG) 및 뇌기능 활성도 검사</strong>
@@ -370,6 +370,37 @@ layout: "disease"
 </div>
 </div>
 
+<!-- 표준 자율신경 반사검사 vs 본원 보조평가 구분 (2026 국제 기준 반영) -->
+<div class="cond-section" style="background: #FFFFFF; border: 1.5px solid #D5E8EA; border-radius: 14px; padding: 22px 24px; margin-bottom: 28px;">
+<div style="font-size: 0.78rem; font-weight: 800; color: #146369; margin-bottom: 6px;">STANDARD VS AUXILIARY TESTING · 2026 AAS·AANEM &amp; HRV 기준 준수 지향</div>
+<h2 class="cond-h2" style="margin-top: 0;">표준 자율신경 기능검사(대학병원)와 한의원 보조검사의 명확한 구분</h2>
+<p style="font-size: 0.94rem; color: #475569; line-height: 1.75; margin: 0 0 14px;">해아림한의원 대구본점은 <strong>2026 미국자율신경학회(AAS)·AANEM 자율신경 기능검사 합의문</strong>과 <strong>2026 국제 HRV 가이드라인</strong>에 따라, 본원에서 시행하는 비침습 보조평가와 대학병원 표준 자율신경 반사검사의 역할을 명확히 구분합니다.</p>
+<div style="overflow-x: auto; margin-bottom: 14px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; border: 1px solid #D5E8EA;">
+<thead>
+<tr style="background: #0C4349; color: #FFFFFF;">
+<th style="padding: 10px 12px; font-weight: 700;">구분</th>
+<th style="padding: 10px 12px; font-weight: 700;">시행 항목 및 목적</th>
+<th style="padding: 10px 12px; font-weight: 700;">임상적 한계 및 협진 원칙</th>
+</tr>
+</thead>
+<tbody style="color: #334155;">
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 10px 12px; font-weight: 700; color: #0C4349;">본원 보조 기능평가<br>(대구본점 직접 시행)</td>
+<td style="padding: 10px 12px; line-height: 1.65;">COMPASS-31 문진, 10분 능동 기립 혈압·심박 체크, 5분 안정 HRV(RMSSD·HF·TP 중심), QEEG 보조 평가, 체열·체질 변증</td>
+<td style="padding: 10px 12px; line-height: 1.65;">HRV는 심장 자율신경 조절 특성을 간접 평가하는 보조 도구이며 단독으로 자율신경실조증을 확진하지 않습니다. LF/HF를 교감·부교감의 정확한 비율로 해석하지 않습니다.</td>
+</tr>
+<tr style="background: #F8FAFC;">
+<td style="padding: 10px 12px; font-weight: 700; color: #0C4349;">표준 자율신경 반사검사<br>(대학병원 신경과·순환기내과)</td>
+<td style="padding: 10px 12px; line-height: 1.65;">기립경사검사(Head-up Tilt Test), 발살바 수기, 심호흡 심박수 반응, 정량발한축삭반사검사(QSART)</td>
+<td style="padding: 10px 12px; line-height: 1.65;"><strong>반복 실신, 기립성 저혈압(수축기 ≥20 / 이완기 ≥10 mmHg 하락), POTS(기립 10분 내 심박 ≥30bpm 상승), 진행성 말초 자율신경병증 의심 시 대학병원 정밀검사를 우선 안내</strong>하고 협진합니다.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size: 0.84rem; color: #64748B; margin: 0;">상세 기준 및 원문: <a href="https://healim-autonomic.com/autonomic-diagnosis/" target="_blank" rel="noopener noreferrer" style="color: #146369; font-weight: 700; text-decoration: underline;">해아림 자율신경 클리닉 3대 국제 기준 안내 ↗</a></p>
+</div>
+
 <!-- 14. 자율신경실조증 자주 묻는 질문 FAQ (BEST 16선 아코디언) -->
 <div class="cond-section" id="dysautonomia-faq-best">
 <h2 class="cond-h2">자율신경실조증 자주 묻는 질문 FAQ BEST</h2>
@@ -451,7 +482,7 @@ A. <strong>자율신경실조증 관리의 핵심은 과열된 교감신경을 �
 <li><strong>하루 2~3회 '4-6 복식호흡' 실천</strong>: 코로 4초간 배가 부풀도록 들이마시고 입으로 6초간 길게 내쉬면 미주신경이 자극되어 빨라진 심박수와 가슴 답답함이 가라앉습니다.</li>
 <li><strong>취침 1~2시간 전 미온수 반신욕·족욕(38~40℃, 15~20분)</strong>: 하체를 따뜻하게 데워 상열하한을 완화하면 교감신경 긴장이 풀리고 숙면에 도움이 됩니다.</li>
 <li><strong>무리하지 않는 유산소 운동과 천천히 일어나기</strong>: 주 3~5회 30분 걷기·가벼운 스트레칭을 실천하되 야간 과격한 운동은 피하고, 일어설 때는 앉아서 잠시 호흡한 뒤 천천히 기립하세요.</li>
-<li><strong>목·어깨 이완 및 취침 전 디지털 디톡스</strong>: 거북목은 경추 자율신경절을 압박하므로 틈틈이 목·어깨를 풀어주고, 잠들기 1시간 전에는 스마트폰을 내려놓으세요.</li>
+<li><strong>목·어깨 이완 및 취침 전 디지털 디톡스</strong>: 거북목과 목·어깨 경직은 두경부 근막 긴장과 피로를 높이므로 틈틈이 목·어깨를 풀어주고, 잠들기 1시간 전에는 스마트폰을 내려놓으세요.</li>
 </ul>
 </div>
 </details>
@@ -488,7 +519,7 @@ A. 종합검진은 장기의 구조적 파괴, 염증, 궤양, 종양 등 '하�
 </div>
 </summary>
 <div style="padding-top: 12px; color: #475569; line-height: 1.75; font-size: 0.95rem;">
-A. 자율신경계는 오랜 기간 누적된 과로와 스트레스로 서서히 무너진 기능이므로, 보통 1~2개월간의 급성 교감신경 안정기를 거쳐 3~6개월간 부교감신경의 재생력과 항상성을 복원하는 치료를 진행하여 재발 없는 안정 상태를 만듭니다.
+A. 자율신경 증상은 유병 기간과 동반 질환에 따라 개인차가 크며, 보통 1~2개월간의 초기 안정기를 거쳐 2~4개월 이상 COMPASS-31과 기립·수면 경과를 재평가하며 안정적인 유지 관리를 돕습니다.
 </div>
 </details>
 

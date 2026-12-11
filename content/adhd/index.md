@@ -296,6 +296,16 @@ ADHD는 방치할수록 학년이 올라가며 학습 결손이 누적되고, �
 </div>
 
 <!-- 11. ADHD 자주 묻는 질문 FAQ (BEST 16선 아코디언) -->
+<!-- ADHD 진단 원칙 및 뇌파(QEEG)·HRV 보조 평가의 정확한 역할 구분 -->
+<div class="cond-section" style="background: #FFFFFF; border: 1.5px solid #D5E8EA; border-radius: 14px; padding: 22px 24px; margin-bottom: 28px;">
+<div style="font-size: 0.78rem; font-weight: 800; color: #146369; margin-bottom: 6px;">CLINICAL DIAGNOSTIC PRINCIPLE · ADHD 표준 진단과 보조 검사 구분</div>
+<h2 class="cond-h2" style="margin-top: 0;">ADHD 진단에서 임상 평가와 뇌파(QEEG)·HRV 검사의 역할 구분</h2>
+<p style="font-size: 0.94rem; color: #475569; line-height: 1.75; margin: 0 0 12px;">ADHD(주의력결핍 과잉행동장애)의 1차 표준 진단은 <strong>DSM-5 기준에 따른 발달력 청취, 가정·학교·직장 등 두 곳 이상의 환경에서의 기능 저하 확인, 부모·교사·본인 행동 평가 척도(ARS 등) 및 동반질환(틱·불안·수면·학습장애) 감별</strong>을 통해 임상적으로 이루어집니다.</p>
+<div style="background: #F8FAFC; border-left: 4px solid #146369; border-radius: 0 8px 8px 0; padding: 14px 16px; font-size: 0.9rem; color: #334155; line-height: 1.7;">
+<strong style="color: #0C4349;">뇌파(QEEG) · HRV 검사의 정확한 위치 (필수·확진 검사 아님):</strong> 정량 뇌파(QEEG)와 심박변이도(HRV) 검사는 <strong>ADHD를 진단하기 위한 필수 검사나 단독 확진 검사가 아닙니다.</strong> 두피 뇌파 특성과 자율신경 스트레스 반응은 수면·긴장·측정 환경에 따라 변동될 수 있으므로, 본원에서는 동반된 불안·수면 문제·각성 경향과 이완 훈련 반응성을 살피는 <strong>보조 참고 평가</strong>로만 활용하며, 약물치료(중추신경자극제 등)가 우선 필요한 중증 사례는 소아청소년정신과·정신건강의학과 협진을 함께 안내합니다.
+</div>
+</div>
+
 <div class="cond-section" id="adhd-faq-best">
 <h2 class="cond-h2">ADHD 자주 묻는 질문 FAQ BEST</h2>
 
@@ -475,7 +485,7 @@ A. 양약(메틸페니데이트 등)은 약효가 지속되는 동안 도파민 
 </div>
 </summary>
 <div style="padding-top: 12px; color: #475569; line-height: 1.75; font-size: 0.95rem;">
-A. 그렇지 않습니다. 전두엽의 발달은 청소년기까지 지속되므로, 두뇌 훈련과 맞춤 한방 치료를 통해 뇌신경계 조절력을 탄탄하게 다져주면 양약을 점진적으로 줄여가며 약물 없이도 건강하고 주도적인 학교생활을 영위할 수 있습니다.
+A. 전두엽의 발달은 청소년기까지 지속되므로 연령과 증상 변화에 따라 치료 계획을 주기적으로 재평가합니다. 다만 기존에 소아청소년정신과에서 처방받은 약물(메틸페니데이트 등)을 복용 중이라면 임의로 중단하지 말고, 반드시 처방 주치의와 협의하면서 행동 코칭·수면·생활 관리·맞춤 한방 진료를 안전하게 병행하는 것이 원칙입니다.
 </div>
 </details>
 

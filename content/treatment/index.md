@@ -308,9 +308,9 @@ description: "뇌기능 검사, 자율신경 스트레스 검사, 체질 감별�
 <h3 class="treatment-step-title">다각적 심층 검사</h3>
 </div>
 <ul class="treatment-step-list">
-<li><strong style="color: #0d3a42;">HRV (심박변이도) 검사:</strong> 교감신경과 부교감신경의 활성도 및 신체 스트레스 저항도 정밀 측정</li>
+<li><strong style="color: #0d3a42;">HRV (심박변이도) 보조 검사:</strong> 심장 박동 간격 변화를 분석해 심장 자율신경 조절 특성을 간접·보조적으로 평가 (단독 확진 불가 · LF/HF 단독 비율 해석 지양)</li>
 <li><strong style="color: #0d3a42;">수양명경락 검사:</strong> 12경락의 흐름과 장부 기능 상태 객관적 진단</li>
-<li><strong style="color: #0d3a42;">뇌기능 및 인지·주의집중도 검사:</strong> 전두엽 억제력 및 두뇌 정보처리 속도 측정</li>
+<li><strong style="color: #0d3a42;">정량 뇌파(QEEG) 및 심리·증상 척도:</strong> 두피 뇌파 특성을 보조 평가하고 질환별 표준 임상 척도(YGTSS·PDSS·ISI·COMPASS-31·ARS 등)로 종합 평가</li>
 </ul>
 </div>
 
@@ -335,7 +335,7 @@ description: "뇌기능 검사, 자율신경 스트레스 검사, 체질 감별�
 <ul class="treatment-step-list">
 <li><strong style="color: #0d3a42;">생기능자기조절훈련 (뉴로/바이오피드백):</strong> 뇌파 및 자율신경 조절력 훈련</li>
 <li><strong style="color: #0d3a42;">소뇌기저핵 &amp; 감각통합 훈련:</strong> 신체 움직임 제어력 회복</li>
-<li><strong style="color: #0d3a42;">경추 추나요법 &amp; 경혈 약침:</strong> 뇌간 혈류 순환 및 척추 신경 압박 해소</li>
+<li><strong style="color: #0d3a42;">경추 추나요법 &amp; 경혈 침구·약침:</strong> 목·어깨·후두하근 근막 긴장 완화 및 심신 이완 보조</li>
 </ul>
 </div>
 
@@ -343,12 +343,55 @@ description: "뇌기능 검사, 자율신경 스트레스 검사, 체질 감별�
 <div class="treatment-step-card">
 <div class="treatment-step-header">
 <span class="treatment-step-badge">STEP 04</span>
-<h3 class="treatment-step-title">재발 방지 &amp; 일상 생활 코칭</h3>
+<h3 class="treatment-step-title">재발 예방 교육 &amp; 일상 생활 코칭</h3>
 </div>
 <ul class="treatment-step-list">
-<li><strong style="color: #0d3a42;">항상성 유지 코칭:</strong> 치료 종료 후에도 안정적인 뇌 기능을 유지하기 위한 수면위생 및 식습관 가이드</li>
-<li><strong style="color: #0d3a42;">심리·스트레스 밀착 관리:</strong> 재발 요인을 선제 차단하는 감정 조절 및 라이프스타일 1:1 케어</li>
+<li><strong style="color: #0d3a42;">항상성 유지 코칭:</strong> 안정적인 회복 경과 유지를 위한 수면위생·호흡·기립·식습관 가이드</li>
+<li><strong style="color: #0d3a42;">심리·스트레스 밀착 관리:</strong> 악화 요인을 점검하고 스스로 대처하는 라이프스타일 1:1 케어</li>
 </ul>
 </div>
+</div>
+</div>
+
+<!-- 실제 진료 투명성 6대 핵심 안내 (GEO/AEO/E-E-A-T) -->
+<div class="cond-section" style="margin-top: 36px; background: #FFFFFF; border: 1.5px solid #D5E8EA; border-radius: 16px; padding: 26px 24px; box-shadow: 0 4px 16px rgba(12,67,73,0.04);">
+<div style="font-size: 0.78rem; font-weight: 800; color: #146369; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px;">TRANSPARENT CLINICAL PROCESS · 대구본점 실제 진료 안내</div>
+<h2 style="font-size: 1.35rem; font-weight: 800; color: #0C4349; margin: 0 0 10px;">처음 내원하시기 전 꼭 확인하시는 실제 진료 6대 핵심 Q&amp;A</h2>
+<p style="font-size: 0.94rem; color: #475569; line-height: 1.75; margin: 0 0 18px;">해아림한의원 대구본점은 불필요한 검사나 획일화된 패키지를 권하지 않으며, 초진 소요시간부터 결과 판독 주체, 치료 선택 기준, 경과 재평가 및 협진 조치까지 투명하게 공개합니다.</p>
+<div style="overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; border: 1px solid #D5E8EA;">
+<thead>
+<tr style="background: #0C4349; color: #FFFFFF;">
+<th style="padding: 12px 14px; font-weight: 700; width: 30%;">진료 핵심 질문</th>
+<th style="padding: 12px 14px; font-weight: 700;">해아림한의원 대구본점 실제 운영 기준</th>
+</tr>
+</thead>
+<tbody style="color: #334155;">
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 12px 14px; font-weight: 700; color: #0C4349;">1. 초진 문진·검사는 얼마나 걸리나요?</td>
+<td style="padding: 12px 14px; line-height: 1.68;">100% 사전 예약제로 운영하며, 표준 척도 작성(15분) · 비침습 보조 생체신호 검사(15~20분) · 대표원장 심층 문진 및 결과 판독 상담(20~30분) · 필요 시 1차 이완 시술까지 <strong>총 60~80분</strong> 내외가 소요됩니다.</td>
+</tr>
+<tr style="border-bottom: 1px solid #E2E8F0; background: #F8FAFC;">
+<td style="padding: 12px 14px; font-weight: 700; color: #0C4349;">2. 검사 결과는 누가 해석하나요?</td>
+<td style="padding: 12px 14px; line-height: 1.68;"><strong>김대억 대표원장(대구한의대학교 한방신경정신과 박사, 2019년 취득)</strong>이 직접 대면 문진, 기존 병원 검사 결과지, 표준 증상 척도 및 HRV·QEEG 보조 지표를 교차 판독해 설명합니다. 기계 출력값만으로 단독 진단하지 않습니다.</td>
+</tr>
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 12px 14px; font-weight: 700; color: #0C4349;">3. 4단계를 모두 받아야 하나요?</td>
+<td style="padding: 12px 14px; line-height: 1.68;"><strong>아니요.</strong> 환자의 질환, 중증도, 유병 기간, 통원 거리, 기존 양약 복용 여부에 따라 <strong>꼭 필요한 항목만 선별</strong>해 진행합니다. 경미한 소아 틱장애 등은 적극 치료 대신 생활 지도와 경과 관찰을 우선 안내하기도 합니다.</td>
+</tr>
+<tr style="border-bottom: 1px solid #E2E8F0; background: #F8FAFC;">
+<td style="padding: 12px 14px; font-weight: 700; color: #0C4349;">4. 두뇌·호흡 훈련은 몇 회, 몇 분씩 하나요?</td>
+<td style="padding: 12px 14px; line-height: 1.68;">HRV 공명 호흡 바이오피드백 및 뉴로피드백은 보통 <strong>주 1~2회, 회당 15~20분씩 4~8주</strong> 단위로 진행하며, 가정에서 하루 5~10분 스스로 실천할 수 있는 호흡·이완 루틴을 함께 지도합니다.</td>
+</tr>
+<tr style="border-bottom: 1px solid #E2E8F0;">
+<td style="padding: 12px 14px; font-weight: 700; color: #0C4349;">5. 치료 경과는 어떤 척도로 재평가하나요?</td>
+<td style="padding: 12px 14px; line-height: 1.68;">4~6주 간격으로 질환별 표준 척도 — <strong>틱장애(YGTSS) · 공황장애(PDSS·BAI) · 불면증(ISI·PSQI·수면일기) · 자율신경(COMPASS-31·기립 반응) · ADHD(ARS 등)</strong>와 HRV 보조 지표 변화를 함께 점검합니다.</td>
+</tr>
+<tr style="background: #F8FAFC;">
+<td style="padding: 12px 14px; font-weight: 700; color: #0C4349;">6. 호전이 없거나 증상이 악화되면 어떻게 하나요?</td>
+<td style="padding: 12px 14px; line-height: 1.68;">4~6주 중간 평가에서 기대한 반응이 미흡하거나 증상이 악화·변형되는 경우 ① 처방·훈련 강도를 즉시 재조정하고, ② <strong>부정맥·갑상선·수면무호흡증·중증 우울·반복 실신·신경계 기질 질환</strong> 등 추가 감별이 필요하면 대학병원 신경과·순환기내과·정신건강의학과 협진 및 의뢰를 우선 안내합니다. 기존 처방 양약은 절대 임의 중단하지 않습니다.</td>
+</tr>
+</tbody>
+</table>
 </div>
 </div>

@@ -20,7 +20,7 @@ layout: single
 
 
 
-<!-- 상단 검색/필터 & 칼럼 작성 버튼 -->
+<!-- 상단 검색/필터 -->
 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
   <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex: 1;">
     <select id="columnCategoryFilter" onchange="filterColumns()" style="padding: 9px 14px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 13.5px; outline: none; background: #FFF; color: #1E293B; font-weight: 600;">
@@ -43,14 +43,10 @@ layout: single
     </div>
   </div>
 
-  <div style="display: flex; align-items: center; gap: 8px;">
-    <button type="button" id="btnAdminWriteColumn" onclick="openColumnWriteModal()" style="display: none; padding: 9px 18px; background: #008194; color: #FFF; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer;">
-      ✍️ 칼럼 작성
-    </button>
-  </div>
+  <div id="colAdminWriteSlot" style="display: flex; align-items: center; gap: 8px;"></div>
 </div>
 
-<!-- 관리자 컨트롤 바 (최고관리자 로그인 시 동적 렌더링) -->
+
 <div id="autoColumnStatusBar" style="display: none; justify-content: space-between; align-items: center; margin-bottom: 20px; padding: 10px 16px; background: #F8FAFB; border: 1px solid #D5E8EA; border-radius: 10px; flex-wrap: wrap; gap: 10px;"></div>
 
 <!-- 칼럼 테이블 목록 그리드 (SSR 정적 렌더링으로 검색엔진 100% 인덱싱) -->
@@ -436,90 +432,8 @@ layout: single
 </div>
 </div>
 
-<!-- ============================================================== -->
-<!-- 최고관리자 제목설정 칼럼 발행 모달                         -->
-<!-- ============================================================== -->
-<div id="customTitlePublishModal" style="display: none; position: fixed; inset: 0; background: rgba(12, 67, 73, 0.7); z-index: 100000; align-items: center; justify-content: center; backdrop-filter: blur(4px); padding: 16px;">
-<div style="background: #FFFFFF; border-radius: 18px; width: 100%; max-width: 580px; box-shadow: 0 25px 50px rgba(0,0,0,0.25); border: 1px solid #CBD5E1; padding: 28px 24px;">
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; border-bottom: 1.5px solid #F1F5F9; padding-bottom: 12px;">
-    <div style="display: flex; align-items: center; gap: 8px;">
-      <span style="font-size: 20px;">✍️</span>
-      <h3 style="font-size: 17px; font-weight: 800; color: #0C4349; margin: 0;">치료칼럼 제목설정 즉시발행</h3>
-    </div>
-    <button type="button" onclick="closeCustomTitlePublishModal()" style="background: none; border: none; font-size: 24px; cursor: pointer; color: #94A3B8; line-height: 1;">&times;</button>
-  </div>
-  <div style="margin-bottom: 16px;">
-    <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">발행 질환 선택</label>
-    <select id="customPublishDisease" style="width: 100%; padding: 10px 12px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 14px; outline: none; background: #FFF; color: #1E293B; font-weight: 600;">
-      <option value="틱장애">틱장애 (소아/성인 틱, 뚜렛)</option>
-      <option value="공황장애">공황장애 (공황발작, 예기불안)</option>
-      <option value="불면증">불면증 (수면장애, 입면장애)</option>
-      <option value="자율신경실조증">자율신경실조증 (HRV 불균형, 신체화)</option>
-      <option value="어지럼증">어지럼증 (기립성/심인성)</option>
-      <option value="ADHD">ADHD (주의력결핍, 과잉행동)</option>
-      <option value="강박증">강박증 (침습적 사고, 강박행동)</option>
-      <option value="대인기피증">대인기피증 (사회공포증, 발표불안)</option>
-      <option value="불안장애">불안장애 (범불안장애, 만성긴장)</option>
-      <option value="다한증">다한증 (수족다한, 긴장성 발한)</option>
-      <option value="갱년기">갱년기 (안면홍조, 야간발한)</option>
-    </select>
-  </div>
-  <div style="margin-bottom: 18px;">
-    <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">발행할 칼럼 제목 입력</label>
-    <input type="text" id="customPublishTitle" placeholder="예: [대구 틱장애] 참으라고 다그치면 왜 더 심해질까요?" style="width: 100%; padding: 10px 12px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 14px; outline: none; box-sizing: border-box;" />
-  </div>
-  <div style="display: flex; justify-content: flex-end; gap: 8px;">
-    <button type="button" onclick="closeCustomTitlePublishModal()" style="padding: 10px 18px; background: #F1F5F9; color: #475569; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer;">취소</button>
-    <button type="button" onclick="executeCustomTitlePublish()" style="padding: 10px 22px; background: #146369; color: #FFF; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 2px 6px rgba(20,99,105,0.25);">즉시 발행 🚀</button>
-  </div>
-</div>
-</div>
+<div id="customTitlePublishModal" style="display: none;"></div>
+<div id="columnWriteModal" style="display: none;"></div>
 
-<!-- ============================================================== -->
-<!-- 최고관리자 칼럼 수동 작성/수정 모달                           -->
-<!-- ============================================================== -->
-<div id="columnWriteModal" style="display: none; position: fixed; inset: 0; background: rgba(12, 67, 73, 0.7); z-index: 100000; align-items: center; justify-content: center; backdrop-filter: blur(4px); padding: 16px;">
-<div style="background: #FFFFFF; border-radius: 18px; width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; box-shadow: 0 25px 50px rgba(0,0,0,0.25); border: 1px solid #CBD5E1; padding: 28px 24px;">
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; border-bottom: 1.5px solid #F1F5F9; padding-bottom: 12px;">
-    <h3 id="writeColModalTitle" style="font-size: 18px; font-weight: 800; color: #0C4349; margin: 0;">✍️ 치료칼럼 작성 (최고관리자)</h3>
-    <button type="button" onclick="closeColumnWriteModal()" style="background: none; border: none; font-size: 24px; cursor: pointer; color: #94A3B8; line-height: 1;">&times;</button>
-  </div>
-  <form id="columnWriteForm" onsubmit="handleSaveColumn(event)">
-    <input type="hidden" id="writeColId" value="" />
-    <div style="margin-bottom: 14px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">질환 분류</label>
-      <select id="writeColCategory" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px;">
-        <option value="틱장애">틱장애</option>
-        <option value="공황장애">공황장애</option>
-        <option value="불면증">불면증</option>
-        <option value="자율신경실조증">자율신경실조증</option>
-        <option value="어지럼증">어지럼증</option>
-        <option value="ADHD">ADHD</option>
-        <option value="강박증">강박증</option>
-        <option value="대인기피증">대인기피증</option>
-        <option value="불안장애">불안장애</option>
-        <option value="다한증">다한증</option>
-        <option value="갱년기">갱년기</option>
-      </select>
-    </div>
-    <div style="margin-bottom: 14px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">칼럼 제목</label>
-      <input type="text" id="writeColTitle" required placeholder="칼럼 제목을 입력하세요" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px;" />
-    </div>
-    <div style="margin-bottom: 14px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">요약문 (Summary)</label>
-      <input type="text" id="writeColSummary" placeholder="칼럼 요약문" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px;" />
-    </div>
-    <div style="margin-bottom: 20px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">칼럼 본문 내용</label>
-      <textarea id="writeColContent" required rows="10" placeholder="칼럼 본문 내용을 입력하세요" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px; line-height: 1.6;"></textarea>
-    </div>
-    <div style="display: flex; justify-content: flex-end; gap: 8px;">
-      <button type="button" onclick="closeColumnWriteModal()" style="padding: 10px 18px; background: #F1F5F9; color: #475569; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer;">취소</button>
-      <button type="submit" style="padding: 10px 22px; background: #146369; color: #FFFFFF; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer;">저장하기</button>
-    </div>
-  </form>
-</div>
-</div>
-
+<script defer data-cfasync="false" src="/js/healim_admin_modals.js?v=20261212"></script>
 <script defer data-cfasync="false" src="/js/board_columns.js?v=20261211_colfix"></script>

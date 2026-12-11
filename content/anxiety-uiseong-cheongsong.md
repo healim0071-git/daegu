@@ -115,7 +115,7 @@ canonical_url: "https://healim-daegu.com/anxiety-disorder/"
 <div style="margin-bottom: 16px;">
 <strong style="color: #0C4349; font-size: 1.02rem;">Q1. 신경안정제를 수년째 복용 중인데도 가슴이 계속 떨립니다. 한방으로 나아질 수 있나요?</strong>
 <p style="margin: 6px 0 0; font-size: 0.95rem; color: #475569;">
-신경안정제는 증상을 일시적으로 억제할 뿐 허약해진 기혈과 편도체의 과민 경보를 근본적으로 고치지 못합니다. 해아림에서는 심장과 담의 기운을 보강하고 뇌 자율신경의 균형을 복원하므로 오랜 기간 안정제를 복용해 온 분들도 근본적인 안정을 되찾으실 수 있습니다.
+신경안정제 등 표준 약물치료는 급성기 불안 완화에 중요한 역할을 합니다. 본원에서는 기존 처방 약물을 임의로 중단하지 않는 원칙 하에 체질 변증과 이완 치료를 병행하며, 필요 시 처방 의료진과 협의해 조절하도록 안내합니다. 해아림에서는 심장과 담의 기운을 보강하고 뇌 자율신경의 균형을 복원하므로 오랜 기간 안정제를 복용해 온 분들도 근본적인 안정을 되찾으실 수 있습니다.
 </p>
 </div>
 <div style="margin-bottom: 16px; border-top: 1px dashed #CBD5E1; padding-top: 14px;">

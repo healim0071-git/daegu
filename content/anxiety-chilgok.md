@@ -42,7 +42,7 @@ canonical_url: "https://healim-daegu.com/anxiety-disorder/"
 <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
 <div style="font-size: 1.08rem; font-weight: 800; color: #146369; margin-bottom: 8px;">① 한방신경정신과 박사의 1:1 두뇌 정밀 진단</div>
 <p style="margin: 0; font-size: 0.95rem; color: #475569;">
-16년 이상 불안장애, 공황, 신경증을 중점 진료해 온 <strong>김대억 대표원장(단행본 2권 저자)</strong>이 HRV 자율신경 검사와 뇌파 스트레스 분석을 바탕으로 편도체 과열도와 신경계 피로도를 정밀하게 평가합니다.
+16년 이상 불안장애, 공황, 신경증을 중점 진료해 온 <strong>김대억 대표원장(단행본 2권 저자)</strong>이 HRV 자율신경 검사와 뇌파 스트레스 분석을 바탕으로 자율신경 조절 특성과 뇌파 각성 경향을 보조적으로 평가합니다.
 </p>
 </div>
 

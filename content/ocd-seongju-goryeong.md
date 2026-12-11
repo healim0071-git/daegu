@@ -40,7 +40,7 @@ canonical_url: "https://healim-daegu.com/ocd/"
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 28px;">
 <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-<div style="font-size: 1.08rem; font-weight: 800; color: #146369; margin-bottom: 8px;">① 한방신경정신과 전문의 박사의 심층 상담</div>
+<div style="font-size: 1.08rem; font-weight: 800; color: #146369; margin-bottom: 8px;">① 한방신경정신과 박사(대구한의대, 2019)의 심층 상담</div>
 <p style="margin: 0; font-size: 0.95rem; color: #475569;">
 16년 이상 뇌신경질환을 치료해 온 <strong>김대억 대표원장(단행본 2권 저자)</strong>이 환자의 무의식적 불안과 강박적 사고 루프를 1:1로 정밀하게 분석합니다.
 </p>

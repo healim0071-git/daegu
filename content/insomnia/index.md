@@ -298,6 +298,21 @@ hero_title: "16년 이상 불면증·수면장애·불안을<br>집중적으로 
 </div>
 
 <!-- 11. 불면증 자주 묻는 질문 FAQ (BEST 20선 아코디언) -->
+<!-- 대구본점 실제 CBT-I 운영 프로토콜 공개 (AASM 2021 · 한국 성인 불면증 지침 준수 지향) -->
+<div class="cond-section" style="background: #FFFFFF; border: 1.5px solid #D5E8EA; border-radius: 14px; padding: 22px 24px; margin-bottom: 28px;">
+<div style="font-size: 0.78rem; font-weight: 800; color: #146369; margin-bottom: 6px;">STRUCTURED CBT-I PROTOCOL · AASM (2021) · 한국 성인 불면증 지침 준수 지향</div>
+<h2 class="cond-h2" style="margin-top: 0;">해아림한의원 대구본점 CBT-I(불면증 인지행동치료) 실제 운영 방식</h2>
+<p style="font-size: 0.94rem; color: #475569; line-height: 1.75; margin: 0 0 14px;">미국수면의학회(AASM)와 한국 성인 불면증 임상진료지침은 단순 수면위생 안내 단독이 아닌 <strong>다요소 CBT-I</strong>를 만성 불면장애의 1차 표준 치료로 권고합니다. 대구본점은 김대억 대표원장(한방신경정신과 박사)의 진료 과정에서 아래 5가지 요소를 <strong>4~6주 단위</strong>로 실제 적용·추적합니다.</p>
+<ul style="margin: 0 0 14px; padding-left: 20px; font-size: 0.92rem; color: #334155; line-height: 1.8;">
+<li><strong>① 수면일지 작성:</strong> 매일 취침 시각, 입면 소요시간(SOL), 야간 각성시간(WASO), 기상 시각, 총 수면시간(TST)과 침대 체류시간(TIB)을 기록합니다.</li>
+<li><strong>② 수면효율(SE) 계산:</strong> <code>수면효율(%) = (총 수면시간 ÷ 침대 체류시간) × 100</code>을 매주 산출해 85% 이상 회복을 목표로 추적합니다.</li>
+<li><strong>③ 수면시간 조정(수면제한요법):</strong> 1~2주 수면일기 평균 수면시간에 맞춰 침대 체류시간을 설정(최소 5~5.5시간 안전선 유지)한 뒤, 수면효율이 85% 이상 안정되면 주당 15~30분씩 단계적으로 늘립니다.</li>
+<li><strong>④ 자극조절 시행 기준:</strong> 졸릴 때만 눕고, 20분 이상 잠들지 못하면 침실 밖으로 나와 조용히 있다가 다시 졸릴 때 입실하며, 기상 시각은 주말에도 일정하게 유지합니다.</li>
+<li><strong>⑤ 추적 평가 및 수면다원검사(PSG) 의뢰:</strong> 4주 간격으로 ISI·PSQI·수면일기를 재평가하며, 심한 코골이·무호흡·하지불안·렘수면행동장애 의심 시 수면다원검사(PSG) 시행 병원으로 우선 의뢰합니다. 기존 수면제는 임의 중단하지 않고 처방 의사와 협의합니다.</li>
+</ul>
+<p style="font-size: 0.84rem; color: #64748B; margin: 0;">상세 가이드라인 원문: <a href="https://healim-insomnia.com/insomnia-diagnosis/" target="_blank" rel="noopener noreferrer" style="color: #146369; font-weight: 700; text-decoration: underline;">해아림 불면증 클리닉 3대 국제 지침 및 PSG 감별 기준 ↗</a></p>
+</div>
+
 <div class="cond-section" id="insomnia-faq-best">
 <h2 class="cond-h2">불면증 자주 묻는 질문 FAQ BEST</h2>
 

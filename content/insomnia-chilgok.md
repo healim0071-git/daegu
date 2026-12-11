@@ -115,7 +115,7 @@ canonical_url: "https://healim-daegu.com/insomnia/"
 <div style="margin-bottom: 16px;">
 <strong style="color: #0C4349; font-size: 1.02rem;">Q1. 스틸녹스 같은 수면유도제를 매일 먹고 있는데, 한방 치료로 감량이 가능한가요?</strong>
 <p style="margin: 6px 0 0; font-size: 0.95rem; color: #475569;">
-네, 가능합니다. 갑작스러운 단약은 심한 반동 불면을 초래할 수 있으므로, 뇌의 자연 수면 조절력을 높이는 한약과 침구 치료를 병행하면서 대표원장의 지도하에 복용량을 서서히 줄여나가는 안전한 테이퍼링을 진행합니다.
+네, 가능합니다. 갑작스러운 단약은 심한 반동 불면을 초래할 수 있으므로, 뇌의 자연 수면 조절력을 높이는 한약과 침구 치료를 병행하면서 기존 처방 의사와 긴밀히 협의하면서 수면 안정도에 맞춰 단계적 조절 여부를 결정하도록 안내합니다.
 </p>
 </div>
 <div style="margin-bottom: 16px; border-top: 1px dashed #CBD5E1; padding-top: 14px;">

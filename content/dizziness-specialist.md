@@ -62,7 +62,7 @@ keywords: ["대구 어지럼증 한의원", "대구 어지럼증 진료", "대�
 Q1. 한방신경정신과 박사 진료는 일반 진료와 무엇이 다른가요?
 </summary>
 <div style="padding-top: 10px; color: #475569; font-size: 0.95rem; line-height: 1.7;">
-한방신경정신과 전문의 및 박사 학위를 취득한 의료진으로서, 뇌신경계와 자율신경계, 심리적 기전을 복합적으로 연결하여 뇌 영상 검사상 원인이 드러나지 않는 기능성 만성 어지럼증을 정확하게 감별하고 치료합니다.
+대구한의대학교 한방신경정신과 박사(2019) 학위를 취득한 대표원장으로서, 뇌신경계와 자율신경계, 심리적 기전을 복합적으로 연결하여 뇌 영상 검사상 원인이 드러나지 않는 기능성 만성 어지럼증을 정확하게 감별하고 치료합니다.
 </div>
 </details>
 <details class="faq-item" style="background: #F8FAFB; border: 1px solid #D6E4EE; border-radius: 10px; padding: 14px 18px;">

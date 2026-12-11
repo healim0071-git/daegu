@@ -56,7 +56,7 @@ layout: single
       "name": "공황장애 발작 시 응급실에 가지 않고 스스로 진정시키는 가장 빠른 방법은 무엇인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "공황발작이 시작될 때 공포감에 사로잡혀 가슴으로 얕고 빠른 과호흡을 지속하면 체내 이산화탄소가 과도하게 배출되어 어지럼증과 사지 저림이 심해집니다. 이때 가장 유효한 응급 대처법은 코로 4초간 천천히 숨을 들이쉬고, 7초간 호흡을 멈춘 뒤, 8초에 걸쳐 입으로 가늘고 길게 내쉬는 '4-7-8 복식 호흡'입니다.\n\n날숨을 들숨보다 2배 이상 길게 유지하면 뇌간의 미주신경(부교감신경)이 자극되어 치솟았던 심박수와 혈압이 수 분 내로 하향 안정됩니다. 이때 양손을 아랫배에 얹어 배의 오르내림에 주의를 집중하고, '이것은 일시적인 편도체 신경 경보 오작동일 뿐이며, 공황발작 자체로 질식하거나 심장마비가 오지 않는다'는 의학적 사실을 상기하는 인지적 재평가가 필수적입니다.\n\n한방에서는 심담(心膽)의 허열을 식히는 온담 처방과 흉격의 긴장을 푸는 침구 치료를 통해 비상 경보의 발동 역치를 정상화합니다."
+        "text": "공황발작이 시작될 때 공포감에 사로잡혀 가슴으로 얕고 빠른 과호흡을 지속하면 체내 이산화탄소가 과도하게 배출되어 어지럼증과 사지 저림이 심해집니다. 이때 가장 유효한 응급 대처법은 코로 4초간 천천히 숨을 들이쉬고, 7초간 호흡을 멈춘 뒤, 8초에 걸쳐 입으로 가늘고 길게 내쉬는 '4-7-8 복식 호흡'입니다.\n\n날숨을 들숨보다 2배 이상 길게 유지하면 호흡 리듬을 천천히 늦추어 과호흡 완화와 심박 진정에 도움이 될 수 있습니다. 다만 반응에는 개인차가 있으며, 처음 발생한 심한 흉통·실신·호흡곤란 등 응급 증상 시에는 호흡법으로 대체하지 말고 즉시 응급 의학적 평가를 받아야 합니다. 이때 양손을 아랫배에 얹어 배의 오르내림에 주의를 집중하고, '이것은 일시적인 편도체 신경 경보 오작동일 뿐이며, 공황발작 자체로 질식하거나 심장마비가 오지 않는다'는 의학적 사실을 상기하는 인지적 재평가가 필수적입니다.\n\n한방에서는 심담(心膽)의 허열을 식히는 온담 처방과 흉격의 긴장을 푸는 침구 치료를 통해 비상 경보의 발동 역치를 정상화합니다."
       }
     },
     {
@@ -64,7 +64,7 @@ layout: single
       "name": "수면제를 6개월 이상 장기 복용 중인데, 한방 치료로 점진적 단약이 가능한가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네, 안전하게 단약에 이를 수 있습니다. 단, 복용 중이던 수면진정제를 임의로 일시에 중단하면 뇌신경계가 극심한 반동성 불면과 주간 불안, 심계항진을 겪게 되므로 기존 약물은 원래 용량대로 유지한 상태에서 한방 치료를 병행하는 것이 대원칙입니다.\n\n수면제는 뇌의 GABA 수용체를 강제 억제하여 잠을 유도하므로 자연스러운 깊은 수면 뇌파(서파 수면)의 비율이 떨어지고 장기 복용 시 내성과 기억력 저하를 초래합니다. 한방 치료에서는 시상하부-뇌하수체-부신(HPA) 축의 과열을 식히고 뇌수로 통하는 기혈 순환을 돕는 산조인, 원지 등의 체질 맞춤 한약과 자율신경 조절 침 치료를 적용합니다.\n\n치료를 통해 뇌 스스로 멜라토닌을 합성하는 자연 수면 자생력이 회복되면, 주치의와의 면밀한 협의 하에 수면제를 25%씩 단계적으로 감량해 나가는 테이퍼링(Tapering) 과정을 밟아 약물 없이도 깊은 숙면을 유지할 수 있도록 돕습니다."
+        "text": "수면진정제를 임의로 갑자기 중단하면 반동 불면·불안이 나타날 수 있으므로, 반드시 기존 처방 의사와 협의하여 수면 안정도를 확인하면서 단계적 감량 여부를 결정해야 합니다. 단, 복용 중이던 수면진정제를 임의로 일시에 중단하면 뇌신경계가 극심한 반동성 불면과 주간 불안, 심계항진을 겪게 되므로 기존 약물은 원래 용량대로 유지한 상태에서 한방 치료를 병행하는 것이 대원칙입니다.\n\n수면제는 뇌의 GABA 수용체를 강제 억제하여 잠을 유도하므로 자연스러운 깊은 수면 뇌파(서파 수면)의 비율이 떨어지고 장기 복용 시 내성과 기억력 저하를 초래합니다. 한방 치료에서는 시상하부-뇌하수체-부신(HPA) 축의 과열을 식히고 뇌수로 통하는 기혈 순환을 돕는 산조인, 원지 등의 체질 맞춤 한약과 자율신경 조절 침 치료를 적용합니다.\n\n치료를 통해 뇌 스스로 멜라토닌을 합성하는 자연 수면 자생력이 회복되면, 주치의와의 면밀한 협의 하에 수면제를 25%씩 단계적으로 감량해 나가는 테이퍼링(Tapering) 과정을 밟아 약물 없이도 깊은 숙면을 유지할 수 있도록 돕습니다."
       }
     },
     {
@@ -80,7 +80,7 @@ layout: single
       "name": "이석증 치료 후에도 머리가 멍하고 구름 위를 걷는 듯한 느낌이 남아있는 이유는 무엇인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "이비인후과에서 이석정복술을 통해 이석을 제자리로 돌려놓았음에도 불구하고 3개월 이상 머리가 안개 낀 듯 멍하고(Brain Fog) 바닥이 스펀지처럼 푹푹 꺼지는 어지럼증이 남는 경우가 흔합니다. 이는 급성 전정신경계 손상 이후 뇌의 평형 중추가 시각 정보와 고유수용성 감각 신경의 불일치를 겪으며 과민화된 '지속성 체위-지각 어지럼증(PPPD)'으로 이행되었기 때문입니다.\n\n더불어 어지럼증에 대한 극심한 공포로 인해 상부 경추(C1-C2)와 후두하근이 만성적으로 경직되면서 뇌간과 소뇌로 혈액을 공급하는 추골동맥을 물리적으로 압박하여 뇌 관류압을 떨어뜨리는 경추성 요인이 복합 작용합니다.\n\n한방에서는 정밀 경추 추나요법으로 경추의 관절 가동성을 정상화하고, 소뇌 및 전정 신경망의 기혈 순환을 촉진하는 거풍청상(祛風淸上) 한약 처방을 병행하여 흔들리는 감각 신경의 과민도를 단계적으로 안정시킵니다."
+        "text": "이비인후과에서 이석정복술을 통해 이석을 제자리로 돌려놓았음에도 불구하고 3개월 이상 머리가 안개 낀 듯 멍하고(Brain Fog) 바닥이 스펀지처럼 푹푹 꺼지는 어지럼증이 남는 경우가 흔합니다. 이는 급성 전정신경계 손상 이후 뇌의 평형 중추가 시각 정보와 고유수용성 감각 신경의 불일치를 겪으며 과민화된 '지속성 체위-지각 어지럼증(PPPD)'으로 이행되었기 때문입니다.\n\n더불어 어지럼증에 대한 극심한 공포로 인해 상부 경추(C1-C2)와 후두하근이 만성적으로 경직되면서 뇌간과 소뇌로 혈액을 공급하는 후두하근과 상부 경추 주변의 만성 근긴장을 높여 어지럼 체감을 악화시키는 경추성 요인이 복합 작용합니다.\n\n한방에서는 정밀 경추 추나요법으로 경추의 관절 가동성을 정상화하고, 소뇌 및 전정 신경망의 기혈 순환을 촉진하는 거풍청상(祛風淸上) 한약 처방을 병행하여 흔들리는 감각 신경의 과민도를 단계적으로 안정시킵니다."
       }
     },
     {
@@ -208,14 +208,10 @@ layout: single
     </div>
   </div>
 
-  <div style="display: flex; align-items: center; gap: 8px;">
-    <button type="button" id="btnAdminWriteFaq" onclick="openFaqModal()" style="display: none; padding: 9px 18px; background: #146369; color: #FFF; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer;">
-      ✍️ 질문 작성
-    </button>
-  </div>
+  <div id="faqAdminWriteSlot" style="display: flex; align-items: center; gap: 8px;"></div>
 </div>
 
-<!-- 관리자 컨트롤 바 (최고관리자 로그인 시 동적 렌더링) -->
+
 <div id="autoFaqStatusBar" style="display: none; justify-content: space-between; align-items: center; margin: 0 auto 20px; max-width: 860px; padding: 10px 16px; background: #F8FAFB; border: 1px solid #D5E8EA; border-radius: 10px; flex-wrap: wrap; gap: 10px;"></div>
 
 <script data-cfasync="false">
@@ -259,8 +255,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-clim-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-clim-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-clim-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -286,8 +280,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-clim-2');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-clim-2');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-clim-2" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -313,8 +305,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-clim-3');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-clim-3');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-clim-3" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -340,8 +330,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-tic-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-tic-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-tic-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -367,13 +355,11 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-panic-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-panic-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-panic-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
   <div id="faq-answer-faq-auto-panic-1" class="faq-answer-pane" style="display: none; padding: 20px 22px; background: #F8FAFB; border-top: 1px solid #F1F5F9; font-size: 14.5px; line-height: 1.75; color: #334155; word-break: keep-all;">
-    <div style="margin-bottom: 16px;">공황발작이 시작될 때 공포감에 사로잡혀 가슴으로 얕고 빠른 과호흡을 지속하면 체내 이산화탄소가 과도하게 배출되어 어지럼증과 사지 저림이 심해집니다. 이때 가장 유효한 응급 대처법은 코로 4초간 천천히 숨을 들이쉬고, 7초간 호흡을 멈춘 뒤, 8초에 걸쳐 입으로 가늘고 길게 내쉬는 &#x27;4-7-8 복식 호흡&#x27;입니다.<br><br>날숨을 들숨보다 2배 이상 길게 유지하면 뇌간의 미주신경(부교감신경)이 자극되어 치솟았던 심박수와 혈압이 수 분 내로 하향 안정됩니다. 이때 양손을 아랫배에 얹어 배의 오르내림에 주의를 집중하고, &#x27;이것은 일시적인 편도체 신경 경보 오작동일 뿐이며, 공황발작 자체로 질식하거나 심장마비가 오지 않는다&#x27;는 의학적 사실을 상기하는 인지적 재평가가 필수적입니다.<br><br>한방에서는 심담(心膽)의 허열을 식히는 온담 처방과 흉격의 긴장을 푸는 침구 치료를 통해 비상 경보의 발동 역치를 정상화합니다.</div>
+    <div style="margin-bottom: 16px;">공황발작이 시작될 때 공포감에 사로잡혀 가슴으로 얕고 빠른 과호흡을 지속하면 체내 이산화탄소가 과도하게 배출되어 어지럼증과 사지 저림이 심해집니다. 이때 가장 유효한 응급 대처법은 코로 4초간 천천히 숨을 들이쉬고, 7초간 호흡을 멈춘 뒤, 8초에 걸쳐 입으로 가늘고 길게 내쉬는 &#x27;4-7-8 복식 호흡&#x27;입니다.<br><br>날숨을 들숨보다 2배 이상 길게 유지하면 호흡 리듬을 천천히 늦추어 과호흡 완화와 심박 진정에 도움이 될 수 있습니다. 다만 반응에는 개인차가 있으며, 처음 발생한 심한 흉통·실신·호흡곤란 등 응급 증상 시에는 호흡법으로 대체하지 말고 즉시 응급 의학적 평가를 받아야 합니다. 이때 양손을 아랫배에 얹어 배의 오르내림에 주의를 집중하고, &#x27;이것은 일시적인 편도체 신경 경보 오작동일 뿐이며, 공황발작 자체로 질식하거나 심장마비가 오지 않는다&#x27;는 의학적 사실을 상기하는 인지적 재평가가 필수적입니다.<br><br>한방에서는 심담(心膽)의 허열을 식히는 온담 처방과 흉격의 긴장을 푸는 침구 치료를 통해 비상 경보의 발동 역치를 정상화합니다.</div>
     <div style="display: flex; gap: 10px; flex-wrap: wrap; padding-top: 14px; border-top: 1px dashed #E2E8F0;">
       <a href="/tic-disorder/" style="display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; background: #008194; color: #FFF; font-size: 12.5px; font-weight: 700; border-radius: 6px; text-decoration: none;">
         <span>공황장애 정밀클리닉 바로가기 &gt;</span>
@@ -394,13 +380,11 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-insomnia-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-insomnia-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-insomnia-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
   <div id="faq-answer-faq-auto-insomnia-1" class="faq-answer-pane" style="display: none; padding: 20px 22px; background: #F8FAFB; border-top: 1px solid #F1F5F9; font-size: 14.5px; line-height: 1.75; color: #334155; word-break: keep-all;">
-    <div style="margin-bottom: 16px;">네, 안전하게 단약에 이를 수 있습니다. 단, 복용 중이던 수면진정제를 임의로 일시에 중단하면 뇌신경계가 극심한 반동성 불면과 주간 불안, 심계항진을 겪게 되므로 기존 약물은 원래 용량대로 유지한 상태에서 한방 치료를 병행하는 것이 대원칙입니다.<br><br>수면제는 뇌의 GABA 수용체를 강제 억제하여 잠을 유도하므로 자연스러운 깊은 수면 뇌파(서파 수면)의 비율이 떨어지고 장기 복용 시 내성과 기억력 저하를 초래합니다. 한방 치료에서는 시상하부-뇌하수체-부신(HPA) 축의 과열을 식히고 뇌수로 통하는 기혈 순환을 돕는 산조인, 원지 등의 체질 맞춤 한약과 자율신경 조절 침 치료를 적용합니다.<br><br>치료를 통해 뇌 스스로 멜라토닌을 합성하는 자연 수면 자생력이 회복되면, 주치의와의 면밀한 협의 하에 수면제를 25%씩 단계적으로 감량해 나가는 테이퍼링(Tapering) 과정을 밟아 약물 없이도 깊은 숙면을 유지할 수 있도록 돕습니다.</div>
+    <div style="margin-bottom: 16px;">수면진정제를 임의로 갑자기 중단하면 반동 불면·불안이 나타날 수 있으므로, 반드시 기존 처방 의사와 협의하여 수면 안정도를 확인하면서 단계적 감량 여부를 결정해야 합니다. 단, 복용 중이던 수면진정제를 임의로 일시에 중단하면 뇌신경계가 극심한 반동성 불면과 주간 불안, 심계항진을 겪게 되므로 기존 약물은 원래 용량대로 유지한 상태에서 한방 치료를 병행하는 것이 대원칙입니다.<br><br>수면제는 뇌의 GABA 수용체를 강제 억제하여 잠을 유도하므로 자연스러운 깊은 수면 뇌파(서파 수면)의 비율이 떨어지고 장기 복용 시 내성과 기억력 저하를 초래합니다. 한방 치료에서는 시상하부-뇌하수체-부신(HPA) 축의 과열을 식히고 뇌수로 통하는 기혈 순환을 돕는 산조인, 원지 등의 체질 맞춤 한약과 자율신경 조절 침 치료를 적용합니다.<br><br>치료를 통해 뇌 스스로 멜라토닌을 합성하는 자연 수면 자생력이 회복되면, 주치의와의 면밀한 협의 하에 수면제를 25%씩 단계적으로 감량해 나가는 테이퍼링(Tapering) 과정을 밟아 약물 없이도 깊은 숙면을 유지할 수 있도록 돕습니다.</div>
     <div style="display: flex; gap: 10px; flex-wrap: wrap; padding-top: 14px; border-top: 1px dashed #E2E8F0;">
       <a href="/tic-disorder/" style="display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; background: #008194; color: #FFF; font-size: 12.5px; font-weight: 700; border-radius: 6px; text-decoration: none;">
         <span>불면증 정밀클리닉 바로가기 &gt;</span>
@@ -421,8 +405,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-dys-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-dys-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-dys-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -448,13 +430,11 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-diz-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-diz-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-diz-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
   <div id="faq-answer-faq-auto-diz-1" class="faq-answer-pane" style="display: none; padding: 20px 22px; background: #F8FAFB; border-top: 1px solid #F1F5F9; font-size: 14.5px; line-height: 1.75; color: #334155; word-break: keep-all;">
-    <div style="margin-bottom: 16px;">이비인후과에서 이석정복술을 통해 이석을 제자리로 돌려놓았음에도 불구하고 3개월 이상 머리가 안개 낀 듯 멍하고(Brain Fog) 바닥이 스펀지처럼 푹푹 꺼지는 어지럼증이 남는 경우가 흔합니다. 이는 급성 전정신경계 손상 이후 뇌의 평형 중추가 시각 정보와 고유수용성 감각 신경의 불일치를 겪으며 과민화된 &#x27;지속성 체위-지각 어지럼증(PPPD)&#x27;으로 이행되었기 때문입니다.<br><br>더불어 어지럼증에 대한 극심한 공포로 인해 상부 경추(C1-C2)와 후두하근이 만성적으로 경직되면서 뇌간과 소뇌로 혈액을 공급하는 추골동맥을 물리적으로 압박하여 뇌 관류압을 떨어뜨리는 경추성 요인이 복합 작용합니다.<br><br>한방에서는 정밀 경추 추나요법으로 경추의 관절 가동성을 정상화하고, 소뇌 및 전정 신경망의 기혈 순환을 촉진하는 거풍청상(祛風淸上) 한약 처방을 병행하여 흔들리는 감각 신경의 과민도를 단계적으로 안정시킵니다.</div>
+    <div style="margin-bottom: 16px;">이비인후과에서 이석정복술을 통해 이석을 제자리로 돌려놓았음에도 불구하고 3개월 이상 머리가 안개 낀 듯 멍하고(Brain Fog) 바닥이 스펀지처럼 푹푹 꺼지는 어지럼증이 남는 경우가 흔합니다. 이는 급성 전정신경계 손상 이후 뇌의 평형 중추가 시각 정보와 고유수용성 감각 신경의 불일치를 겪으며 과민화된 &#x27;지속성 체위-지각 어지럼증(PPPD)&#x27;으로 이행되었기 때문입니다.<br><br>더불어 어지럼증에 대한 극심한 공포로 인해 상부 경추(C1-C2)와 후두하근이 만성적으로 경직되면서 뇌간과 소뇌로 혈액을 공급하는 후두하근과 상부 경추 주변의 만성 근긴장을 높여 어지럼 체감을 악화시키는 경추성 요인이 복합 작용합니다.<br><br>한방에서는 정밀 경추 추나요법으로 경추의 관절 가동성을 정상화하고, 소뇌 및 전정 신경망의 기혈 순환을 촉진하는 거풍청상(祛風淸上) 한약 처방을 병행하여 흔들리는 감각 신경의 과민도를 단계적으로 안정시킵니다.</div>
     <div style="display: flex; gap: 10px; flex-wrap: wrap; padding-top: 14px; border-top: 1px dashed #E2E8F0;">
       <a href="/tic-disorder/" style="display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; background: #008194; color: #FFF; font-size: 12.5px; font-weight: 700; border-radius: 6px; text-decoration: none;">
         <span>어지럼증 정밀클리닉 바로가기 &gt;</span>
@@ -475,8 +455,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-adhd-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-adhd-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-adhd-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -502,8 +480,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-ocd-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-ocd-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-ocd-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -529,8 +505,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-soc-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-soc-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-soc-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -556,8 +530,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-anx-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-anx-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-anx-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -583,8 +555,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-hyper-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-hyper-1');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-hyper-1" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -610,8 +580,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-tic-2');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-tic-2');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-tic-2" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -637,8 +605,6 @@ window.toggleFaqAccordion = function(id) {
       </div>
     </div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-      <button type="button" class="faq-admin-edit-btn" onclick="event.stopPropagation(); handleAdminEditFaq('faq-auto-panic-2');" style="display: none; padding: 4px 8px; font-size: 11px; background: #E0F2FE; color: #0284C7; border: 1px solid #7DD3FC; border-radius: 4px; cursor: pointer; font-weight: 700;">수정</button>
-      <button type="button" class="faq-admin-del-btn" onclick="event.stopPropagation(); handleAdminDeleteFaq('faq-auto-panic-2');" style="display: none; padding: 4px 8px; font-size: 11px; background: #FEE2E2; color: #DC2626; border: 1px solid #FCA5A5; border-radius: 4px; cursor: pointer; font-weight: 700;">삭제</button>
       <span id="faq-icon-faq-auto-panic-2" style="font-size: 18px; color: #64748B; transition: transform 0.2s;">▾</span>
     </div>
   </div>
@@ -789,45 +755,7 @@ window.toggleFaqAccordion = function(id) {
   <div id="faqPagination" class="board-pagination" style="display: flex; justify-content: center; align-items: center; gap: 6px; margin: 0 auto; width: 100%;"></div>
 </div>
 
-<!-- 최고관리자 FAQ 작성/수정 모달 -->
-<div id="faqWriteModal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 100000; align-items: center; justify-content: center; padding: 16px;">
-<div style="background: #FFFFFF; border-radius: 16px; max-width: 640px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 28px 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.2);">
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-    <h3 id="writeFaqModalTitle" style="font-size: 18px; font-weight: 800; color: #0C4349; margin: 0;">✏️ FAQ 작성 (최고관리자)</h3>
-    <button type="button" onclick="closeFaqModal()" style="background: none; border: none; font-size: 24px; cursor: pointer; color: #94A3B8;">&times;</button>
-  </div>
-  <form id="faqWriteForm" onsubmit="handleSaveFaq(event)">
-    <input type="hidden" id="writeFaqId" value="" />
-    <div style="margin-bottom: 14px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">질환 분류</label>
-      <select id="writeFaqDisease" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px;">
-        <option value="틱장애">틱장애</option>
-        <option value="공황장애">공황장애</option>
-        <option value="불면증">불면증</option>
-        <option value="자율신경실조증">자율신경실조증</option>
-        <option value="어지럼증">어지럼증</option>
-        <option value="ADHD">ADHD</option>
-        <option value="강박증">강박증</option>
-        <option value="대인기피증">대인기피증</option>
-        <option value="불안장애">불안장애</option>
-        <option value="다한증">다한증</option>
-        <option value="갱년기">갱년기</option>
-      </select>
-    </div>
-    <div style="margin-bottom: 14px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">질문 (Q)</label>
-      <input type="text" id="writeFaqQuestion" required placeholder="질문 내용을 입력하세요" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px;" />
-    </div>
-    <div style="margin-bottom: 20px;">
-      <label style="display: block; font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px;">답변 내용 (A)</label>
-      <textarea id="writeFaqAnswer" required rows="9" placeholder="답변 내용을 상세히 입력하세요" style="width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px; line-height: 1.6;"></textarea>
-    </div>
-    <div style="display: flex; justify-content: flex-end; gap: 8px;">
-      <button type="button" onclick="closeFaqModal()" style="padding: 10px 18px; background: #F1F5F9; color: #475569; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer;">취소</button>
-      <button type="submit" style="padding: 10px 22px; background: #146369; color: #FFFFFF; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer;">저장하기</button>
-    </div>
-  </form>
-</div>
-</div>
+<div id="faqWriteModal" style="display: none;"></div>
 
+<script defer data-cfasync="false" src="/js/healim_admin_modals.js?v=20261212"></script>
 <script defer data-cfasync="false" src="/js/board_faq.js?v=20261206_noimg"></script>

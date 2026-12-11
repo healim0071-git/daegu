@@ -572,6 +572,22 @@ layout: "disease"
 </div>
 </div>
 
+<!-- CBIT 4대 핵심 구성 · 일반 인지행동치료 구분 · 경과 관찰(Watchful Waiting) 기준 -->
+<div class="cond-section" style="background: #FFFFFF; border: 1.5px solid #D5E8EA; border-radius: 14px; padding: 22px 24px; margin-bottom: 28px;">
+<div style="font-size: 0.78rem; font-weight: 800; color: #146369; margin-bottom: 6px;">EVIDENCE-BASED BEHAVIORAL CARE · AAN(미국신경학회) 틱 진료 원칙 참고</div>
+<h2 class="cond-h2" style="margin-top: 0;">CBIT(종합 행동 개입 치료)와 일반 인지행동치료의 구분 및 경과 관찰 기준</h2>
+<p style="font-size: 0.94rem; color: #475569; line-height: 1.75; margin: 0 0 14px;">미국신경학회(AAN) 지침이 틱장애의 1차 비약물 행동치료로 권고하는 <strong>CBIT(Comprehensive Behavioral Intervention for Tics)</strong>는 단순히 대체 동작 하나를 알려주는 일반 상담과 구분되는 구조화된 행동치료입니다. 대구본점에서는 김대억 대표원장(한방신경정신과 박사 · 행동진단검사 전문 과정 이수)의 진료 과정에서 아래 4가지 구성 원리를 바탕으로 <strong>초기 8주(주 1회 20~30분 진료실 지도 + 가정 실천)</strong> 중심으로 안내합니다.</p>
+<ul style="margin: 0 0 14px; padding-left: 20px; font-size: 0.92rem; color: #334155; line-height: 1.8;">
+<li><strong>① 틱 및 전조충동 인식 훈련:</strong> 틱이 나오기 직전 느껴지는 국소적 답답함·찌릿함(전조충동)과 틱 발생 순간을 아이·성인 스스로 알아차리는 훈련</li>
+<li><strong>② 경쟁반응(Competing Response) 훈련:</strong> 틱 동작과 동시에 수행하기 어려운 자연스럽고 눈에 띄지 않는 대항 근육 반응을 전조충동이 가라앉을 때까지 유지하는 훈련</li>
+<li><strong>③ 기능 기반 개입(Function-Based Intervention):</strong> 틱이 악화되는 특정 상황·스트레스·관심 반응 등 환경적 촉발·유지 요인을 파악해 가정과 학교 환경을 조정</li>
+<li><strong>④ 이완 훈련 및 YGTSS 경과 추적:</strong> 호흡·근이완 훈련과 함께 4~6주 간격으로 예일 틱 심각도 척도(YGTSS)를 재평가</li>
+</ul>
+<div style="background: #F8FAFC; border-left: 4px solid #146369; border-radius: 0 8px 8px 0; padding: 14px 16px; font-size: 0.9rem; color: #334155; line-height: 1.7;">
+<strong style="color: #0C4349;">모든 틱이 적극 치료 대상은 아닙니다 (경과 관찰 선택지):</strong> 일과성 틱이나 빈도가 적고 아이의 학업·또래관계·신체 통증 등 <strong>기능 손상이 미미한 경우에는 적극적인 치료를 서두르지 않고 부모 교육과 환경 조절을 통한 경과 관찰(Watchful Waiting)</strong>도 미국신경학회(AAN)가 권고하는 적절한 의학적 선택입니다. 반대로 심한 복합 틱·뚜렛증후군·중증 강박/ADHD 동반 시에는 소아청소년정신과·신경과 협진을 함께 안내합니다.
+</div>
+</div>
+
 <!-- 14. AEO 자주 묻는 질문 FAQ (통합 확장) -->
 <div class="cond-section" id="tic-faq-best">
 <h2 class="cond-h2">환자·부모님이 가장 많이 묻는 질문 BEST</h2>

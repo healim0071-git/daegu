@@ -137,7 +137,7 @@ keywords: ["예천 갱년기", "안동 갱년기", "예천 갱년기 치료 병�
 </h3>
 <p style="margin: 0; font-size: 0.95rem; color: #166534; line-height: 1.7;">
 해아림한의원 대구본점은 충분하고 깊이 있는 진료를 위해 <strong>100% 사전 예약제</strong>로 운영됩니다.<br>
-직장인 및 보호자분들의 편의를 위해 <strong>평일(월·화·수·금) 매일 저녁 8시까지 야간진료(점심시간 없이 연속진료)</strong>를 실시하며, 토요일에도 오후 4시까지 연속 진료합니다. 내원 전 전화로 편안하게 예약하시고 방문해 주시기 바랍니다.
+직장인 및 보호자분들의 편의를 위해 <strong>월·화·수·금 저녁 8시까지 야간진료(점심시간 없이 연속진료)</strong>를 실시하며, 토요일에도 오후 4시까지 연속 진료합니다. 내원 전 전화로 편안하게 예약하시고 방문해 주시기 바랍니다.
 </p>
 <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
 <a href="tel:053-751-0071" style="background: #166534; color: #FFFFFF !important; font-weight: 800; font-size: 14.5px; padding: 10px 18px; border-radius: 6px; text-decoration: none;">📞 전화 예약: 053-751-0071</a>

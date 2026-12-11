@@ -176,7 +176,7 @@ hero_title: "16년 이상 불안장애·공황·자율신경을<br>집중적으�
 <h2 class="cond-h2">불안장애와 공황장애는 어떻게 다른가요?</h2>
 <div style="line-height: 1.8; color: #334155; font-size: 1rem;">
 <p>
-두 질환은 뇌의 편도체 과열이라는 공통점을 가지지만 증상의 발현 양상에서 뚜렷한 차이가 있습니다.
+두 질환은 신경계 과각성과 불안 반응 증가라는 공통점을 가지지만 증상의 발현 양상에서 뚜렷한 차이가 있습니다.
 </p>
 <div style="background: #F8FAFB; border: 1px solid #E2E8F0; border-radius: 10px; padding: 18px 20px; margin: 16px 0;">
 <p style="margin: 0 0 10px; font-weight: 700; color: #0C4349;">🔍 영국 국립보건임상연구원(NICE) 가이드라인 기준 비교</p>

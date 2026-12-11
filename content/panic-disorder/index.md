@@ -381,6 +381,25 @@ layout: "disease"
 </div>
 
 <!-- 13. 공황장애 자주 묻는 질문 FAQ (BEST 17선 아코디언) -->
+<!-- 응급 증상 안내 · 9대 감별진단 · NICE/APA 기준 구조화 CBT 실제 시행 안내 -->
+<div class="cond-section" style="background: #FFF5F5; border: 1.5px solid #F5C2C7; border-radius: 14px; padding: 20px 22px; margin-bottom: 24px;">
+<div style="font-size: 0.78rem; font-weight: 800; color: #B91C1C; margin-bottom: 6px;">EMERGENCY RED FLAGS · 응급 증상 우선 안내</div>
+<h2 style="font-size: 1.15rem; font-weight: 800; color: #7F1D1D; margin: 0 0 8px;">공황발작으로 단정하지 말고 즉시 응급실 평가가 필요한 6대 증상</h2>
+<p style="font-size: 0.9rem; color: #7F1D1D; line-height: 1.7; margin: 0;"><strong>처음 발생한 심한 흉통(왼팔·턱 방사통), 실신·의식 저하, 호전되지 않는 심한 호흡곤란, 지속적인 심계항진, 한쪽 마비·언어장애, 평소와 다른 급격한 증상</strong>이 있다면 공황장애로 단정하지 말고 즉시 119 또는 응급실 평가를 받아야 합니다. 또한 <strong>부정맥, 갑상선 기능 항진증, 저혈당, 빈혈, 천식·호흡기 질환, 기립성 저혈압, POTS, 전정질환, 카페인·약물 영향</strong>을 먼저 감별한 뒤 임상적으로 진단합니다.</p>
+</div>
+
+<div class="cond-section" style="background: #FFFFFF; border: 1.5px solid #D5E8EA; border-radius: 14px; padding: 22px 24px; margin-bottom: 28px;">
+<div style="font-size: 0.78rem; font-weight: 800; color: #146369; margin-bottom: 6px;">STRUCTURED CBT PROTOCOL · 국가정신건강정보포털 · NICE CG113 · APA 가이드라인 준수 지향</div>
+<h2 class="cond-h2" style="margin-top: 0;">대구본점 공황장애 구조화 CBT 실제 시행 방식 및 담당자 안내</h2>
+<p style="font-size: 0.94rem; color: #475569; line-height: 1.75; margin: 0 0 14px;">영국 <strong>NICE CG113</strong>은 공황장애 CBT를 적절한 훈련을 받은 치료자가 <strong>총 7~14시간(주 1~2시간, 최대 4개월 내)</strong> 구조화해 시행하도록 권고하며, 미국정신의학회(APA) 지침은 <strong>신체감각 파국적 해석 교정·내수용감각 노출·광장공포 단계적 노출</strong>을 핵심 요소로 제시합니다.</p>
+<ul style="margin: 0 0 14px; padding-left: 20px; font-size: 0.92rem; color: #334155; line-height: 1.8;">
+<li><strong>진료·코칭 담당자:</strong> <strong>김대억 대표원장(대구한의대학교 한방신경정신과 박사, 2019 · 행동진단검사 전문 과정 이수)</strong>이 초진 평가(PDSS·BAI) 및 진료실 내 인지 재구성·노출 계획·호흡 바이오피드백을 직접 지도합니다.</li>
+<li><strong>실제 5단계 구성 (4~12주 · 내원 시 20~30분 진료실 코칭 + 주간 자가 노출 과제):</strong> ① 심리교육·공황 일지 → ② <strong>신체감각 파국적 해석 교정</strong> → ③ <strong>내수용감각 노출</strong>(안전한 환경에서 심박·어지럼 감각 재학습) → ④ <strong>광장공포 단계적 상황 노출</strong>(불안 위계표 0~100점) → ⑤ PDSS 재평가 및 재발 예방 계획.</li>
+<li><strong>표준 약물치료 협진 원칙:</strong> 중증 광장공포·심한 우울 동반 시 정신건강의학과 전문의(SSRI 1차 유지치료 등)와 적극 협진하며, 기존 처방 양약은 절대 임의 중단하지 않고 처방 의사와 협의합니다.</li>
+</ul>
+<p style="font-size: 0.84rem; color: #64748B; margin: 0;">상세 프로토콜 및 가이드라인 원문: <a href="https://healim-panic.com/panic-treatment/" target="_blank" rel="noopener noreferrer" style="color: #146369; font-weight: 700; text-decoration: underline;">해아림 공황장애 클리닉 CBT·안전성 프로토콜 ↗</a></p>
+</div>
+
 <div class="cond-section" id="panic-faq-best">
 <h2 class="cond-h2">공황장애 자주 묻는 질문 FAQ BEST</h2>
 
@@ -459,7 +478,7 @@ A. <strong>공황장애 극복을 위해서는 교감신경을 과도하게 자�
 A. <strong>공황발작 시에는 과호흡을 멈추고 날숨을 들숨보다 길게 내쉬어 부교감신경(미주신경)을 활성화하는 '4-6 구순 복식호흡', '4-7-8 호흡법', '박스 호흡(4-4-4-4)'이 가장 효과적입니다.</strong>
 </p>
 <ul style="margin: 0 0 10px; padding-left: 20px; line-height: 1.7;">
-<li><strong>① 4-6 구순 복식호흡 (급성 발작 시 가장 권장)</strong>: 코로 4초간 아랫배가 부풀도록 천천히 들이마신 뒤, 입술을 작게 오므려 6초간 길고 가늘게 내쉽니다. 긴 날숨이 미주신경을 자극해 치솟은 심박수와 숨 가쁨을 수 분 내로 진정시킵니다.</li>
+<li><strong>① 4-6 구순 복식호흡 (급성 긴장 완화 보조)</strong>: 코로 4초간 아랫배가 부풀도록 천천히 들이마신 뒤, 입술을 작게 오므려 6초간 길고 가늘게 내쉽니다. 호흡 속도를 늦춰 과호흡 완화와 심박 진정에 도움이 될 수 있습니다. (※ 반응에는 개인차가 있으며, 처음 발생한 심한 흉통·실신 등 응급 증상 시 의학적 평가를 대체하지 않습니다.)</li>
 <li><strong>② 4-7-8 호흡법 (야간 불안·취침 전 이완)</strong>: 코로 4초 들이마시고 7초간 가볍게 머금은 뒤 8초간 입으로 천천히 내쉽니다. 숨을 참는 것이 답답하게 느껴진다면 참는 시간을 2~3초로 줄이거나 4-6 호흡으로 대체하세요.</li>
 <li><strong>③ 박스 호흡(4-4-4-4 호흡, 일상 긴장 완화)</strong>: 4초 들숨 → 4초 멈춤 → 4초 날숨 → 4초 멈춤을 일정한 박자로 반복하며 호흡 감각에 주의를 집중합니다.</li>
 </ul>
