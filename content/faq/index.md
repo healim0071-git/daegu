@@ -215,16 +215,8 @@ layout: single
   </div>
 </div>
 
-<!-- 자동발행 컨트롤 바 (최고관리자 전용) -->
-<div id="autoFaqStatusBar" style="display: none; justify-content: space-between; align-items: center; margin: 0 auto 20px; max-width: 860px; padding: 10px 16px; background: #F8FAFB; border: 1px solid #D5E8EA; border-radius: 10px; flex-wrap: wrap; gap: 10px;">
-  <div style="display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #0C4349;">
-    <span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10B981; box-shadow: 0 0 6px #10B981;"></span>
-    <span><strong>자주 묻는 질문(FAQ) 자동 발행</strong>: 주 2~3회</span>
-  </div>
-  <button type="button" onclick="triggerAutoFaqPublishManual()" style="font-size: 12px; padding: 5px 12px; background: #FFFFFF; border: 1px solid #146369; border-radius: 6px; color: #146369; font-weight: 700; cursor: pointer;">
-    ⚡ 즉시 1개 FAQ 자동발행
-  </button>
-</div>
+<!-- 관리자 컨트롤 바 (최고관리자 로그인 시 동적 렌더링) -->
+<div id="autoFaqStatusBar" style="display: none; justify-content: space-between; align-items: center; margin: 0 auto 20px; max-width: 860px; padding: 10px 16px; background: #F8FAFB; border: 1px solid #D5E8EA; border-radius: 10px; flex-wrap: wrap; gap: 10px;"></div>
 
 <script data-cfasync="false">
 // 페이지 하단 대용량 데이터 로드 전에도 즉시 아코디언 클릭 및 관리자 버튼이 동작하도록 상단 선발 정의

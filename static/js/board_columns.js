@@ -174,7 +174,29 @@ function renderColumnsList() {
   if (adminBtn) adminBtn.style.display = isSuper ? 'inline-block' : 'none';
 
   var autoBar = document.getElementById('autoColumnStatusBar');
-  if (autoBar) autoBar.style.display = isSuper ? 'flex' : 'none';
+  if (autoBar) {
+    if (isSuper) {
+      if (!autoBar.dataset.hydrated) {
+        autoBar.innerHTML =
+          '<div style="display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #0C4349;">' +
+            '<span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10B981; box-shadow: 0 0 6px #10B981;"></span>' +
+            '<span><strong>치료칼럼 자동 발행</strong>: 주 3~4회 (오전 10:00~12:00)</span>' +
+            '<span style="color: #94A3B8;">|</span>' +
+            '<span id="autoColumnNextScheduleText" style="color: #146369; font-weight: 700;">다음 발행: 확인 중..</span>' +
+          '</div>' +
+          '<div style="display: flex; align-items: center; gap: 8px; margin-left: auto; flex-wrap: wrap;">' +
+            '<button type="button" onclick="triggerAutoColumnPublishManual()" style="font-size: 12px; padding: 5px 12px; background: #FFFFFF; border: 1px solid #146369; border-radius: 6px; color: #146369; font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 1px 3px rgba(0,0,0,0.05); transition: all 0.15s;">⚡ 즉시 1편 자동발행</button>' +
+            '<button type="button" id="btnCustomTitlePublish" onclick="openCustomTitlePublishModal()" style="font-size: 12px; padding: 5px 14px; background: #146369; border: 1px solid #146369; border-radius: 6px; color: #FFFFFF; font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 2px 5px rgba(20,99,105,0.25); transition: all 0.15s; display: inline-flex; align-items: center; gap: 5px;"><span>✍️ 제목설정발행</span></button>' +
+          '</div>';
+        autoBar.dataset.hydrated = '1';
+      }
+      autoBar.style.display = 'flex';
+    } else {
+      autoBar.innerHTML = '';
+      delete autoBar.dataset.hydrated;
+      autoBar.style.display = 'none';
+    }
+  }
 
   var adminHeaders = document.querySelectorAll('.col-admin-action');
   adminHeaders.forEach(function(el) { el.style.display = isSuper ? 'table-cell' : 'none'; });

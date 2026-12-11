@@ -50,23 +50,8 @@ layout: single
   </div>
 </div>
 
-<!-- 자동발행 컨트롤 바 (최고관리자 모드 전용) -->
-<div id="autoColumnStatusBar" style="display: none; justify-content: space-between; align-items: center; margin-bottom: 20px; padding: 10px 16px; background: #F8FAFB; border: 1px solid #D5E8EA; border-radius: 10px; flex-wrap: wrap; gap: 10px;">
-  <div style="display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #0C4349;">
-    <span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10B981; box-shadow: 0 0 6px #10B981;"></span>
-    <span><strong>치료칼럼 자동 발행</strong>: 주 3~4회 (오전 10:00~12:00)</span>
-    <span style="color: #94A3B8;">|</span>
-    <span id="autoColumnNextScheduleText" style="color: #146369; font-weight: 700;">다음 발행: 확인 중..</span>
-  </div>
-  <div style="display: flex; align-items: center; gap: 8px; margin-left: auto; flex-wrap: wrap;">
-    <button type="button" onclick="triggerAutoColumnPublishManual()" style="font-size: 12px; padding: 5px 12px; background: #FFFFFF; border: 1px solid #146369; border-radius: 6px; color: #146369; font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 1px 3px rgba(0,0,0,0.05); transition: all 0.15s;">
-      ⚡ 즉시 1편 자동발행
-    </button>
-    <button type="button" id="btnCustomTitlePublish" onclick="openCustomTitlePublishModal()" style="font-size: 12px; padding: 5px 14px; background: #146369; border: 1px solid #146369; border-radius: 6px; color: #FFFFFF; font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 2px 5px rgba(20,99,105,0.25); transition: all 0.15s; display: inline-flex; align-items: center; gap: 5px;">
-      <span>✍️ 제목설정발행</span>
-    </button>
-  </div>
-</div>
+<!-- 관리자 컨트롤 바 (최고관리자 로그인 시 동적 렌더링) -->
+<div id="autoColumnStatusBar" style="display: none; justify-content: space-between; align-items: center; margin-bottom: 20px; padding: 10px 16px; background: #F8FAFB; border: 1px solid #D5E8EA; border-radius: 10px; flex-wrap: wrap; gap: 10px;"></div>
 
 <!-- 칼럼 테이블 목록 그리드 (SSR 정적 렌더링으로 검색엔진 100% 인덱싱) -->
 <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,0.02); margin-bottom: 24px;">
@@ -452,7 +437,7 @@ layout: single
 </div>
 
 <!-- ============================================================== -->
-<!-- 최고관리자 제목설정 칼럼 자동발행 모달                         -->
+<!-- 최고관리자 제목설정 칼럼 발행 모달                         -->
 <!-- ============================================================== -->
 <div id="customTitlePublishModal" style="display: none; position: fixed; inset: 0; background: rgba(12, 67, 73, 0.7); z-index: 100000; align-items: center; justify-content: center; backdrop-filter: blur(4px); padding: 16px;">
 <div style="background: #FFFFFF; border-radius: 18px; width: 100%; max-width: 580px; box-shadow: 0 25px 50px rgba(0,0,0,0.25); border: 1px solid #CBD5E1; padding: 28px 24px;">
@@ -485,7 +470,7 @@ layout: single
   </div>
   <div style="display: flex; justify-content: flex-end; gap: 8px;">
     <button type="button" onclick="closeCustomTitlePublishModal()" style="padding: 10px 18px; background: #F1F5F9; color: #475569; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer;">취소</button>
-    <button type="button" onclick="executeCustomTitlePublish()" style="padding: 10px 22px; background: #146369; color: #FFF; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 2px 6px rgba(20,99,105,0.25);">즉시 자동발행 🚀</button>
+    <button type="button" onclick="executeCustomTitlePublish()" style="padding: 10px 22px; background: #146369; color: #FFF; font-size: 13.5px; font-weight: 700; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 2px 6px rgba(20,99,105,0.25);">즉시 발행 🚀</button>
   </div>
 </div>
 </div>

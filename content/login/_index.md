@@ -56,7 +56,7 @@ HEALIM AUTHENTICATION
 
 <!-- Notice Box -->
 <div style="margin-top: 22px; padding: 14px; background: #F8FAFB; border-radius: 10px; border: 1px solid #E2E8F0; font-size: 12px; color: #64748B; line-height: 1.55;">
-🔒 <strong>안내</strong>: 회원가입 창 없이 일반 환자분은 네이버 간편 로그인 또는 임의 아이디로 즉시 치료후기 열람이 가능하며, 최고관리자 계정으로 로그인 시 칼럼 자동발행 상태 확인 및 게시글 작성·관리 권한이 활성화됩니다.
+🔒 <strong>안내</strong>: 별도의 복잡한 회원가입 절차 없이 네이버 간편 로그인 또는 아이디 로그인으로 의료법 제56조에 따른 실제 치료후기를 열람하실 수 있습니다.
 </div>
 
 </div>

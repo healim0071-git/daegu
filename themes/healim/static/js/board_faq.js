@@ -232,7 +232,24 @@ function renderFaqList() {
   if (btn) btn.style.display = isSuper ? 'inline-block' : 'none';
 
   var autoBar = document.getElementById('autoFaqStatusBar');
-  if (autoBar) autoBar.style.display = isSuper ? 'flex' : 'none';
+  if (autoBar) {
+    if (isSuper) {
+      if (!autoBar.dataset.hydrated) {
+        autoBar.innerHTML =
+          '<div style="display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #0C4349;">' +
+            '<span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10B981; box-shadow: 0 0 6px #10B981;"></span>' +
+            '<span><strong>자주 묻는 질문(FAQ) 자동 발행</strong>: 주 2~3회</span>' +
+          '</div>' +
+          '<button type="button" onclick="triggerAutoFaqPublishManual()" style="font-size: 12px; padding: 5px 12px; background: #FFFFFF; border: 1px solid #146369; border-radius: 6px; color: #146369; font-weight: 700; cursor: pointer;">⚡ 즉시 1개 FAQ 자동발행</button>';
+        autoBar.dataset.hydrated = '1';
+      }
+      autoBar.style.display = 'flex';
+    } else {
+      autoBar.innerHTML = '';
+      delete autoBar.dataset.hydrated;
+      autoBar.style.display = 'none';
+    }
+  }
 
   var editBtns = document.querySelectorAll('.faq-admin-edit-btn');
   editBtns.forEach(function(b) { b.style.display = isSuper ? 'inline-block' : 'none'; });
