@@ -1,7 +1,7 @@
 ---
-title: "환자 치료후기 | 의료법 준수 259편 임상 회복 사례"
-seo_title: "치료후기 | 해아림한의원 대구본점 두뇌·신경계 환자 회복 사례 259편"
-description: "의료법 제56조를 준수한 해아림한의원 두뇌·신경계 질환 환자 치료후기 259편 안내. 공황장애, 틱장애, 불면증, 자율신경실조증, 성인 ADHD 회복 기록 및 공식 인증 페이지 열람 안내."
+title: "환자 치료후기 | 의료법 준수 254편 임상 회복 사례"
+seo_title: "치료후기 | 해아림한의원 대구본점 두뇌·신경계 환자 회복 사례 254편"
+description: "의료법 제56조를 준수한 해아림한의원 두뇌·신경계 질환 환자 치료후기 254편 안내. 공황장애, 틱장애, 불면증, 자율신경실조증, 성인 ADHD 회복 기록 및 공식 인증 페이지 열람 안내."
 keywords:
   - "해아림 치료후기"
   - "틱장애 치료후기"
@@ -21,7 +21,7 @@ layout: single
   <!-- 동기화 배지 -->
   <div style="display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #0C4349; background: #F0F7F8; border: 1px solid #BADFE3; padding: 8px 14px; border-radius: 8px;">
     <span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10B981; box-shadow: 0 0 6px #10B981;"></span>
-    <span><strong>본원 치료후기 자동 동기화</strong>: 매일 오전 08:00 (최근 259편)</span>
+    <span><strong>본원 치료후기 자동 동기화</strong>: 매일 오전 08:00 (최근 254편)</span>
     <span style="color: #94A3B8;">|</span>
     <span style="color: #146369; font-weight: 700;">출처: healim.com/5-3</span>
     <a href="https://www.healim.com/5-3" target="_blank" rel="noopener noreferrer" style="margin-left: 6px; font-size: 11.5px; padding: 4px 10px; background: #FFFFFF; border: 1px solid #146369; border-radius: 4px; color: #146369; font-weight: 700; text-decoration: none;">
@@ -32,7 +32,7 @@ layout: single
   <!-- 질환별 필터 -->
   <div style="display: flex; align-items: center; gap: 8px; margin-left: auto; flex-wrap: wrap;">
     <select id="reviewCategoryFilter" onchange="filterReviews()" style="padding: 8px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 13.5px; outline: none; background: #FFF; color: #334155; font-weight: 600;">
-      <option value="ALL">전체 질환 보기 (259편)</option>
+      <option value="ALL">전체 질환 보기 (254편)</option>
       <option value="공황장애">공황장애</option>
       <option value="틱장애">틱장애</option>
       <option value="불면증">불면증</option>
@@ -70,7 +70,7 @@ layout: single
 <div id="reviewsListArea">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
     <div style="font-size: 14px; color: #0C4349; font-weight: 700;">
-      총 <span id="reviewsCount">259</span>편의 최신 치료후기가 등록되어 있습니다.
+      총 <span id="reviewsCount">254</span>편의 최신 치료후기가 등록되어 있습니다.
     </div>
     <div style="font-size: 12px; color: #94A3B8;">* 각 글을 클릭하면 healim.com/5-3 로 이동합니다.</div>
   </div>
@@ -513,4 +513,4 @@ a. 강박 증상 (생각 등)이...</p>
   </div>
 </div>
 
-<script defer data-cfasync="false" src="/js/board_reviews.js?v=20261113_opt2"></script>
+<script defer data-cfasync="false" src="/js/board_reviews.js?v=20261225_sync"></script>

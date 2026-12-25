@@ -1,0 +1,44 @@
+name: Daily Sync Reviews from healim.com/5-3 (08:00 KST)
+
+on:
+  schedule:
+    # 매일 한국시간 오전 08:00 (UTC 23:00) 자동 실행
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: healim-daegu-sync-reviews
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync latest reviews from healim.com/5-3
+        run: node scripts/sync_healim_reviews.js
+
+      - name: Commit and push updated reviews
+        run: |
+          git config user.name "Healim Daegu Review Sync Bot"
+          git config user.email "healim-bot@users.noreply.github.com"
+          git add static/js/board_reviews.js static/js/bottom_community.js data/disease_reviews.json content/reviews/index.md themes/healim/layouts/_default/baseof.html
+          if git diff --staged --quiet; then
+            echo "신규 치료후기가 없어 변경 없이 종료합니다."
+          else
+            KST_NOW=$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST')
+            git commit -m "chore(reviews): auto-sync latest reviews from healim.com/5-3 (${KST_NOW})"
+            git push origin HEAD:main
+          fi
