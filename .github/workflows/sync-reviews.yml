@@ -1,9 +1,8 @@
-name: Daily Sync Reviews from healim.com/5-3 (08:00 KST)
+name: Daily Sync Reviews from healim.com/5-3 (Manual / Local PC Auto-Sync)
 
 on:
-  schedule:
-    # 매일 한국시간 오전 08:00 (UTC 23:00) 자동 실행
-    - cron: '0 23 * * *'
+  # ※ healim.com 호스팅(닷홈)의 해외 IP 접속 차단(403)으로 인해
+  #    매일 08:00 및 PC 로그인 시 자동 동기화는 한국 IP PC(Windows 작업 스케줄러: HealimDaeguReviewSync)에서 실행됩니다.
   workflow_dispatch:
 
 permissions:
@@ -42,3 +41,4 @@ jobs:
             git commit -m "chore(reviews): auto-sync latest reviews from healim.com/5-3 (${KST_NOW})"
             git push origin HEAD:main
           fi
+

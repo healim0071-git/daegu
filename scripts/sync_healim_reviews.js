@@ -233,12 +233,13 @@ async function main() {
     return (parseInt(b.id, 10) || 0) - (parseInt(a.id, 10) || 0);
   });
 
+  const includeViewsOnly = process.argv.includes('--include-views');
   const totalCount = existing.length;
   console.log(`📊 Sync result: +${newlyAdded.length} new review(s), ${viewsUpdated} view count update(s), total=${totalCount}`);
   newlyAdded.forEach(r => console.log(`   ✨ NEW [${r.date}] (${r.disease}) ${r.title}`));
 
-  if (newlyAdded.length === 0 && viewsUpdated === 0) {
-    console.log('✅ Already up to date (0 changes).');
+  if (newlyAdded.length === 0 && (!includeViewsOnly || viewsUpdated === 0)) {
+    console.log('✅ 신규 치료후기 없음 — 최신 상태 유지 (불필요한 재배포 생략).');
     return;
   }
 
@@ -301,3 +302,4 @@ main().catch(err => {
   console.error('❌ [Healim Daegu Review Sync Error]', err && err.message ? err.message : err);
   process.exit(1);
 });
+
